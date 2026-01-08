@@ -1,0 +1,2167 @@
+{
+    "addAPlatformWithItsUrl": "Lägg till en plattform med dess URL",
+    "@addAPlatformWithItsUrl": {},
+    "arabic": "Arabiska",
+    "@arabic": {},
+    "accountAlreadyLoggedIn": "Det här kontot är redan inloggat på den här enheten.",
+    "@accountAlreadyLoggedIn": {},
+    "anEmailHasBeenSent": "Ett e-postmeddelande har skickats till {email} med instruktioner om hur du återställer ditt lösenord.",
+    "@anEmailHasBeenSent": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "apply": "Tillämpa",
+    "@apply": {},
+    "abkhazian": "Abchaziska",
+    "@abkhazian": {},
+    "about": "Om",
+    "@about": {},
+    "aboutInstanceName": "Om {instanceName}",
+    "@aboutInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "aboutPeertube": "Om PeerTube",
+    "@aboutPeertube": {},
+    "accessAccountSettings": "Öppna kontoinställningar",
+    "@accessAccountSettings": {},
+    "accountFederatedFromThisPlatform": "Konto federerat från denna plattform:",
+    "@accountFederatedFromThisPlatform": {},
+    "accountManagement": "Kontohantering",
+    "@accountManagement": {},
+    "activeAccount": "Aktivt konto",
+    "@activeAccount": {},
+    "activePlatform": "Aktiv plattform",
+    "@activePlatform": {},
+    "activism": "Aktivism",
+    "@activism": {},
+    "addAnAccount": "Lägg till ett konto",
+    "@addAnAccount": {},
+    "addAnotherPlatform": "Lägg till ytterligare en plattform",
+    "@addAnotherPlatform": {},
+    "addAPlatform": "Lägg till en plattform",
+    "@addAPlatform": {},
+    "advancedSettings": "Avancerade inställningar",
+    "@advancedSettings": {},
+    "afar": "Afar",
+    "@afar": {},
+    "afrikaans": "Afrikaans",
+    "@afrikaans": {},
+    "akan": "Akan",
+    "@akan": {},
+    "albanian": "Albanska",
+    "@albanian": {},
+    "amharic": "Amhariska",
+    "@amharic": {},
+    "animals": "Djur",
+    "@animals": {},
+    "aragonese": "Aragonska",
+    "@aragonese": {},
+    "armenian": "Armeniska",
+    "@armenian": {},
+    "art": "Konst",
+    "@art": {},
+    "assamese": "Assamesiska",
+    "@assamese": {},
+    "audioOnly": "Endast ljud",
+    "@audioOnly": {},
+    "austrianSignLanguage": "Österrikiskt teckenspråk",
+    "@austrianSignLanguage": {},
+    "accountsDescription": "Du kan också ansluta till din plattform. Med anslutna konton kan du synkronisera med andra enheter och webben, vilket garanterar konsekvent åtkomst till ditt innehåll. Dessutom kan du ansluta till en plattform och dra nytta av andra funktioner, såsom prenumerationshantering och möjligheten att lämna kommentarer.",
+    "@accountsDescription": {},
+    "addComment": "Lägg till kommentar …",
+    "@addComment": {},
+    "americanSignLanguage": "Amerikanskt teckenspråk",
+    "@americanSignLanguage": {},
+    "automaticallyPlayVideosDescription": "Spela upp videor direkt när du går till en videosida.",
+    "@automaticallyPlayVideosDescription": {},
+    "automaticallyPlayVideos": "Automatisk uppspelning av videor",
+    "@automaticallyPlayVideos": {},
+    "auto": "Auto",
+    "@auto": {},
+    "autoPlayVideoSettingUpdated": "Inställningen för automatisk uppspelning av video har uppdaterats",
+    "@autoPlayVideoSettingUpdated": {},
+    "avatarUploadedSuccessfully": "Profilbilden har laddats upp.",
+    "@avatarUploadedSuccessfully": {},
+    "avaric": "Avariska",
+    "@avaric": {},
+    "films": "Filmer",
+    "@films": {},
+    "failedToSubscribe": "Kunde inte påbörja prenumeration. Försök igen.",
+    "@failedToSubscribe": {},
+    "failedToUpdateAutoPlayVideoSetting": "Kunde inte uppdatera inställningen för automatisk uppspelning av video",
+    "@failedToUpdateAutoPlayVideoSetting": {},
+    "featuresFoundOnThisPlatform": "Funktioner som finns på denna plattform",
+    "@featuresFoundOnThisPlatform": {},
+    "federationInformationDescription": "{entityname} är federerat från en annan plattform ({instanceName1} inom PeerTube-nätverket. Dess innehåll delas mellan de federerade plattformarna, vilket gör det tillgängligt på den aktuella instansen, {instanceName2}, samtidigt som principerna om decentralisering respekteras.",
+    "@federationInformationDescription": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            },
+            "instanceName1": {
+                "type": "String"
+            },
+            "instanceName2": {
+                "type": "String"
+            }
+        }
+    },
+    "deleteElement": "Ta bort {elementName}?",
+    "@deleteElement": {
+        "placeholders": {
+            "elementName": {
+                "type": "String"
+            }
+        }
+    },
+    "breaksServerRulesDescription": "Någonting som inte nämns ovan och innebär ett brott mot användaravtalet, uppförandekoden eller de allmänna serverreglerna.",
+    "@breaksServerRulesDescription": {},
+    "chineseSignLanguage": "Kinesiskt teckenspråk",
+    "@chineseSignLanguage": {},
+    "britishSignLanguage": "Brittiskt teckenspråk",
+    "@britishSignLanguage": {},
+    "cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": "Det går inte att ställa in \"öppet tillgänglig\" eller \"olistad\" för en spellista som inte är tilldelad en kanal.",
+    "@cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": {},
+    "changeEmail": "Byt e-postadress",
+    "@changeEmail": {},
+    "breton": "Bretonska",
+    "@breton": {},
+    "brightness": "Ljusstyrka",
+    "@brightness": {},
+    "bulgarian": "Bulgariska",
+    "@bulgarian": {},
+    "burmese": "Burmesiska",
+    "@burmese": {},
+    "cancel": "Avbryt",
+    "@cancel": {},
+    "captionReportDescription": "Ovanstående förekommer endast i textningen (ange vilken).",
+    "@captionReportDescription": {},
+    "captions": "Textning",
+    "@captions": {},
+    "catalan": "Katalanska",
+    "@catalan": {},
+    "categories": "Kategorier",
+    "@categories": {},
+    "chamorro": "Chamorro",
+    "@chamorro": {},
+    "channelName": "Kanalnamn",
+    "@channelName": {},
+    "channels": "Kanaler",
+    "@channels": {},
+    "chechen": "Tjetjenska",
+    "@chechen": {},
+    "chooseFromGallery": "Välj från galleriet",
+    "@chooseFromGallery": {},
+    "chuvash": "Tjuvasjiska",
+    "@chuvash": {},
+    "close": "Stäng",
+    "@close": {},
+    "closeVideo": "Stäng video",
+    "@closeVideo": {},
+    "comedy": "Humor",
+    "@comedy": {},
+    "comments": "Kommentarer",
+    "@comments": {},
+    "confirm": "Bekräfta",
+    "@confirm": {},
+    "confirmation": "Bekräftelse",
+    "@confirmation": {},
+    "confirmNewPassword": "Bekräfta nytt lösenord",
+    "@confirmNewPassword": {},
+    "connect": "Anslut",
+    "@connect": {},
+    "connectionSettings": "Anslutningsinställningar",
+    "@connectionSettings": {},
+    "content": "Innehåll",
+    "@content": {},
+    "contentLanguages": "Innehållsspråk",
+    "@contentLanguages": {},
+    "contentSettings": "Innehållsinställningar",
+    "@contentSettings": {},
+    "copyright": "Upphovsrätt",
+    "@copyright": {},
+    "cornish": "Korniska",
+    "@cornish": {},
+    "corsican": "Korsikanska",
+    "@corsican": {},
+    "createAPlaylist": "Skapa en spellista",
+    "@createAPlaylist": {},
+    "cree": "Cree",
+    "@cree": {},
+    "currentLives": "Pågående direktsändningar",
+    "@currentLives": {},
+    "currentPassword": "Nuvarande lösenord",
+    "@currentPassword": {},
+    "czech": "Tjeckiska",
+    "@czech": {},
+    "danish": "Danska",
+    "@danish": {},
+    "danishSignLanguage": "Danskt teckenspråk",
+    "@danishSignLanguage": {},
+    "daysAgo": "{number} dagar sedan",
+    "@daysAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "defaultPath": "Standardväg",
+    "@defaultPath": {},
+    "defineMyInterests": "Definiera mina intressen",
+    "@defineMyInterests": {},
+    "delete": "Ta bort",
+    "@delete": {},
+    "deleteAll": "Ta bort alla?",
+    "@deleteAll": {},
+    "deleteAccount": "Radera konto",
+    "@deleteAccount": {},
+    "deleted": "Raderat",
+    "@deleted": {},
+    "deleteFromHistory": "Ta bort från historiken",
+    "@deleteFromHistory": {},
+    "deletePlaylist": "Ta bort spellistan",
+    "@deletePlaylist": {},
+    "deletePlaylistConfirmation": "Vill du verkligen ta bort den här spellistan?",
+    "@deletePlaylistConfirmation": {},
+    "deleteElementConfirmation": "Vill du verkligen ta bort det här elementet?",
+    "@deleteElementConfirmation": {},
+    "deleteFromDownloads": "Ta bort från nedladdningar",
+    "@deleteFromDownloads": {},
+    "deleteThisAccount": "Radera kontot",
+    "@deleteThisAccount": {},
+    "description": "Beskrivning",
+    "@description": {},
+    "descriptionIsRequired": "Beskrivning krävs",
+    "@descriptionIsRequired": {},
+    "deselectAll": "Avmarkera alla",
+    "@deselectAll": {},
+    "dhivehi": "Divehi",
+    "@dhivehi": {},
+    "disableClosedCaptions": "Inaktivera undertexter",
+    "@disableClosedCaptions": {},
+    "discoverContent": "Upptäck innehåll",
+    "@discoverContent": {},
+    "display": "Visa",
+    "@display": {},
+    "displayName": "Visningsnamn",
+    "@displayName": {},
+    "displayOnly": "Visa endast:",
+    "@displayOnly": {},
+    "done": "Klar",
+    "@done": {},
+    "downloadFailed": "Nedladdningen misslyckades",
+    "@downloadFailed": {},
+    "downloading": "Hämtar ...",
+    "@downloading": {},
+    "downloadingWithProgress": "Hämtar ... {progress} %",
+    "@downloadingWithProgress": {
+        "placeholders": {
+            "progress": {
+                "type": "String"
+            }
+        }
+    },
+    "downloadIsNotEnabledForThisVideo": "Den här videon tillåter inte hämtning.",
+    "@downloadIsNotEnabledForThisVideo": {},
+    "downloadPath": "Hämta till (sökväg)",
+    "@downloadPath": {},
+    "downloads": "Hämtningar",
+    "@downloads": {},
+    "downloadSettings": "Inställningar för hämtningar",
+    "@downloadSettings": {},
+    "downloadTheVideo": "Hämta videon",
+    "@downloadTheVideo": {},
+    "doYouReallyWantToDeleteThisComment": "Vill du verkligen ta bort den här kommentaren?",
+    "@doYouReallyWantToDeleteThisComment": {},
+    "duration": "Längd",
+    "@duration": {},
+    "dutch": "Nederländska",
+    "@dutch": {},
+    "dzongkha": "Dzongkha",
+    "@dzongkha": {},
+    "edit": "Redigera",
+    "@edit": {},
+    "education": "Utbildning",
+    "@education": {},
+    "email": "E-post",
+    "@email": {},
+    "emailIsAwaitingEmailVerification": "{email} väntar på e-postbekräftelse",
+    "@emailIsAwaitingEmailVerification": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "emailUpdatedSuccessfully": "E-postadressen har uppdaterats: Kontrollera din e-post för att verifiera din nya e-postadress.",
+    "@emailUpdatedSuccessfully": {},
+    "enableClosedCaptions": "Aktivera undertexter",
+    "@enableClosedCaptions": {},
+    "endOfPlaylist": "Slut på spellistan",
+    "@endOfPlaylist": {},
+    "english": "Engelska",
+    "@english": {},
+    "enterADescriptionAboutYourself": "Skriv en introduktion till dig själv",
+    "@enterADescriptionAboutYourself": {},
+    "enterAUrl": "Ange en värd eller en URL (till exempel peertube.example.com eller https://peertube.example.com)",
+    "@enterAUrl": {},
+    "enterFullScreen": "Gå till helskärm",
+    "@enterFullScreen": {},
+    "entertainment": "Underhållning",
+    "@entertainment": {},
+    "enterYourCurrentPassword": "Ange ditt nuvarande lösenord",
+    "@enterYourCurrentPassword": {},
+    "enterYourDisplayName": "Ange ditt visningsnamn",
+    "@enterYourDisplayName": {},
+    "enterYourNewEmail": "Ange din nya e-postadress",
+    "@enterYourNewEmail": {},
+    "enterYourNewPassword": "Ange ditt nya lösenord",
+    "@enterYourNewPassword": {},
+    "entitynameFederatedFromThisPlatform": "{entityname} federerat från denna plattform:",
+    "@entitynameFederatedFromThisPlatform": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            }
+        }
+    },
+    "error": "Fel",
+    "@error": {
+        "placeholders": {
+            "errorContent": {
+                "type": "String"
+            }
+        }
+    },
+    "errorCommentNotPublished": "Fel. Kommentaren har inte publicerats: {error}",
+    "@errorCommentNotPublished": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "errorCommentNotRemoved": "Fel. Kommentaren har inte tagits bort: {error}",
+    "@errorCommentNotRemoved": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "errorWhileLoadingPlaylist": "Fel vid inläsning av spellista.",
+    "@errorWhileLoadingPlaylist": {},
+    "errorWord": "Fel",
+    "@errorWord": {},
+    "esperanto": "Esperanto",
+    "@esperanto": {},
+    "estonian": "Estniska",
+    "@estonian": {},
+    "ewe": "Ewe",
+    "@ewe": {},
+    "exitFullScreen": "Avsluta helskärm",
+    "@exitFullScreen": {},
+    "explore": "Utforska",
+    "@explore": {},
+    "explorePeertube": "Utforska PeerTube",
+    "@explorePeertube": {},
+    "failedToCaptureImage": "Kunde inte att ta en bild: {error}",
+    "@failedToCaptureImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToPickImage": "Kunde inte hämta bilden: {error}",
+    "@failedToPickImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToUnsubscribe": "Kunde inte avsluta prenumerationen. Försök igen.",
+    "@failedToUnsubscribe": {},
+    "failedToUploadAvatar": "Kunde inte läsa in profilbild: {error}",
+    "@failedToUploadAvatar": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "faroese": "Färöiska",
+    "@faroese": {},
+    "favoriteAccount": "Favoritkonto",
+    "@favoriteAccount": {},
+    "favoriteAccountDescription": "Favoritkontot är det konto som öppnas som standard när du startar programmet.",
+    "@favoriteAccountDescription": {},
+    "federationInformationTitle": "Information om federeringen",
+    "@federationInformationTitle": {},
+    "fewestLikes": "Färst gillamarkeringar",
+    "@fewestLikes": {},
+    "fewestViews": "Färst tittningar",
+    "@fewestViews": {},
+    "fieldRequired": "Detta fält är obligatoriskt",
+    "@fieldRequired": {},
+    "fijian": "Fijianska",
+    "@fijian": {},
+    "fileIsTooLarge": "Filen är för stor: maximal storlek är {size} KB",
+    "@fileIsTooLarge": {
+        "placeholders": {
+            "size": {
+                "type": "double",
+                "format": "compact"
+            }
+        }
+    },
+    "filterByMyInterestsWithCount": "Filtrera efter mina intressen ({count})",
+    "@filterByMyInterestsWithCount": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "findNewVideos": "Hitta nya videor",
+    "@findNewVideos": {},
+    "filterByMyInterests": "Filtrera efter mina intressen",
+    "@filterByMyInterests": {},
+    "finnish": "Finska",
+    "@finnish": {},
+    "finnishSignLanguage": "Finskt teckenspråk",
+    "@finnishSignLanguage": {},
+    "food": "Mat",
+    "@food": {},
+    "forgotMyPassword": "Jag har glömt mitt lösenord",
+    "@forgotMyPassword": {},
+    "forgotYourPassword": "Glömt ditt lösenord",
+    "@forgotYourPassword": {},
+    "forgotYourPasswordDescription": "Ange din e-postadress så skickar vi dig en länk för att återställa ditt lösenord.",
+    "@forgotYourPasswordDescription": {},
+    "french": "Franska",
+    "@french": {},
+    "frenchSignLanguage": "Franskt teckenspråk",
+    "@frenchSignLanguage": {},
+    "fulah": "Fula",
+    "@fulah": {},
+    "galician": "Galiciska",
+    "@galician": {},
+    "gaming": "Spel",
+    "@gaming": {},
+    "ganda": "Luganda",
+    "@ganda": {},
+    "georgian": "Georgiska",
+    "@georgian": {},
+    "german": "Tyska",
+    "@german": {},
+    "germanSignLanguage": "Tyskt teckenspråk",
+    "@germanSignLanguage": {},
+    "giveMyOpinion": "Min åsikt om appen",
+    "@giveMyOpinion": {},
+    "goToThisPlatform": "Gå till denna plattform",
+    "@goToThisPlatform": {},
+    "guarani": "Guaraní",
+    "@guarani": {},
+    "greek": "Grekiska",
+    "@greek": {},
+    "guadeloupeanCreoleFrench": "Guadeloupeansk kreolsk franska",
+    "@guadeloupeanCreoleFrench": {},
+    "gujarati": "Gujarati",
+    "@gujarati": {},
+    "h1080p": "1080p",
+    "@h1080p": {},
+    "h1440p": "1440p",
+    "@h1440p": {},
+    "h144p": "144p",
+    "@h144p": {},
+    "h240p": "240p",
+    "@h240p": {},
+    "h360p": "360p",
+    "@h360p": {},
+    "h480p": "480p",
+    "@h480p": {},
+    "h4k": "4k",
+    "@h4k": {},
+    "h720p": "720p",
+    "@h720p": {},
+    "haitian": "Haitisk kreol",
+    "@haitian": {},
+    "hatefulOrAbusive": "Hatiskt eller nedsättande",
+    "@hatefulOrAbusive": {},
+    "hatefulOrAbusiveDescription": "Innehåller nedsättande, rasistiskt eller sexistiskt språk eller bildspråk.",
+    "@hatefulOrAbusiveDescription": {},
+    "hausa": "Hausa",
+    "@hausa": {},
+    "hebrew": "Hebreiska",
+    "@hebrew": {},
+    "helperTextLogin": "Eller e-postadress. Exempel: mejl@exempel.se",
+    "@helperTextLogin": {},
+    "herero": "Herero",
+    "@herero": {},
+    "hide": "Döljs",
+    "@hide": {},
+    "hidePassword": "Dölj lösenord",
+    "@hidePassword": {},
+    "hindi": "Hindi",
+    "@hindi": {},
+    "hiriMotu": "Hiri motu",
+    "@hiriMotu": {},
+    "history": "Historik",
+    "@history": {},
+    "hottest": "Hetaste",
+    "@hottest": {},
+    "hoursAgo": "{number} timmar sedan",
+    "@hoursAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "howTo": "Instruktioner",
+    "@howTo": {},
+    "hungarian": "Ungerska",
+    "@hungarian": {},
+    "icelandic": "Isländska",
+    "@icelandic": {},
+    "igbo": "Igbo",
+    "@igbo": {},
+    "iKnowWhereToGo": "Jag vet vart jag ska gå",
+    "@iKnowWhereToGo": {},
+    "illustrationOfDifferentPeertubePlatforms": "Illustration av olika PeerTube-plattformar",
+    "@illustrationOfDifferentPeertubePlatforms": {},
+    "incorrectUsernameOrPassword": "Felaktigt användarnamn eller lösenord.",
+    "@incorrectUsernameOrPassword": {},
+    "indexUsedToDisplayTheListOfPeertubePlatforms": "Register som används för att visa listan över PeerTube-plattformar.",
+    "@indexUsedToDisplayTheListOfPeertubePlatforms": {},
+    "indonesian": "Indonesiska",
+    "@indonesian": {},
+    "infiniteScrollingDescription1": "Vissa appar använder oändlig rullning för att hålla dig kvar på skärmen längre. ",
+    "@infiniteScrollingDescription1": {},
+    "infiniteScrollingDescription2": "Vi har ersatt detta ”mörka mönster” (”krånglig gränssnitt”) med tydlig sidindelning. Detta gör antalet redan visade videor mer synliga. Det hjälper dig att sluta använda appen om du hellre vill göra något annat.",
+    "@infiniteScrollingDescription2": {},
+    "infiniteScrollingTitle": "PeerTube respekterar din uppmärksamhet",
+    "@infiniteScrollingTitle": {},
+    "inuktitut": "Inuktitut",
+    "@inuktitut": {},
+    "inupiaq": "Iñupiaq",
+    "@inupiaq": {},
+    "irish": "Iriska",
+    "@irish": {},
+    "italian": "Italienska",
+    "@italian": {},
+    "japanese": "Japanska",
+    "@japanese": {},
+    "japaneseSignLanguage": "Japanskt teckenspråk",
+    "@japaneseSignLanguage": {},
+    "javanese": "Javanesiska",
+    "@javanese": {},
+    "justNow": "alldeles nyss",
+    "@justNow": {},
+    "kabyle": "Kabyle",
+    "@kabyle": {},
+    "kalaallisut": "Kalaallisut",
+    "@kalaallisut": {},
+    "kannada": "Kannada",
+    "@kannada": {},
+    "kanuri": "Kanuri",
+    "@kanuri": {},
+    "kashmiri": "Kashmiri",
+    "@kashmiri": {},
+    "kazakh": "Kazakiska",
+    "@kazakh": {},
+    "khmer": "Khmer",
+    "@khmer": {},
+    "kids": "Barn",
+    "@kids": {},
+    "kikuyu": "Kikuyu",
+    "@kikuyu": {},
+    "kinyarwanda": "Rwanda",
+    "@kinyarwanda": {},
+    "kirghiz": "Kirgiziska",
+    "@kirghiz": {},
+    "klingon": "Klingon",
+    "@klingon": {},
+    "komi": "Komi",
+    "@komi": {},
+    "kongo": "Kikongo",
+    "@kongo": {},
+    "korean": "Koreanska",
+    "@korean": {},
+    "kotava": "Kotava",
+    "@kotava": {},
+    "kuanyama": "Kuanyama",
+    "@kuanyama": {},
+    "kurdish": "Kurdiska",
+    "@kurdish": {},
+    "language": "Engelska",
+    "@language": {},
+    "languageOfTheApp": "Appens språk",
+    "@languageOfTheApp": {},
+    "languagesSettings": "Språkinställningar",
+    "@languagesSettings": {},
+    "lao": "Lao",
+    "@lao": {},
+    "latin": "Latin",
+    "@latin": {},
+    "latvian": "Lettiska",
+    "@latvian": {},
+    "leastRecent": "Äldst",
+    "@leastRecent": {},
+    "leastRelevant": "Minst relevant",
+    "@leastRelevant": {},
+    "library": "Bibliotek",
+    "@library": {},
+    "lightTheme": "Ljust",
+    "@lightTheme": {},
+    "limburgan": "Limburgiska",
+    "@limburgan": {},
+    "lingala": "Lingala",
+    "@lingala": {},
+    "linkedToAccountAccountName": "Kopplat till konto: {accountName}",
+    "@linkedToAccountAccountName": {
+        "placeholders": {
+            "accountName": {
+                "type": "String"
+            }
+        }
+    },
+    "linkedToThePlatform": "Länkad till plattformen {platformHost}",
+    "@linkedToThePlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "linkedToThisDevice": "Kopplad till den här enheten",
+    "@linkedToThisDevice": {},
+    "lithuanian": "Litauiska",
+    "@lithuanian": {},
+    "live": "Direktsändning",
+    "@live": {},
+    "liveVideos": "Direktsändningar",
+    "@liveVideos": {},
+    "localAccount": "Lokalt konto",
+    "@localAccount": {},
+    "localAccountDescription": "Som standard skapas ett lokalt konto åt dig, som endast lagrar data på din telefon. Med det lokala kontot kan du upptäcka innehåll och få tillgång till funktioner som tittningshistorik och spellistan Titta senare.",
+    "@localAccountDescription": {},
+    "localAccountShortDescription": "Med ditt lokala konto kan du hantera din historik och din spellista Titta senare från din telefon.",
+    "@localAccountShortDescription": {},
+    "localVideos": "Lokala videor",
+    "@localVideos": {},
+    "login": "Logga in",
+    "@login": {},
+    "loginFailedPleaseCheckYourCredentialsAndTryAgain": "Kunde inte logga in. Kontrollera dina inloggningsuppgifter och försök igen.",
+    "@loginFailedPleaseCheckYourCredentialsAndTryAgain": {},
+    "loginToPlatformName": "Logga in på {platformName}",
+    "@loginToPlatformName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "logOut": "Logga ut",
+    "@logOut": {},
+    "lojban": "Lojban",
+    "@lojban": {},
+    "longestDuration": "Längsta varaktighet",
+    "@longestDuration": {},
+    "lubaKatanga": "Luba-Katanga",
+    "@lubaKatanga": {},
+    "luxembourgish": "Luxemburgiska",
+    "@luxembourgish": {},
+    "macedonian": "Makedonska",
+    "@macedonian": {},
+    "malagasy": "Malagassiska",
+    "@malagasy": {},
+    "malayalam": "Malayalam",
+    "@malayalam": {},
+    "malaymacrolanguage": "Malajiska",
+    "@malaymacrolanguage": {},
+    "maltese": "Maltesiska",
+    "@maltese": {},
+    "manageAccounts": "Hantera konton",
+    "@manageAccounts": {},
+    "manageTwoFactorAuthentication": "Hantera tvåfaktorsautentisering",
+    "@manageTwoFactorAuthentication": {},
+    "manx": "Manx",
+    "@manx": {},
+    "maori": "Maori",
+    "@maori": {},
+    "marathi": "Marathi",
+    "@marathi": {},
+    "marshallese": "Marshallesiska",
+    "@marshallese": {},
+    "mfaToken": "Tvåfaktorsautentiserings-token",
+    "@mfaToken": {},
+    "mfaTokenDescription": "Ange tvåfaktorsautentiseringskoden från din mobil-app",
+    "@mfaTokenDescription": {},
+    "minAgo": "för {number} minuter sedan",
+    "@minAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "mongolian": "Mongoliska",
+    "@mongolian": {},
+    "monthsAgo": "{number} månader sedan",
+    "@monthsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "moreFilters": "Fler filter",
+    "@moreFilters": {},
+    "mostLikes": "Mest gillade",
+    "@mostLikes": {},
+    "mostRecent": "Senaste",
+    "@mostRecent": {},
+    "music": "Musik",
+    "@music": {},
+    "mostViews": "Flest tittningar",
+    "@mostViews": {},
+    "myAccount": "Mitt konto",
+    "@myAccount": {},
+    "myAccounts": "Mina konton",
+    "@myAccounts": {},
+    "myInterests": "Mina intressen",
+    "@myInterests": {},
+    "myOtherPlatforms": "Mina andra plattformar",
+    "@myOtherPlatforms": {},
+    "myPlatforms": "Mina plattformar",
+    "@myPlatforms": {},
+    "myPlaylists": "Mina spellistor",
+    "@myPlaylists": {},
+    "mySubscriptions": "Mina prenumerationer",
+    "@mySubscriptions": {},
+    "name": "Namn",
+    "@name": {},
+    "nameAZ": "Namn (A-Ö)",
+    "@nameAZ": {},
+    "nameZA": "Namn (Ö-A)",
+    "@nameZA": {},
+    "nauru": "Nauruanska",
+    "@nauru": {},
+    "navajo": "Navajo",
+    "@navajo": {},
+    "navigateToAccount": "Gå till konto",
+    "@navigateToAccount": {},
+    "navigateToChannel": "Gå till kanal",
+    "@navigateToChannel": {},
+    "ndonga": "Ndonga",
+    "@ndonga": {},
+    "nepalimacrolanguage": "Nepali",
+    "@nepalimacrolanguage": {},
+    "newEmail": "Ny e-postadress",
+    "@newEmail": {},
+    "newest": "Senaste",
+    "@newest": {},
+    "newPassword": "Nytt lösenord",
+    "@newPassword": {},
+    "newPasswordsDoNotCorrespond": "Det nya lösenordet och det bekräftade lösenordet stämmer inte överens.",
+    "@newPasswordsDoNotCorrespond": {},
+    "newPlaylist": "Ny spellista",
+    "@newPlaylist": {},
+    "newsPolitics": "Nyheter och politik",
+    "@newsPolitics": {},
+    "next": "Nästa",
+    "@next": {},
+    "nextInPlaylist": "Nästa: {element}",
+    "@nextInPlaylist": {
+        "placeholders": {
+            "element": {
+                "type": "String"
+            }
+        }
+    },
+    "noComments": "Inga kommentarer.",
+    "@noComments": {},
+    "noDataAvailable": "Inga uppgifter tillgängliga.",
+    "@noDataAvailable": {},
+    "noFileFound": "Ingen fil hittades",
+    "@noFileFound": {},
+    "noInterestsDescription": "Välj minst ett intresse i inställningarna.",
+    "@noInterestsDescription": {},
+    "noInterestsTitle": "Inga intressen har ännu angetts",
+    "@noInterestsTitle": {},
+    "noInternetConnection": "Ingen internetanslutning",
+    "@noInternetConnection": {},
+    "nolinguisticcontent": "Inget språkligt innehåll",
+    "@nolinguisticcontent": {},
+    "noneChannel": "Ingen",
+    "@noneChannel": {},
+    "noPlatformsFound": "Inga plattformar hittades",
+    "@noPlatformsFound": {},
+    "noResult": "Inget resultat.",
+    "@noResult": {},
+    "normal": "Normal",
+    "@normal": {},
+    "northernSami": "Nordsamiska",
+    "@northernSami": {},
+    "northNdebele": "Nordndebele",
+    "@northNdebele": {},
+    "norwegian": "Norska",
+    "@norwegian": {},
+    "norwegianBokmal": "Bokmål",
+    "@norwegianBokmal": {},
+    "norwegianNynorsk": "Nynorska",
+    "@norwegianNynorsk": {},
+    "notNow": "Inte nu",
+    "@notNow": {},
+    "noUserFound": "inga användare hittades",
+    "@noUserFound": {},
+    "noVideoSelected": "Ingen video vald",
+    "@noVideoSelected": {},
+    "noVideosInHistoryYet": "Inga videor i historiken ännu",
+    "@noVideosInHistoryYet": {},
+    "noVideosInWatchLaterPlaylist": "Inga videor i spellistan Titta senare",
+    "@noVideosInWatchLaterPlaylist": {},
+    "nyanja": "Chichewa",
+    "@nyanja": {},
+    "occitan": "Occitanska",
+    "@occitan": {},
+    "off": "Av",
+    "@off": {},
+    "ojibwa": "Ojibwa",
+    "@ojibwa": {},
+    "oldest": "Äldsta",
+    "@oldest": {},
+    "onDate": "På {date}",
+    "@onDate": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
+    "oneDayAgo": "1 dag sedan",
+    "@oneDayAgo": {},
+    "oneHourAgo": "1 timme sedan",
+    "@oneHourAgo": {},
+    "oneMonthAgo": "1 månad sedan",
+    "@oneMonthAgo": {},
+    "onePlaylist": "1 spellista",
+    "@onePlaylist": {},
+    "oneReply": "1 svar",
+    "@oneReply": {},
+    "oneWeekAgo": "1 vecka sedan",
+    "@oneWeekAgo": {},
+    "oneYearAgo": "1 år sedan",
+    "@oneYearAgo": {},
+    "onHostPlatform": "På plattformen {platformHost}",
+    "@onHostPlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "onlineVideos": "Onlinevideor",
+    "@onlineVideos": {},
+    "onlyHttpsUrls": "Endast HTTPS-URL:er är tillåtna.",
+    "@onlyHttpsUrls": {},
+    "onThePlatform": "På plattformen {instanceName}",
+    "@onThePlatform": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "oriyamacrolanguage": "Oriya",
+    "@oriyamacrolanguage": {},
+    "oromo": "Oromo",
+    "@oromo": {},
+    "ossetian": "Ossetiska",
+    "@ossetian": {},
+    "pakistanSignLanguage": "Pakistanskt teckenspråk",
+    "@pakistanSignLanguage": {},
+    "panjabi": "Panjabi",
+    "@panjabi": {},
+    "password": "Lösenord",
+    "@password": {},
+    "passwordUpdatedSuccessfully": "Lösenordet har uppdaterats",
+    "@passwordUpdatedSuccessfully": {},
+    "pauseVideo": "Pausa video",
+    "@pauseVideo": {},
+    "peertubeOnBoardingDescription": "Med PeerTube har du valt att bli oberoende av de stora teknikföretagen! Mer än 1 700 oberoende videoplattformar finns tillgängliga för dig.",
+    "@peertubeOnBoardingDescription": {},
+    "peertubePlatforms": "PeerTube-plattformar",
+    "@peertubePlatforms": {},
+    "people": "Människor",
+    "@people": {},
+    "peopleCanFindYouUsingUsername": "Andra kan hitta dig med hjälp av @{username}@{host}",
+    "@peopleCanFindYouUsingUsername": {
+        "placeholders": {
+            "username": {
+                "type": "String"
+            },
+            "host": {
+                "type": "String"
+            }
+        }
+    },
+    "persian": "Persiska",
+    "@persian": {},
+    "phoneSettings": "Telefoninställningar",
+    "@phoneSettings": {},
+    "pin": "Fäst",
+    "@pin": {},
+    "plateformsHistory": "Plattformarnas historik",
+    "@plateformsHistory": {},
+    "platformBanner": "Plattformsbanner",
+    "@platformBanner": {},
+    "platformDeletionConfirmation": "Är du säker på att du vill ta bort {instanceName} från din lista över plattformar? För att komma åt den igen måste du söka efter den manuellt via applikationen.",
+    "@platformDeletionConfirmation": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformDoesNotAllowRemoteContent": "Din plattform tillåter inte att du tittar på innehåll från andra plattformar.",
+    "@platformDoesNotAllowRemoteContent": {},
+    "platformHistory": "Plattformens historik",
+    "@platformHistory": {},
+    "platformIndex": "Plattformsregister",
+    "@platformIndex": {},
+    "platformIndexHost": "Värd för plattformsregister",
+    "@platformIndexHost": {},
+    "platformInstanceName": "Plattform {platformName}",
+    "@platformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformIsNotResponding": "Plattformen {platformName} svarar inte, försök igen senare.",
+    "@platformIsNotResponding": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformKeepItInMyList": "Nej, behåll den i min lista",
+    "@platformKeepItInMyList": {},
+    "platformRemove": "Ja, ta bort plattformen",
+    "@platformRemove": {},
+    "platforms": "Plattformar",
+    "@platforms": {},
+    "platformUrl": "Värd eller URL för plattformen",
+    "@platformUrl": {},
+    "playAll": "Spela alla",
+    "@playAll": {},
+    "playbackSettings": "Uppspelningsinställningar",
+    "@playbackSettings": {},
+    "playlists": "Spellistor",
+    "@playlists": {},
+    "playlistThumbnail": "Miniatyrbild för spellista",
+    "@playlistThumbnail": {},
+    "playVideo": "Spela upp video",
+    "@playVideo": {},
+    "pleaseChooseAPlatform": "Välj en plattform för att komma till dess startsida.",
+    "@pleaseChooseAPlatform": {},
+    "pleaseContactYourPlatformAdministrator": "Kontakta din plattformsadministratör för mer information om tillgängliga alternativ.",
+    "@pleaseContactYourPlatformAdministrator": {},
+    "pleaseDescribeTheIssue": "Beskriv problemet …",
+    "@pleaseDescribeTheIssue": {},
+    "pleaseEnterAUrl": "Ange en värd eller URL",
+    "@pleaseEnterAUrl": {},
+    "pleaseEnterYourPassword": "Ange ditt lösenord.",
+    "@pleaseEnterYourPassword": {},
+    "pleaseEnterYourUsername": "Ange ditt användarnamn.",
+    "@pleaseEnterYourUsername": {},
+    "polish": "Polska",
+    "@polish": {},
+    "portugueseBrazilian": "Portugisiska (brasilianska)",
+    "@portugueseBrazilian": {},
+    "portuguesePortugal": "Portugisiska (Portugal)",
+    "@portuguesePortugal": {},
+    "presentation": "Presentation",
+    "@presentation": {},
+    "privacy": "Personuppgiftsskydd",
+    "@privacy": {},
+    "privacyBreachOrDoxxing": "Publicering av personuppgifter eller personliga dokument",
+    "@privacyBreachOrDoxxing": {},
+    "privacyBreachOrDoxxingDescription": "Innehåller personuppgifter som skulle kunna användas för att spåra, identifiera, kontakta eller stjäla någons identitet (till exempel namn, adress, telefonnummer, e-postadress, kort- eller bankuppgifter).",
+    "@privacyBreachOrDoxxingDescription": {},
+    "private": "Privat",
+    "@private": {},
+    "profileSettings": "Profilinställningar",
+    "@profileSettings": {},
+    "public": "Öppet tillgänglig",
+    "@public": {},
+    "pushto": "Pashto",
+    "@pushto": {},
+    "quechua": "Quechua",
+    "@quechua": {},
+    "recentlyAdded": "Nyligen tillagt",
+    "@recentlyAdded": {},
+    "redirection": "Åtkomst till plattformen {platformName}",
+    "@redirection": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "redirectionPlatform": "Du kommer till plattformssidan för {platformName} och lämnar Utforska.",
+    "@redirectionPlatform": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "reEnterYourNewPassword": "Ange ditt nya lösenord igen",
+    "@reEnterYourNewPassword": {},
+    "refreshList": "Uppdatera lista",
+    "@refreshList": {},
+    "relevance": "Relevans",
+    "@relevance": {},
+    "removeInstanceDialog": "Är du säker på att du vill ta bort {instanceName} från din lista över plattformar? Den kommer fortfarande att visas i din historik.",
+    "@removeInstanceDialog": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "removeInstanceDialogCancel": "Avbryt och återgå till min lista",
+    "@removeInstanceDialogCancel": {},
+    "removeInstanceDialogConfirm": "Ja, ta bort plattformen",
+    "@removeInstanceDialogConfirm": {},
+    "removeInstanceDialogHeader": "Bekräftelse",
+    "@removeInstanceDialogHeader": {},
+    "report": "Anmäl",
+    "@report": {},
+    "reportAComment": "Anmäl en kommentar",
+    "@reportAComment": {},
+    "reportAnAccount": "Anmäl ett konto",
+    "@reportAnAccount": {},
+    "reportAVideo": "Anmäl en video",
+    "@reportAVideo": {},
+    "reportBug": "Rapportera ett fel",
+    "@reportBug": {},
+    "reportVideo": "Anmäl video \"{videoName}\"",
+    "@reportVideo": {
+        "placeholders": {
+            "videoName": {
+                "type": "String"
+            }
+        }
+    },
+    "reset": "Återställ",
+    "@reset": {},
+    "resetFilters": "Återställ filter",
+    "@resetFilters": {},
+    "returnToHome": "Återgå till startsidan",
+    "@returnToHome": {},
+    "romanian": "Rumänska",
+    "@romanian": {},
+    "romansh": "Rätoromanska",
+    "@romansh": {},
+    "rundi": "Kirundi",
+    "@rundi": {},
+    "runningPlatform": "Körande plattform",
+    "@runningPlatform": {},
+    "russian": "Ryska",
+    "@russian": {},
+    "russianSignLanguage": "Ryskt teckenspråk",
+    "@russianSignLanguage": {},
+    "samoan": "Samoanska",
+    "@samoan": {},
+    "sango": "Sango",
+    "@sango": {},
+    "sardinian": "Sardiska",
+    "@sardinian": {},
+    "saudiArabianSignLanguage": "Saudiskt teckenspråk",
+    "@saudiArabianSignLanguage": {},
+    "saveProfile": "Spara profil",
+    "@saveProfile": {},
+    "saveToPlaylist": "Spara i spellista",
+    "@saveToPlaylist": {},
+    "saveVideoTo": "Lägg till videon i ...",
+    "@saveVideoTo": {},
+    "saveVideoToPlaylistDisplayname": "Lägg till videon i {playlistDisplayname}",
+    "@saveVideoToPlaylistDisplayname": {
+        "placeholders": {
+            "playlistDisplayname": {
+                "type": "String"
+            }
+        }
+    },
+    "scienceTechnology": "Vetenskap och teknik",
+    "@scienceTechnology": {},
+    "scottishGaelic": "Skotsk gäliska",
+    "@scottishGaelic": {},
+    "search": "Sök",
+    "@search": {},
+    "searchForAnotherPlatform": "Sök efter en annan plattform",
+    "@searchForAnotherPlatform": {},
+    "searchIndex": "Sökregister",
+    "@searchIndex": {},
+    "searchIndexHost": "Värd för sökregister",
+    "@searchIndexHost": {},
+    "searchIndexUsedToDisplayVideosInTheExploreSectionOfTheLocalAccount": "Sökregister som används för att visa videor i avdelningen Utforska i det lokala kontot.",
+    "@searchIndexUsedToDisplayVideosInTheExploreSectionOfTheLocalAccount": {},
+    "searchLanguage": "Sökspråk",
+    "@searchLanguage": {},
+    "searchPeertubeContent": "Sök efter PeerTube-innehåll",
+    "@searchPeertubeContent": {},
+    "searchPeertubePlatforms": "Sök på PeerTube-plattformar",
+    "@searchPeertubePlatforms": {},
+    "seeAll": "Se\nAlla",
+    "@seeAll": {},
+    "selectAll": "Välj alla",
+    "@selectAll": {},
+    "selectContentLanguages": "Välj innehållsspråk",
+    "@selectContentLanguages": {},
+    "selectDownloadDirectory": "Välj katalog för hämtning",
+    "@selectDownloadDirectory": {},
+    "selectionOfPopularContent": "Här är ett urval av populärt innehåll.",
+    "@selectionOfPopularContent": {},
+    "selectLanguage": "Välj språk",
+    "@selectLanguage": {},
+    "selectPlaybackSpeed": "Välj uppspelningshastighet",
+    "@selectPlaybackSpeed": {},
+    "selectTheme": "Välj tema",
+    "@selectTheme": {},
+    "sentryIsNotActivatedPleaseTryAgainLater": "Sentry är inte aktiverat. Försök igen senare.",
+    "@sentryIsNotActivatedPleaseTryAgainLater": {},
+    "sepiaDefeated": "Sepia gav upp",
+    "@sepiaDefeated": {},
+    "sepiaPeertubeMascot": "Sepia, PeerTubes maskot",
+    "@sepiaPeertubeMascot": {},
+    "sepiaPointing": "Peertubes maskot, Sepia, pekar",
+    "@sepiaPointing": {},
+    "sepiaTheCuttlefish": "Sepia, bläckfisken",
+    "@sepiaTheCuttlefish": {},
+    "serbian": "Serbiska",
+    "@serbian": {},
+    "serboCroatian": "Serbokroatiska",
+    "@serboCroatian": {},
+    "settings": "Inställningar",
+    "@settings": {},
+    "setYourPreferences": "Ställ in dina preferenser för att visa innehåll som passar dina intressen.",
+    "@setYourPreferences": {},
+    "share": "Dela",
+    "@share": {},
+    "shona": "Shona",
+    "@shona": {},
+    "shortestDuration": "Kortaste varaktighet",
+    "@shortestDuration": {},
+    "show": "Visa",
+    "@show": {},
+    "showFullHistory": "Visa hela historiken",
+    "@showFullHistory": {},
+    "showInformation": "Visa information",
+    "@showInformation": {},
+    "showLess": "Visa mindre",
+    "@showLess": {},
+    "showMeThisAgain": "Visa mig det igen",
+    "@showMeThisAgain": {},
+    "showMore": "Visa mer",
+    "@showMore": {},
+    "showMorePlatforms": "Visa fler plattformar",
+    "@showMorePlatforms": {},
+    "showMoreVideos": "Visa fler videor",
+    "@showMoreVideos": {},
+    "showPassword": "Visa lösenord",
+    "@showPassword": {},
+    "showPlatformFeatures": "Visa plattformens funktioner",
+    "@showPlatformFeatures": {},
+    "sichuanYi": "Sichuan Yi",
+    "@sichuanYi": {},
+    "similarVideos": "Liknande videor",
+    "@similarVideos": {},
+    "simplifiedChinese": "Förenklad kinesiska",
+    "@simplifiedChinese": {},
+    "sindhi": "Sindhi",
+    "@sindhi": {},
+    "sinhala": "Singalesiska",
+    "@sinhala": {},
+    "slovak": "Slovakiska",
+    "@slovak": {},
+    "slovenian": "Slovenska",
+    "@slovenian": {},
+    "somali": "Somaliska",
+    "@somali": {},
+    "southAfricanSignLanguage": "Sydafrikanskt teckenspråk",
+    "@southAfricanSignLanguage": {},
+    "southernSotho": "Sesotho",
+    "@southernSotho": {},
+    "southNdebele": "Sydndebele",
+    "@southNdebele": {},
+    "spamAdOrFalseNews": "Spam, reklam eller vilseledande information",
+    "@spamAdOrFalseNews": {},
+    "spamAdOrFalseNewsDescription": "Innehåller reklam, spam, medvetet vilseledande information eller på annat sätt missvisande miniatyrbild, text eller taggar. Uppge gärna trovärdiga källor för att anmäla bluffar.",
+    "@spamAdOrFalseNewsDescription": {},
+    "spanishLatinAmerica": "Spanska (Latinamerika)",
+    "@spanishLatinAmerica": {},
+    "spanishSpain": "Spanska (Spanien)",
+    "@spanishSpain": {},
+    "speed": "Hastighet",
+    "@speed": {},
+    "sports": "Sport",
+    "@sports": {},
+    "startAt": "Börja vid",
+    "@startAt": {},
+    "startDownload": "Börja hämtning",
+    "@startDownload": {},
+    "startsAt": "Börjar vid {duration}",
+    "@startsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "startsAtAndStopsAt": "Börjar vid {startDuration} och slutar vid {stopTime}",
+    "@startsAtAndStopsAt": {
+        "placeholders": {
+            "startDuration": {
+                "type": "String"
+            },
+            "stopTime": {
+                "type": "String"
+            }
+        }
+    },
+    "stopAt": "Sluta vid",
+    "@stopAt": {},
+    "stopsAt": "Sluta vid {duration}",
+    "@stopsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "submit": "Skicka",
+    "@submit": {},
+    "subscribe": "Prenumerera",
+    "@subscribe": {},
+    "subtitlesCc": "Undertext/CC",
+    "@subtitlesCc": {},
+    "success": "Lyckades",
+    "@success": {},
+    "sundanese": "Sundanesiska",
+    "@sundanese": {},
+    "support": "Stötta",
+    "@support": {},
+    "swahilimacrolanguage": "Swahili",
+    "@swahilimacrolanguage": {},
+    "swati": "SiSwati",
+    "@swati": {},
+    "swedish": "Svenska",
+    "@swedish": {},
+    "swedishSignLanguage": "Svenskt teckenspråk",
+    "@swedishSignLanguage": {},
+    "switchToPlatformInstanceName": "Växla till plattform {platformName}",
+    "@switchToPlatformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "switchToThisAccount": "Växla till det här kontot",
+    "@switchToThisAccount": {},
+    "systemTheme": "System",
+    "@systemTheme": {},
+    "tagalog": "Tagalog",
+    "@tagalog": {},
+    "tags": "Etiketter",
+    "@tags": {},
+    "tahitian": "Tahitiska",
+    "@tahitian": {},
+    "tajik": "Tadzjikiska",
+    "@tajik": {},
+    "takeAPhoto": "Ta ett foto",
+    "@takeAPhoto": {},
+    "tamil": "Tamil",
+    "@tamil": {},
+    "tatar": "Tatariska",
+    "@tatar": {},
+    "telugu": "Telugu",
+    "@telugu": {},
+    "thai": "Thai",
+    "@thai": {},
+    "thankYouForYourReport": "Tack för din anmälan eller rapport.",
+    "@thankYouForYourReport": {},
+    "theme": "Tema",
+    "@theme": {},
+    "themeMode": "Välj tema",
+    "@themeMode": {},
+    "thisChannelDoesNotHavePlaylists": "Den här kanalen har inga spellistor.",
+    "@thisChannelDoesNotHavePlaylists": {},
+    "thisCommentHasBeenDeleted": "Den här kommentaren har tagits bort",
+    "@thisCommentHasBeenDeleted": {},
+    "thisUrlDoesNotWork": "Denna URL fungerar inte: {error}",
+    "@thisUrlDoesNotWork": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "thumbnails": "Miniatyrbilder",
+    "@thumbnails": {},
+    "thumbnailsReportDescription": "Ovanstående kan endast ses i miniatyrbilderna.",
+    "@thumbnailsReportDescription": {},
+    "tibetan": "Tibetanska",
+    "@tibetan": {},
+    "tigrinya": "Tigrinska",
+    "@tigrinya": {},
+    "tokiPona": "Toki Pona",
+    "@tokiPona": {},
+    "tongaTongaIslands": "Tonganska",
+    "@tongaTongaIslands": {},
+    "totalChannels": "{channelscount} kanaler",
+    "@totalChannels": {
+        "placeholders": {
+            "channelscount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalComments": "{commentsCount} kommentarer",
+    "@totalComments": {
+        "placeholders": {
+            "commentsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalFollowers": "{followerscount} följare",
+    "@totalFollowers": {
+        "placeholders": {
+            "followerscount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalPlaylists": "{count} spellistor",
+    "@totalPlaylists": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "totalReplies": "{count} svar",
+    "@totalReplies": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "totalUsers": "{usersCount} användare",
+    "@totalUsers": {
+        "placeholders": {
+            "usersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalVideos": "{total} videor",
+    "@totalVideos": {
+        "placeholders": {
+            "total": {
+                "type": "String"
+            }
+        }
+    },
+    "totalViewers": "{viewers} tittare",
+    "@totalViewers": {
+        "placeholders": {
+            "viewers": {
+                "type": "String"
+            }
+        }
+    },
+    "totalViews": "{viewsCount} tittningar",
+    "@totalViews": {
+        "placeholders": {
+            "viewsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "traditionalChinese": "Traditionell kinesiska",
+    "@traditionalChinese": {},
+    "travels": "Resor",
+    "@travels": {},
+    "trending": "Populärt",
+    "@trending": {},
+    "tsonga": "Tsonga",
+    "@tsonga": {},
+    "tswana": "Setswana",
+    "@tswana": {},
+    "turkish": "Turkiska",
+    "@turkish": {},
+    "turkmen": "Turkmeniska",
+    "@turkmen": {},
+    "twi": "Twi",
+    "@twi": {},
+    "twoFactorAuthentication": "Tvåfaktorsautentisering",
+    "@twoFactorAuthentication": {},
+    "twoFactorAuthenticationDescription": "Tvåfaktorsautentisering innebär ett ytterligare skydd för ditt konto genom att kräva en sifferkod från en annan enhet (vanligen en mobiltelefon) när du loggar in.",
+    "@twoFactorAuthenticationDescription": {},
+    "uighur": "Uiguriska",
+    "@uighur": {},
+    "ukrainian": "Ukrainska",
+    "@ukrainian": {},
+    "unableToConnect": "Kunde inte ansluta",
+    "@unableToConnect": {},
+    "unauthorizedAction": "Obehörig åtgärd",
+    "@unauthorizedAction": {},
+    "unbookmarkedPlatforms": "Plattformar utan bokmärken",
+    "@unbookmarkedPlatforms": {},
+    "unknownLanguage": "Okänt språk",
+    "@unknownLanguage": {},
+    "unknownVersion": "Okänd version",
+    "@unknownVersion": {},
+    "unlisted": "Olistad",
+    "@unlisted": {},
+    "unpin": "Lossa",
+    "@unpin": {},
+    "unsubscribe": "Avsluta prenumeration",
+    "@unsubscribe": {},
+    "unsupportedVersion": "Version som inte stöds",
+    "@unsupportedVersion": {},
+    "updateMyInterests": "Uppdatera mina intressen",
+    "@updateMyInterests": {},
+    "updatePlaylist": "Uppdatera spellista",
+    "@updatePlaylist": {},
+    "urdu": "Urdu",
+    "@urdu": {},
+    "username": "Användarnamn",
+    "@username": {},
+    "uzbek": "Uzbekiska",
+    "@uzbek": {},
+    "valencian": "Valencianska",
+    "@valencian": {},
+    "vehicles": "Fordon",
+    "@vehicles": {},
+    "venda": "Venda",
+    "@venda": {},
+    "version": "Version",
+    "@version": {},
+    "versionTooOld": "Denna version av plattformen är för gammal.",
+    "@versionTooOld": {},
+    "videoChannel": "Video-kanal",
+    "@videoChannel": {},
+    "videoChannelBanner": "Video-kanalens banner",
+    "@videoChannelBanner": {},
+    "videoChannelFederatedFromThisPlatform": "Video-kanal federerad från denna plattform:",
+    "@videoChannelFederatedFromThisPlatform": {},
+    "videochannelFollowersCount": "{followersCount} följare",
+    "@videochannelFollowersCount": {
+        "placeholders": {
+            "followersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "videoChannelManagedBy": "Video-kanal som sköts av",
+    "@videoChannelManagedBy": {},
+    "videoDeletedFromDownloads": "Video borttagen från hämtningar",
+    "@videoDeletedFromDownloads": {},
+    "videoFilters": "Videofilter",
+    "@videoFilters": {},
+    "videoItem": "Video-objekt",
+    "@videoItem": {},
+    "videoList": "Video-lista",
+    "@videoList": {},
+    "videoRemovedFromPlaylist": "Video från {displayname} borttagen",
+    "@videoRemovedFromPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "videos": "Videor",
+    "@videos": {},
+    "videoSettings": "Video-inställningar",
+    "@videoSettings": {},
+    "vietnamese": "Vietnamesiska",
+    "@vietnamese": {},
+    "views": "tittningar",
+    "@views": {},
+    "violentOrRepulsive": "Våldsamt eller motbjudande",
+    "@violentOrRepulsive": {},
+    "vodVideos": "VOD-videor",
+    "@vodVideos": {},
+    "volume": "Volym",
+    "@volume": {},
+    "walloon": "Vallonska",
+    "@walloon": {},
+    "watchLater": "Titta senare",
+    "@watchLater": {},
+    "watchThisVideo": "Titta på den här videon",
+    "@watchThisVideo": {},
+    "weeksAgo": "{number} veckor sedan",
+    "@weeksAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "welcomeOnPeertube": "Välkommen till PeerTube!",
+    "@welcomeOnPeertube": {},
+    "welsh": "Kymriska",
+    "@welsh": {},
+    "weRecommendUsingiOSMinVersion": "Din enhet kör en äldre version av iOS. Vi rekommenderar att du använder iOS version {iosMinVersion} eller senare för bästa upplevelse.",
+    "@weRecommendUsingiOSMinVersion": {
+        "placeholders": {
+            "iosMinVersion": {
+                "type": "String"
+            }
+        }
+    },
+    "westernFrisian": "Västfrisiska",
+    "@westernFrisian": {},
+    "wolof": "Wolof",
+    "@wolof": {},
+    "wordSeparator": " ",
+    "@wordSeparator": {},
+    "worstMatch": "Sämsta match",
+    "@worstMatch": {},
+    "xhosa": "Xhosa",
+    "@xhosa": {},
+    "yearsAgo": "{number} år sedan",
+    "@yearsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "yiddish": "Jiddisch",
+    "@yiddish": {},
+    "yoruba": "Yoruba",
+    "@yoruba": {},
+    "youAreAboutToDeleteThisAccount": "Du är på väg att radera detta konto. Detta kommer att avsluta sessionen för kontot.",
+    "@youAreAboutToDeleteThisAccount": {},
+    "youAreCurrentlyOnThePlatform": "Du befinner dig för närvarande på plattformen:",
+    "@youAreCurrentlyOnThePlatform": {},
+    "youCanTSelectMoreThan20Items": "Du kan inte välja fler än 20 poster om du inte väljer alla.",
+    "@youCanTSelectMoreThan20Items": {},
+    "youHaveBeenDisconnectedFromYourAccountPleaseLogInAgain": "Du har blivit frånkopplad från ditt konto. Logga in igen.",
+    "@youHaveBeenDisconnectedFromYourAccountPleaseLogInAgain": {},
+    "yourCurrentEmailIs": "Din nuvarande e-postadress är {userEmail}. Den visas aldrig för allmänheten.",
+    "@yourCurrentEmailIs": {
+        "placeholders": {
+            "userEmail": {
+                "type": "String"
+            }
+        }
+    },
+    "yourDeviceIsNotOfficiallySupported": "Din enhet stöds inte officiellt.",
+    "@yourDeviceIsNotOfficiallySupported": {},
+    "yourOtherAccounts": "Dina andra konton",
+    "@yourOtherAccounts": {},
+    "yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": "Din anmälan eller rapport kommer att skickas till moderatorerna på {currenthost} och vidarebefordras även till videokällan ({otherHost}).",
+    "@yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            },
+            "otherHost": {
+                "type": "String"
+            }
+        }
+    },
+    "youWillNoLongerBeAbleToWatchThisVideoOffline": "Du kommer inte längre kunna titta på den här videon offline.",
+    "@youWillNoLongerBeAbleToWatchThisVideoOffline": {},
+    "zhuang": "Zhuang",
+    "@zhuang": {},
+    "zulu": "Zulu",
+    "@zulu": {},
+    "breaksServerRules": "Brott mot serverregler",
+    "@breaksServerRules": {},
+    "changePassword": "Ändra lösenord",
+    "@changePassword": {},
+    "comment": "Kommentar",
+    "@comment": {},
+    "croatian": "Kroatiska",
+    "@croatian": {},
+    "chinese": "Kinesiska",
+    "@chinese": {},
+    "copyrightDescription": "Inkräktar på din upphovsrätt enligt de lagar som gäller där servern finns.",
+    "@copyrightDescription": {},
+    "darkTheme": "Mörkt",
+    "@darkTheme": {},
+    "contentLanguagesDescription": "Visa endast videor och undertexter på följande språk",
+    "@contentLanguagesDescription": {},
+    "czechSignLanguage": "Tjeckiskt teckenspråk",
+    "@czechSignLanguage": {},
+    "deleteAllConfirmation": "Vill du verkligen ta bort alla element?",
+    "@deleteAllConfirmation": {},
+    "setAsFavoriteAccount": "Ställ in som favoritkonto",
+    "@setAsFavoriteAccount": {},
+    "toInstanceName": "till {instanceName}",
+    "@toInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "totalVideosDisplayed": "{totalVideos} visade videor",
+    "@totalVideosDisplayed": {
+        "placeholders": {
+            "totalVideos": {
+                "type": "String"
+            }
+        }
+    },
+    "videoAddedInPlaylist": "Video tillagd i {displayname}",
+    "@videoAddedInPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "videoProgressIndicator": "Förloppsindikator för video",
+    "@videoProgressIndicator": {},
+    "violentOrRepulsiveDescription": "Innehåller stötande, våldsamt eller grovt språk eller bildspråk.",
+    "@violentOrRepulsiveDescription": {},
+    "weRecommendUsingAndroidMinVersion": "Din enhet kör en äldre version av Android. Vi rekommenderar att du använder Android version {androidMinVersion} eller senare för bästa upplevelse.",
+    "@weRecommendUsingAndroidMinVersion": {
+        "placeholders": {
+            "androidMinVersion": {
+                "type": "String"
+            }
+        }
+    },
+    "youAreAboutToLogOut": "Du är på väg att logga ut. Detta avslutar sessionen för kontot.",
+    "@youAreAboutToLogOut": {},
+    "yourReportWillBeSentToModeratorsOfCurrenthost": "Din anmälan eller rapport kommer att skickas till moderatorerna på {currenthost}.",
+    "@yourReportWillBeSentToModeratorsOfCurrenthost": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            }
+        }
+    },
+    "azerbaijani": "Azerbajdzjanska",
+    "@azerbaijani": {},
+    "back": "Tillbaka",
+    "@back": {},
+    "bambara": "Bambara",
+    "@bambara": {},
+    "bashkir": "Basjkiriska",
+    "@bashkir": {},
+    "basque": "Baskiska",
+    "@basque": {},
+    "belarusian": "Vitryska",
+    "@belarusian": {},
+    "bengali": "Bengali",
+    "@bengali": {},
+    "bislama": "Bislama",
+    "@bislama": {},
+    "bosnian": "Bosniska",
+    "@bosnian": {},
+    "aymara": "Aymara",
+    "@aymara": {},
+    "brazilianSignLanguage": "Brasilianskt teckenspråk",
+    "@brazilianSignLanguage": {},
+    "bestMatch": "Bästa match",
+    "@bestMatch": {},
+    "bookmarkedPlatforms": "Plattformar med bokmärken",
+    "@bookmarkedPlatforms": {},
+    "backToExplore": "Tillbaka till Utforska",
+    "@backToExplore": {},
+    "theVerificationCodeIsNotValid": "Verifieringskoden är ogiltig.",
+    "@theVerificationCodeIsNotValid": {},
+    "downloadHasCompletedSuccessfully": "Nedladdningen av \"{videoName}\" har slutförts.",
+    "@downloadHasCompletedSuccessfully": {
+        "placeholders": {
+            "videoName": {
+                "type": "String"
+            }
+        }
+    },
+    "loginInProgress": "Inloggning pågår ...",
+    "@loginInProgress": {},
+    "orSignInWith": "Eller logga in med",
+    "@orSignInWith": {},
+    "connectedAccountDescriptionAppbarDialog": "Vill du prenumerera på en kanal? Även komma åt din historik från din dator? Skapa ett konto på den PeerTube-plattform du föredrar!",
+    "@connectedAccountDescriptionAppbarDialog": {},
+    "discoverPlatforms": "upptäck plattformar",
+    "@discoverPlatforms": {},
+    "keepControlOverYourVideos": "Behåll kontrollen över dina videor",
+    "@keepControlOverYourVideos": {},
+    "thisDataIsOnlyStoredOnYourPhone": "Dessa uppgifter lagras endast på din telefon.",
+    "@thisDataIsOnlyStoredOnYourPhone": {},
+    "whatIsALocalAccount": "Vad är ett lokalt konto?",
+    "@whatIsALocalAccount": {},
+    "yourLocalAccountAllowsYouTo": "Med ditt lokala konto kan du:",
+    "@yourLocalAccountAllowsYouTo": {},
+    "yourLocalAccountAllowsYouTo1": "upptäcka nya videor",
+    "@yourLocalAccountAllowsYouTo1": {},
+    "yourLocalAccountAllowsYouTo2": "visa din historik",
+    "@yourLocalAccountAllowsYouTo2": {},
+    "yourLocalAccountAllowsYouTo3": "lägga till videor att titta på senare",
+    "@yourLocalAccountAllowsYouTo3": {},
+    "add": "Lägg till",
+    "@add": {},
+    "addACaption": "Lägg till textning",
+    "@addACaption": {},
+    "addAChapter": "Lägg till ett kapitel",
+    "@addAChapter": {},
+    "addEditor": "Lägg till en redaktör",
+    "@addEditor": {},
+    "allowedExtensions": "Tillåtna tillägg: {authorizedExtensions}",
+    "@allowedExtensions": {
+        "placeholders": {
+            "authorizedExtensions": {
+                "type": "String"
+            }
+        }
+    },
+    "avatar": "Profilbild",
+    "@avatar": {},
+    "avatarDeleted": "Profilbilden har raderats",
+    "@avatarDeleted": {},
+    "banner": "Omslagsbild",
+    "@banner": {},
+    "bannerUploadedSuccessfully": "Omslagsbilden laddades upp",
+    "@bannerUploadedSuccessfully": {},
+    "cancelUpload": "Avbryt uppladdning",
+    "@cancelUpload": {},
+    "cancelUploadDescription": "Detta kommer att avbryta uppladdningen och radera alla ofärdiga delar.",
+    "@cancelUploadDescription": {},
+    "captionsCount": "{captionsLength} undertexter",
+    "@captionsCount": {
+        "placeholders": {
+            "captionsLength": {
+                "type": "int"
+            }
+        }
+    },
+    "changeOwnership": "Ändra ägarskap",
+    "@changeOwnership": {},
+    "channelCreatedSuccessfully": "Kanal skapad",
+    "@channelCreatedSuccessfully": {},
+    "channelDeletionDescription": "Det kommer att radera videor som laddats upp i denna kanal, och du kommer inte att kunna skapa en annan kanal eller ett annat konto med samma namn som det nuvarande \"{videochannelName}\".",
+    "@channelDeletionDescription": {
+        "placeholders": {
+            "videochannelName": {
+                "type": "String"
+            }
+        }
+    },
+    "channelDeletionHint": "Skriv in namnet på videokanalen \"{channelName}\" för att bekräfta",
+    "@channelDeletionHint": {
+        "placeholders": {
+            "channelName": {
+                "type": "String"
+            }
+        }
+    },
+    "channelNameAlreadyExistsOnThisPlatform": "Kanalnamnet \"{name}\" finns redan på denna plattform.",
+    "@channelNameAlreadyExistsOnThisPlatform": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "chapterDeletionDescription": "Vill du verkligen ta bort kapitlet \"{chapterTitle}\"?",
+    "@chapterDeletionDescription": {
+        "placeholders": {
+            "chapterTitle": {
+                "type": "String"
+            }
+        }
+    },
+    "chapters": "Kapitel",
+    "@chapters": {},
+    "chaptersCount": "{chaptersLength} kapitel",
+    "@chaptersCount": {
+        "placeholders": {
+            "chaptersLength": {
+                "type": "int"
+            }
+        }
+    },
+    "chooseAFile": "Välj en fil",
+    "@chooseAFile": {},
+    "confirmDeleteCaption": "Är du säker på att du vill ta bort undertexten \"{languagename}\"?",
+    "@confirmDeleteCaption": {
+        "placeholders": {
+            "languagename": {
+                "type": "String"
+            }
+        }
+    },
+    "create": "Skapa",
+    "@create": {},
+    "createChannel": "Skapa kanalen",
+    "@createChannel": {},
+    "createVideosLocalAccountMessage": "För att skapa videor på PeerTube måste du ansluta till en plattform.",
+    "@createVideosLocalAccountMessage": {},
+    "creator": "Skapare",
+    "@creator": {},
+    "currentEditors": "Nuvarande redaktörer",
+    "@currentEditors": {},
+    "currentFile": "Aktuell fil",
+    "@currentFile": {},
+    "deleteTheChannel": "Radera kanalen",
+    "@deleteTheChannel": {},
+    "deleteTheVideo": "Ta bort videon",
+    "@deleteTheVideo": {},
+    "deleteVideoConfirmation": "Är du säker på att du vill ta bort den här videon? Den här åtgärden kan inte ångras.",
+    "@deleteVideoConfirmation": {},
+    "editChapter": "Redigera kapitel",
+    "@editChapter": {},
+    "editors": "Redaktörer",
+    "@editors": {},
+    "editorsCan": "Redaktörer kan:",
+    "@editorsCan": {},
+    "editTitle": "Redigera {title}",
+    "@editTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "exampleMyChannel": "Exempel: min_kanal",
+    "@exampleMyChannel": {},
+    "exceededDailyQuotaMessage": "Denna fil är {filesize} men du har bara {storageRemaining} kvar idag.",
+    "@exceededDailyQuotaMessage": {
+        "placeholders": {
+            "filesize": {
+                "type": "String"
+            },
+            "storageRemaining": {
+                "type": "String"
+            }
+        }
+    },
+    "exceededQuotaMessage": "Denna fil är {filesize} men du har bara {storageRemaining} kvar.",
+    "@exceededQuotaMessage": {
+        "placeholders": {
+            "filesize": {
+                "type": "String"
+            },
+            "storageRemaining": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToUploadBanner": "Det gick inte att ladda upp omslagsbilden: {error}",
+    "@failedToUploadBanner": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "featureUnavailable": "Funktionen är inte tillgänglig",
+    "@featureUnavailable": {},
+    "fileTooLarge": "Filen är för stor: {fileSize}.",
+    "@fileTooLarge": {
+        "placeholders": {
+            "fileSize": {
+                "type": "String"
+            }
+        }
+    },
+    "goLive": "Starta sändning",
+    "@goLive": {},
+    "imageDeletedSuccessfully": "Bilden har tagits bort",
+    "@imageDeletedSuccessfully": {},
+    "imageDeletionFailed": "Bilden kunde inte tas bort",
+    "@imageDeletionFailed": {},
+    "images": "Bilder",
+    "@images": {},
+    "importFromUrl": "Importera från URL",
+    "@importFromUrl": {},
+    "informations": "Information",
+    "@informations": {},
+    "invalidFormatVideoChannelName": "Namnet får innehålla gemener, siffror, punkter samt understreck.",
+    "@invalidFormatVideoChannelName": {},
+    "lastChannelDeletionError": "Det är inte möjligt att radera den sista kanalen i kontot.",
+    "@lastChannelDeletionError": {},
+    "loginRequired": "Inloggning krävs",
+    "@loginRequired": {},
+    "logInToAPlatform": "Logga in på en plattform",
+    "@logInToAPlatform": {},
+    "manage": "Hantera",
+    "@manage": {},
+    "manageChannel": "Hantera kanal",
+    "@manageChannel": {},
+    "manageTheChannel": "Hantera kanalen",
+    "@manageTheChannel": {},
+    "maximumAllowedSize": "Största tillåtna storlek: {maxSize}",
+    "@maximumAllowedSize": {
+        "placeholders": {
+            "maxSize": {
+                "type": "String"
+            }
+        }
+    },
+    "myChannels": "Mina kanaler",
+    "@myChannels": {},
+    "myVideos": "Mina videor",
+    "@myVideos": {},
+    "nameDoesNotMatch": "Namnet stämmer inte överens.",
+    "@nameDoesNotMatch": {},
+    "newVideo": "Ny video",
+    "@newVideo": {},
+    "newVideoChannel": "Ny videokanal",
+    "@newVideoChannel": {},
+    "noBannerSet": "Ingen omslagsbild satt",
+    "@noBannerSet": {},
+    "noCaptionAdded": "Ingen textning tillagd",
+    "@noCaptionAdded": {},
+    "noChaptersAdded": "Inga kapitel har lagts till",
+    "@noChaptersAdded": {},
+    "noEditorsAtTheMoment": "Inga redaktörer för tillfället",
+    "@noEditorsAtTheMoment": {},
+    "noPlatformSelected": "Ingen plattform vald",
+    "@noPlatformSelected": {},
+    "notSet": "Inte inställt",
+    "@notSet": {},
+    "noUploadLimits": "Inga uppladdningsbegränsningar.",
+    "@noUploadLimits": {},
+    "noVideosHaveBeenUploadedYet": "Inga videor har laddats upp ännu.",
+    "@noVideosHaveBeenUploadedYet": {},
+    "owner": "Ägare",
+    "@owner": {},
+    "pauseUpload": "Gör en paus i uppladdningen",
+    "@pauseUpload": {},
+    "preview": "Förhandsvisning",
+    "@preview": {},
+    "publish": "Publicera",
+    "@publish": {},
+    "publishVideosInThisChannel": "• Publicera videor i kanalen",
+    "@publishVideosInThisChannel": {},
+    "quotaExceeded": "Videokvoten har överskridits",
+    "@quotaExceeded": {},
+    "recordAVideo": "Spela in en video",
+    "@recordAVideo": {},
+    "removeAvatar": "Ta bort profilbilden",
+    "@removeAvatar": {},
+    "removeBanner": "Ta bort omslagsbilden",
+    "@removeBanner": {},
+    "replace": "Ersätt",
+    "@replace": {},
+    "resumeUpload": "Fortsätt uppladdningen",
+    "@resumeUpload": {},
+    "retry": "Försök igen",
+    "@retry": {},
+    "save": "Spara",
+    "@save": {},
+    "thisFeatureIsNotAvailableYet": "Funktionen är inte tillgänglig än.",
+    "@thisFeatureIsNotAvailableYet": {},
+    "thisFileTypeIsNotAllowed": "Filtypen är inte tillåten.",
+    "@thisFileTypeIsNotAllowed": {},
+    "thisTimecodeAlreadyExists": "Tidskoden finns redan",
+    "@thisTimecodeAlreadyExists": {},
+    "timecodeExceedsVideoDuration": "Tidskoden är större än videons längd",
+    "@timecodeExceedsVideoDuration": {},
+    "title": "Titel",
+    "@title": {},
+    "toUseThisFeatureGoToThePeertubeWebApplication": "För att använda den här funktionen, använd Peertube i webbläsaren.",
+    "@toUseThisFeatureGoToThePeertubeWebApplication": {},
+    "update": "Uppdatera",
+    "@update": {},
+    "updateAvatar": "Byt profilbild",
+    "@updateAvatar": {},
+    "updateBanner": "Byt omslagsbild",
+    "@updateBanner": {},
+    "uplaodANewBanner": "Ladda upp en ny omslagsbild",
+    "@uplaodANewBanner": {},
+    "uploadANewAvatar": "Ladda upp en ny profilbild",
+    "@uploadANewAvatar": {},
+    "uploadCanceled": "Uppladdningen avbruten",
+    "@uploadCanceled": {},
+    "uploadFailed": "Uppladdningen misslyckades",
+    "@uploadFailed": {},
+    "uploadFile": "Ladda upp fil",
+    "@uploadFile": {},
+    "uploadInProgress": "Uppladdning pågår ⋅ {progress} %",
+    "@uploadInProgress": {
+        "placeholders": {
+            "progress": {
+                "type": "String"
+            }
+        }
+    },
+    "uploadInProgressError": "Det pågår minst en uppladdning i det aktuella kontot. Du kan inte byta konto förrän alla uppladdningar har slutförts, pausats eller avbrutits.",
+    "@uploadInProgressError": {},
+    "uploadPaused": "Uppladdningen har satts på paus",
+    "@uploadPaused": {},
+    "videoDeletedSuccessfully": "Videon har raderats",
+    "@videoDeletedSuccessfully": {},
+    "viewAllMyChannels": "Visa alla mina kanaler",
+    "@viewAllMyChannels": {},
+    "viewChannelActivity": "Visa kanalaktivitet",
+    "@viewChannelActivity": {},
+    "viewVideoActivity": "Visa videoaktivitet",
+    "@viewVideoActivity": {},
+    "youHaveRemainingToday": "Du har {storageInBytes} kvar idag.",
+    "@youHaveRemainingToday": {
+        "placeholders": {
+            "storageInBytes": {
+                "type": "String"
+            }
+        }
+    },
+    "youHaveStorageRemaining": "Du har {storageInBytes} kvar.",
+    "@youHaveStorageRemaining": {
+        "placeholders": {
+            "storageInBytes": {
+                "type": "String"
+            }
+        }
+    },
+    "youHaveTotalRemainingIncludingDailyToday": "Du har {totalStorageInBytes} kvar, inklusive {dailyStorageInBytes} idag.",
+    "@youHaveTotalRemainingIncludingDailyToday": {
+        "placeholders": {
+            "totalStorageInBytes": {
+                "type": "String"
+            },
+            "dailyStorageInBytes": {
+                "type": "String"
+            }
+        }
+    },
+    "yourQuotaIsExhausted": "Din kvot är överskriden.",
+    "@yourQuotaIsExhausted": {},
+    "manageUpdateOrDeleteVideosCommentsPlaylistsOfThisChannel": "Hantera, uppdatera eller ta bort videor, kommentarer och spellistor i kanalen",
+    "@manageUpdateOrDeleteVideosCommentsPlaylistsOfThisChannel": {},
+    "addOrDeleteChannelSynchronization": "• Lägg till eller ta bort kanalsynkronisering",
+    "@addOrDeleteChannelSynchronization": {},
+    "updateInformationOfThisChannelTitleDescriptionBanner": "Uppdatera information om kanalen (titel, beskrivning, omslagsbild ...)",
+    "@updateInformationOfThisChannelTitleDescriptionBanner": {},
+    "butEditorsCannot": "Men redaktörer kan inte:",
+    "@butEditorsCannot": {},
+    "deleteTheChannelEditor": "• Radera kanalen",
+    "@deleteTheChannelEditor": {},
+    "addOrRemoveOtherEditors": "• Lägg till eller ta bort andra redaktörer",
+    "@addOrRemoveOtherEditors": {},
+    "selectAVideoChannel": "Välj en videokanal",
+    "@selectAVideoChannel": {},
+    "startUpload": "Påbörja uppladdning",
+    "@startUpload": {},
+    "channelSelection": "Kanalval",
+    "@channelSelection": {},
+    "publishMyVideo": "Publicera min video",
+    "@publishMyVideo": {},
+    "noThumbnailSet": "Ingen miniatyrbild är satt",
+    "@noThumbnailSet": {},
+    "deleteImage": "Ta bort bild",
+    "@deleteImage": {},
+    "uploadImage": "Ladda upp bild",
+    "@uploadImage": {},
+    "changeImage": "Byt bild",
+    "@changeImage": {},
+    "willBeCreatedOnSave": "Skapas när du sparar",
+    "@willBeCreatedOnSave": {},
+    "willBeDeletedOnSave": "Raderas när du sparar",
+    "@willBeDeletedOnSave": {},
+    "willBeUpdatedOnSave": "Uppdateras när du sparar",
+    "@willBeUpdatedOnSave": {},
+    "timecodeMmSsOrHhMmSs": "Tidskod (MM:SS eller TT:MM:SS)",
+    "@timecodeMmSsOrHhMmSs": {},
+    "updateVideo": "Uppdatera video",
+    "@updateVideo": {},
+    "noTags": "Inga etiketter",
+    "@noTags": {},
+    "manageTags": "Hantera etiketter",
+    "@manageTags": {},
+    "twoTo30Characters": "2–30 tecken",
+    "@twoTo30Characters": {},
+    "maximumOf5TagsReached": "Endast fem etiketter kan tilldelas",
+    "@maximumOf5TagsReached": {},
+    "tagMustBeBetween2And30CharactersLong": "Etiketten måste vara mellan 2 och 30 tecken lång",
+    "@tagMustBeBetween2And30CharactersLong": {},
+    "thisTagHasAlreadyBeenAdded": "Den här etiketten har redan tilldelats",
+    "@thisTagHasAlreadyBeenAdded": {},
+    "addedTags": "Tilldelade etiketter ({totalTags}/5):",
+    "@addedTags": {
+        "placeholders": {
+            "totalTags": {
+                "type": "int"
+            }
+        }
+    },
+    "videoPassword": "Videolösenord",
+    "@videoPassword": {},
+    "enterAPasswordToProtectYourVideo": "Ange ett lösenord för att skydda din video",
+    "@enterAPasswordToProtectYourVideo": {},
+    "thePasswordMustContainAtLeast2Characters": "Lösenordet måste vara minst 2 tecken långt.",
+    "@thePasswordMustContainAtLeast2Characters": {},
+    "enterTheVideoTitle": "Ange videotiteln",
+    "@enterTheVideoTitle": {},
+    "theTitleMustBeBetween3And120CharactersLong": "Titeln måste vara mellan 3 och 120 tecken lång.",
+    "@theTitleMustBeBetween3And120CharactersLong": {},
+    "enterADescription": "Ange en beskrivning",
+    "@enterADescription": {},
+    "licence": "Licens",
+    "@licence": {},
+    "noLicence": "Ingen licens",
+    "@noLicence": {},
+    "noPrivacy": "Ingen integritet",
+    "@noPrivacy": {},
+    "category": "Kategori",
+    "@category": {},
+    "noCategory": "Inga kategorier",
+    "@noCategory": {},
+    "noLanguage": "Inget språk",
+    "@noLanguage": {},
+    "theVideoFileNoLongerExists": "Videofilen finns inte längre",
+    "@theVideoFileNoLongerExists": {},
+    "loadingVideo": "Laddar videon ...",
+    "@loadingVideo": {},
+    "unvailableStudioDescription": "Vill du klippa den här videon? Lägga till en intro? Använd PeerTube i din webbläsare medan du väntar på att dessa funktioner ska släppas i appen.",
+    "@unvailableStudioDescription": {},
+    "newEditor": "Ny redaktör",
+    "@newEditor": {},
+    "removeCollaborator": "Ta bort deltagare",
+    "@removeCollaborator": {},
+    "confirmColabDeletionPending": "Är du säker på att du vill ta bort {collaboratorName} som deltagare?",
+    "@confirmColabDeletionPending": {
+        "placeholders": {
+            "collaboratorName": {
+                "type": "String"
+            }
+        }
+    },
+    "invitationSent": "Inbjudan skickad",
+    "@invitationSent": {},
+    "editor": "Redaktör",
+    "@editor": {},
+    "languageWord": "Språk",
+    "@languageWord": {}
+}

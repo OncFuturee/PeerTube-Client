@@ -1,0 +1,22 @@
+{
+    "about": "Sobre",
+    "@about": {},
+    "aboutInstanceName": "Sobre {instanceName}",
+    "@aboutInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "aboutPeertube": "Sobre PeerTube",
+    "@aboutPeertube": {},
+    "accessAccountSettings": "Acesse as configurações da conta",
+    "@accessAccountSettings": {},
+    "accountAlreadyLoggedIn": "Esta conta já está logada neste dispositivo.",
+    "@accountAlreadyLoggedIn": {},
+    "accountFederatedFromThisPlatform": "Conta federada a partir desta plataforma:",
+    "@accountFederatedFromThisPlatform": {},
+    "accountManagement": "Gerenciamento de conta",
+    "@accountManagement": {}
+}

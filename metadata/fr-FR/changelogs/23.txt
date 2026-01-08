@@ -1,0 +1,1 @@
+- Correction du bug qui vous empêchait de reconnecter lorsque la session avait expiré.

@@ -1,0 +1,1732 @@
+{
+    "about": "O projektu",
+    "@about": {},
+    "abkhazian": "Abcházština",
+    "@abkhazian": {},
+    "aboutInstanceName": "O webu {instanceName}",
+    "@aboutInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "accessAccountSettings": "Přístup k nastavení účtu",
+    "@accessAccountSettings": {},
+    "aboutPeertube": "O PeerTube",
+    "@aboutPeertube": {},
+    "accountManagement": "Správa účtu",
+    "@accountManagement": {},
+    "activeAccount": "Aktivní účet",
+    "@activeAccount": {},
+    "activePlatform": "Aktivní platforma",
+    "@activePlatform": {},
+    "activism": "Aktivismus",
+    "@activism": {},
+    "addAnotherPlatform": "Přidat další platformu",
+    "@addAnotherPlatform": {},
+    "addAPlatform": "Přidat platformu",
+    "@addAPlatform": {},
+    "addAPlatformWithItsUrl": "Přidat platformu s její adresou URL",
+    "@addAPlatformWithItsUrl": {},
+    "captions": "Titulky",
+    "@captions": {},
+    "accountsDescription": "Můžete se také připojit ke své platformě. Připojené účty umožňují synchronizaci s ostatními zařízeními a webem, což zajišťuje konzistentní přístup k vašemu obsahu. Navíc se můžete připojit k platformě a využívat další funkce, jako je správa odběrů a možnost zanechávat komentáře.",
+    "@accountsDescription": {},
+    "afar": "Afarština",
+    "@afar": {},
+    "afrikaans": "Afrikánština",
+    "@afrikaans": {},
+    "akan": "Akanština",
+    "@akan": {},
+    "albanian": "Albánština",
+    "@albanian": {},
+    "americanSignLanguage": "Americká znaková řeč",
+    "@americanSignLanguage": {},
+    "amharic": "Amharština",
+    "@amharic": {},
+    "animals": "Zvířata",
+    "@animals": {},
+    "arabic": "Arabština",
+    "@arabic": {},
+    "aragonese": "Aragonština",
+    "@aragonese": {},
+    "armenian": "Arménština",
+    "@armenian": {},
+    "art": "Umění",
+    "@art": {},
+    "assamese": "Ásámština",
+    "@assamese": {},
+    "austrianSignLanguage": "Rakouská znaková řeč",
+    "@austrianSignLanguage": {},
+    "avaric": "Avarština",
+    "@avaric": {},
+    "aymara": "Ajmarština",
+    "@aymara": {},
+    "azerbaijani": "Ázerbájdžánština",
+    "@azerbaijani": {},
+    "back": "Zpět",
+    "@back": {},
+    "bambara": "Bambarština",
+    "@bambara": {},
+    "bashkir": "Baškirština",
+    "@bashkir": {},
+    "basque": "Baskičtina",
+    "@basque": {},
+    "belarusian": "Běloruština",
+    "@belarusian": {},
+    "bengali": "Bengálština",
+    "@bengali": {},
+    "bislama": "Bislamština",
+    "@bislama": {},
+    "bosnian": "Bosenština",
+    "@bosnian": {},
+    "brazilianSignLanguage": "Brazilská znaková řeč",
+    "@brazilianSignLanguage": {},
+    "breaksServerRules": "Porušuje pravidla serveru",
+    "@breaksServerRules": {},
+    "breaksServerRulesDescription": "Cokoli, co není uvedeno výše a co porušuje podmínky služby, kodex chování nebo obecná pravidla serveru.",
+    "@breaksServerRulesDescription": {},
+    "breton": "Bretonština",
+    "@breton": {},
+    "britishSignLanguage": "Britská znaková řeč",
+    "@britishSignLanguage": {},
+    "bulgarian": "Bulharština",
+    "@bulgarian": {},
+    "burmese": "Barmština",
+    "@burmese": {},
+    "cancel": "Zrušit",
+    "@cancel": {},
+    "captionReportDescription": "Výše uvedené lze vidět pouze v titulcích (popište které).",
+    "@captionReportDescription": {},
+    "catalan": "Katalánština",
+    "@catalan": {},
+    "categories": "Kategorie",
+    "@categories": {},
+    "chamorro": "Chamorro",
+    "@chamorro": {},
+    "channelName": "Název kanálu",
+    "@channelName": {},
+    "channels": "Kanály",
+    "@channels": {},
+    "chechen": "Čečenština",
+    "@chechen": {},
+    "chinese": "Čínština",
+    "@chinese": {},
+    "chineseSignLanguage": "Čínská znaková řeč",
+    "@chineseSignLanguage": {},
+    "chuvash": "Čuvaština",
+    "@chuvash": {},
+    "comedy": "Komedie",
+    "@comedy": {},
+    "comments": "Komentáře",
+    "@comments": {},
+    "confirm": "Potvrdit",
+    "@confirm": {},
+    "connect": "Připojit",
+    "@connect": {},
+    "copyrightDescription": "Porušuje vaše autorská práva, regionální zákony, které musí server dodržovat.",
+    "@copyrightDescription": {},
+    "cornish": "Kornština",
+    "@cornish": {},
+    "corsican": "Korsičtina",
+    "@corsican": {},
+    "cree": "Kríjština",
+    "@cree": {},
+    "croatian": "Chorvatština",
+    "@croatian": {},
+    "czech": "Čeština",
+    "@czech": {},
+    "czechSignLanguage": "Česká znaková řeč",
+    "@czechSignLanguage": {},
+    "danish": "Dánština",
+    "@danish": {},
+    "english": "Angličtina",
+    "@english": {},
+    "entertainment": "Zábava",
+    "@entertainment": {},
+    "esperanto": "Esperanto",
+    "@esperanto": {},
+    "estonian": "Estonština",
+    "@estonian": {},
+    "ewe": "Eveština",
+    "@ewe": {},
+    "explore": "Prozkoumat",
+    "@explore": {},
+    "faroese": "Faerština",
+    "@faroese": {},
+    "fijian": "Fidžijština",
+    "@fijian": {},
+    "films": "Filmy",
+    "@films": {},
+    "finnish": "Finština",
+    "@finnish": {},
+    "food": "Jídlo",
+    "@food": {},
+    "french": "Francouzština",
+    "@french": {},
+    "frenchSignLanguage": "Francouzská znaková řeč",
+    "@frenchSignLanguage": {},
+    "fulah": "Fulbština",
+    "@fulah": {},
+    "galician": "Galicijština",
+    "@galician": {},
+    "gaming": "Hry",
+    "@gaming": {},
+    "ganda": "Gandština",
+    "@ganda": {},
+    "georgian": "Gruzínština",
+    "@georgian": {},
+    "german": "Němčina",
+    "@german": {},
+    "germanSignLanguage": "Německá znaková řeč",
+    "@germanSignLanguage": {},
+    "greek": "Řečtina",
+    "@greek": {},
+    "guarani": "Guaranština",
+    "@guarani": {},
+    "gujarati": "Gudžarátština",
+    "@gujarati": {},
+    "haitian": "Haitská kreolština",
+    "@haitian": {},
+    "hatefulOrAbusive": "Nenávistné nebo urážlivé chování",
+    "@hatefulOrAbusive": {},
+    "hatefulOrAbusiveDescription": "Obsahuje urážlivý, rasistický nebo sexistický jazyk nebo ikonografii.",
+    "@hatefulOrAbusiveDescription": {},
+    "hausa": "Hauština",
+    "@hausa": {},
+    "hebrew": "Hebrejština",
+    "@hebrew": {},
+    "apply": "Použít",
+    "@apply": {},
+    "bestMatch": "Nejlepší shoda",
+    "@bestMatch": {},
+    "bookmarkedPlatforms": "Platformy se záložkami",
+    "@bookmarkedPlatforms": {},
+    "closeVideo": "Zavřít video",
+    "@closeVideo": {},
+    "content": "Obsah",
+    "@content": {},
+    "contentLanguages": "Jazyky obsahu",
+    "@contentLanguages": {},
+    "currentLives": "Živá vyslílání",
+    "@currentLives": {},
+    "enableClosedCaptions": "Povolení skrytých titulků",
+    "@enableClosedCaptions": {},
+    "enterAUrl": "Zadejte hostitele nebo URL (např. peertube.example.com nebo https://peertube.example.com)",
+    "@enterAUrl": {},
+    "enterFullScreen": "Vstup na celou obrazovku",
+    "@enterFullScreen": {},
+    "entitynameFederatedFromThisPlatform": "{entityname} sdružené z této platformy:",
+    "@entitynameFederatedFromThisPlatform": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            }
+        }
+    },
+    "exitFullScreen": "Ukončení celé obrazovky",
+    "@exitFullScreen": {},
+    "explorePeertube": "Prozkoumejte PeerTube",
+    "@explorePeertube": {},
+    "featuresFoundOnThisPlatform": "Funkce této platformy",
+    "@featuresFoundOnThisPlatform": {},
+    "federationInformationDescription": "Tato stránka {entityname} je sdružena z jiné platformy ({instanceName1} v rámci sítě PeerTube. Její obsah je sdílen napříč federačními platformami, takže je přístupný na aktuální instanci {instanceName2}, přičemž jsou respektovány zásady decentralizace.",
+    "@federationInformationDescription": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            },
+            "instanceName1": {
+                "type": "String"
+            },
+            "instanceName2": {
+                "type": "String"
+            }
+        }
+    },
+    "federationInformationTitle": "Informace o federaci",
+    "@federationInformationTitle": {},
+    "fewestLikes": "Nejméně lajků",
+    "@fewestLikes": {},
+    "fewestViews": "Nejméně zobrazení",
+    "@fewestViews": {},
+    "filterByMyInterests": "Filtrování podle \"mých zájmů\"",
+    "@filterByMyInterests": {},
+    "finnishSignLanguage": "Finský znakový jazyk",
+    "@finnishSignLanguage": {},
+    "forgotMyPassword": "Zapomněl jsem heslo",
+    "@forgotMyPassword": {},
+    "goToThisPlatform": "Přejděte na tuto platformu",
+    "@goToThisPlatform": {},
+    "guadeloupeanCreoleFrench": "Guadeloupean kreolská francouzština",
+    "@guadeloupeanCreoleFrench": {},
+    "copyright": "Copyright",
+    "@copyright": {},
+    "fieldRequired": "Toto pole je vyžadováno",
+    "@fieldRequired": {},
+    "confirmation": "Potvrzení",
+    "@confirmation": {},
+    "daysAgo": "před {number} dny",
+    "@daysAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "defineMyInterests": "Definujte své zájmy",
+    "@defineMyInterests": {},
+    "displayOnly": "Zobrazit pouze:",
+    "@displayOnly": {},
+    "giveMyOpinion": "Řekněte nám svůj názor na naší aplikaci",
+    "@giveMyOpinion": {},
+    "hoursAgo": "před {number} hodinami",
+    "@hoursAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "infiniteScrollingTitle": "PeerTube respektuje vaši pozornost",
+    "@infiniteScrollingTitle": {},
+    "justNow": "právě teď",
+    "@justNow": {},
+    "language": "Čeština",
+    "@language": {},
+    "minAgo": "před {number} minutami",
+    "@minAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "monthsAgo": "před {number} měsíci",
+    "@monthsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "mostLikes": "Nejvíce se líbí",
+    "@mostLikes": {},
+    "mostViews": "Nejvíce zhlédnutí",
+    "@mostViews": {},
+    "nameAZ": "Název (A-Z)",
+    "@nameAZ": {},
+    "nameZA": "Název (Z-A)",
+    "@nameZA": {},
+    "nolinguisticcontent": "Bez jazykového obsahu",
+    "@nolinguisticcontent": {},
+    "noPlatformsFound": "Nenalezeny žádné platformy",
+    "@noPlatformsFound": {},
+    "pin": "Připnout",
+    "@pin": {},
+    "platformKeepItInMyList": "Ne, nechte ji v mém seznamu",
+    "@platformKeepItInMyList": {},
+    "platformUrl": "Hostitel platformy nebo URL",
+    "@platformUrl": {},
+    "platformRemove": "Ano, odstraňte platformu",
+    "@platformRemove": {},
+    "pleaseEnterAUrl": "Zadejte URL adresu nebo hostitele",
+    "@pleaseEnterAUrl": {},
+    "localAccountDescription": "Ve výchozím nastavení je pro vás vytvořen místní účet, který ukládá data pouze v telefonu. Tento místní účet vám umožní objevovat obsah a poskytne vám přístup k funkcím, jako je historie sledování a seznam skladeb ke sledování později.",
+    "@localAccountDescription": {},
+    "danishSignLanguage": "Dánská znaková řeč",
+    "@danishSignLanguage": {},
+    "darkTheme": "Tmavý",
+    "@darkTheme": {},
+    "delete": "Smazat",
+    "@delete": {},
+    "dhivehi": "Maledivština",
+    "@dhivehi": {},
+    "display": "Zobrazit",
+    "@display": {},
+    "duration": "Trvání",
+    "@duration": {},
+    "dutch": "Holandština",
+    "@dutch": {},
+    "dzongkha": "Dzongkä",
+    "@dzongkha": {},
+    "edit": "Upravit",
+    "@edit": {},
+    "education": "Vzdělání",
+    "@education": {},
+    "email": "E-mail",
+    "@email": {},
+    "herero": "Herero",
+    "@herero": {},
+    "hide": "Skrýt",
+    "@hide": {},
+    "hindi": "Hindština",
+    "@hindi": {},
+    "hiriMotu": "Hiri Motu",
+    "@hiriMotu": {},
+    "history": "Historie",
+    "@history": {},
+    "howTo": "Jak na to",
+    "@howTo": {},
+    "hungarian": "Maďarština",
+    "@hungarian": {},
+    "icelandic": "Islandština",
+    "@icelandic": {},
+    "igbo": "Igboština",
+    "@igbo": {},
+    "indonesian": "Indonéština",
+    "@indonesian": {},
+    "inuktitut": "Inuktitutština",
+    "@inuktitut": {},
+    "inupiaq": "Inupiaq",
+    "@inupiaq": {},
+    "irish": "Irština",
+    "@irish": {},
+    "italian": "Italština",
+    "@italian": {},
+    "japanese": "Japonština",
+    "@japanese": {},
+    "japaneseSignLanguage": "Japonská znaková řeč",
+    "@japaneseSignLanguage": {},
+    "javanese": "Javánština",
+    "@javanese": {},
+    "kabyle": "Kabyle",
+    "@kabyle": {},
+    "kalaallisut": "Grónština",
+    "@kalaallisut": {},
+    "kannada": "Kannadština",
+    "@kannada": {},
+    "kanuri": "Kanurijština",
+    "@kanuri": {},
+    "kashmiri": "Kašmírština",
+    "@kashmiri": {},
+    "kazakh": "Kazaština",
+    "@kazakh": {},
+    "khmer": "Khmerština",
+    "@khmer": {},
+    "kids": "Děti",
+    "@kids": {},
+    "kikuyu": "Kikujština",
+    "@kikuyu": {},
+    "kinyarwanda": "Rwandština",
+    "@kinyarwanda": {},
+    "kirghiz": "Kyrgyzština",
+    "@kirghiz": {},
+    "klingon": "Klingonština",
+    "@klingon": {},
+    "komi": "Komi",
+    "@komi": {},
+    "kongo": "Konžština",
+    "@kongo": {},
+    "korean": "Korejština",
+    "@korean": {},
+    "kotava": "Kotava",
+    "@kotava": {},
+    "kuanyama": "Kuanyama",
+    "@kuanyama": {},
+    "kurdish": "Kurdština",
+    "@kurdish": {},
+    "lao": "Laoština",
+    "@lao": {},
+    "latin": "Latina",
+    "@latin": {},
+    "latvian": "Lotyština",
+    "@latvian": {},
+    "lightTheme": "Světlý",
+    "@lightTheme": {},
+    "limburgan": "Limburština",
+    "@limburgan": {},
+    "lingala": "Ngalština",
+    "@lingala": {},
+    "lithuanian": "Litevština",
+    "@lithuanian": {},
+    "live": "Živě",
+    "@live": {},
+    "liveVideos": "Živá vysílání",
+    "@liveVideos": {},
+    "localVideos": "Místní videa",
+    "@localVideos": {},
+    "login": "Přihlásit se",
+    "@login": {},
+    "lojban": "Lojban",
+    "@lojban": {},
+    "lubaKatanga": "Luba-Katanga",
+    "@lubaKatanga": {},
+    "luxembourgish": "Lucemburština",
+    "@luxembourgish": {},
+    "macedonian": "Makedonština",
+    "@macedonian": {},
+    "malagasy": "Malgaština",
+    "@malagasy": {},
+    "malayalam": "Malajálamština",
+    "@malayalam": {},
+    "malaymacrolanguage": "Malajština",
+    "@malaymacrolanguage": {},
+    "maltese": "Maltština",
+    "@maltese": {},
+    "manx": "Manština",
+    "@manx": {},
+    "maori": "Maorština",
+    "@maori": {},
+    "marathi": "Maráthština",
+    "@marathi": {},
+    "marshallese": "Maršálština",
+    "@marshallese": {},
+    "mongolian": "Mongolština",
+    "@mongolian": {},
+    "moreFilters": "Další filtry",
+    "@moreFilters": {},
+    "music": "Hudba",
+    "@music": {},
+    "myPlaylists": "Moje seznamy videí",
+    "@myPlaylists": {},
+    "name": "Název",
+    "@name": {},
+    "nauru": "Naurština",
+    "@nauru": {},
+    "navajo": "Navažština",
+    "@navajo": {},
+    "ndonga": "Ndondština",
+    "@ndonga": {},
+    "nepalimacrolanguage": "Nepálština",
+    "@nepalimacrolanguage": {},
+    "newsPolitics": "Zprávy a politika",
+    "@newsPolitics": {},
+    "next": "Další",
+    "@next": {},
+    "northernSami": "Severní sámština",
+    "@northernSami": {},
+    "northNdebele": "Severní ndebelština",
+    "@northNdebele": {},
+    "norwegian": "Norština",
+    "@norwegian": {},
+    "norwegianBokmal": "Norština Bokmål",
+    "@norwegianBokmal": {},
+    "norwegianNynorsk": "Norština Nynorsk",
+    "@norwegianNynorsk": {},
+    "nyanja": "Čičevština",
+    "@nyanja": {},
+    "occitan": "Occitanština",
+    "@occitan": {},
+    "ojibwa": "Ojibwa",
+    "@ojibwa": {},
+    "onDate": "V {date}",
+    "@onDate": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
+    "oneDayAgo": "Před 1 dnem",
+    "@oneDayAgo": {},
+    "oneHourAgo": "Před 1 hodinou",
+    "@oneHourAgo": {},
+    "oneMonthAgo": "Před 1 měsícem",
+    "@oneMonthAgo": {},
+    "oneWeekAgo": "Před 1 týdnem",
+    "@oneWeekAgo": {},
+    "oneYearAgo": "Před 1 rokem",
+    "@oneYearAgo": {},
+    "oriyamacrolanguage": "Urijština",
+    "@oriyamacrolanguage": {},
+    "oromo": "Oromština",
+    "@oromo": {},
+    "ossetian": "Osetština",
+    "@ossetian": {},
+    "pakistanSignLanguage": "Pakistánská znaková řeč",
+    "@pakistanSignLanguage": {},
+    "panjabi": "Paňdžábština",
+    "@panjabi": {},
+    "people": "Lidé",
+    "@people": {},
+    "persian": "Perština",
+    "@persian": {},
+    "pleaseDescribeTheIssue": "Popište prosím problém...",
+    "@pleaseDescribeTheIssue": {},
+    "polish": "Polština",
+    "@polish": {},
+    "deleteAll": "Smazat vše?",
+    "@deleteAll": {},
+    "deleteAllConfirmation": "Opravdu chcete odstranit všechny prvky?",
+    "@deleteAllConfirmation": {},
+    "deleteElement": "Smazat {elementName}?",
+    "@deleteElement": {
+        "placeholders": {
+            "elementName": {
+                "type": "String"
+            }
+        }
+    },
+    "deleteElementConfirmation": "Opravdu chcete tento prvek odstranit?",
+    "@deleteElementConfirmation": {},
+    "descriptionIsRequired": "Je vyžadován popis",
+    "@descriptionIsRequired": {},
+    "deselectAll": "Zrušit výběr všech",
+    "@deselectAll": {},
+    "discoverContent": "Objevte obsah",
+    "@discoverContent": {},
+    "helperTextLogin": "Nebo e-mailovou adresu. Příklad: mail@exemple.fr",
+    "@helperTextLogin": {},
+    "iKnowWhereToGo": "Vím, kam jít",
+    "@iKnowWhereToGo": {},
+    "infiniteScrollingDescription1": "Některé aplikace používají nekonečné posouvání, aby vás udržely na obrazovce déle. ",
+    "@infiniteScrollingDescription1": {},
+    "languagesSettings": "Nastavení jazyků",
+    "@languagesSettings": {},
+    "library": "Knihovna",
+    "@library": {},
+    "linkedToAccountAccountName": "Propojeno s účtem : {accountName}",
+    "@linkedToAccountAccountName": {
+        "placeholders": {
+            "accountName": {
+                "type": "String"
+            }
+        }
+    },
+    "localAccount": "Místní účet",
+    "@localAccount": {},
+    "localAccountShortDescription": "Místní účet umožňuje spravovat historii a seznam skladeb pro pozdější přehrávání z telefonu.",
+    "@localAccountShortDescription": {},
+    "longestDuration": "Nejdelší doba trvání",
+    "@longestDuration": {},
+    "manageAccounts": "Správa účtů",
+    "@manageAccounts": {},
+    "mostRecent": "Nejnovější",
+    "@mostRecent": {},
+    "myAccounts": "Moje účty",
+    "@myAccounts": {},
+    "myInterests": "Moje zájmy",
+    "@myInterests": {},
+    "myOtherPlatforms": "Moje další platformy",
+    "@myOtherPlatforms": {},
+    "myPlatforms": "Moje platformy",
+    "@myPlatforms": {},
+    "navigateToAccount": "Přejděte na účet",
+    "@navigateToAccount": {},
+    "navigateToChannel": "Přejít na kanál",
+    "@navigateToChannel": {},
+    "newest": "Nejnovější",
+    "@newest": {},
+    "notNow": "Teď ne",
+    "@notNow": {},
+    "noVideosInHistoryYet": "Zatím žádná videa v historii",
+    "@noVideosInHistoryYet": {},
+    "noVideosInWatchLaterPlaylist": "Žádná videa v playlistu Sledovat později",
+    "@noVideosInWatchLaterPlaylist": {},
+    "oldest": "Nejstarší",
+    "@oldest": {},
+    "onlineVideos": "Online videa",
+    "@onlineVideos": {},
+    "onThePlatform": "Na platformě {instanceName}",
+    "@onThePlatform": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "pauseVideo": "Pozastavení videa",
+    "@pauseVideo": {},
+    "peertubePlatforms": "Platformy PeerTube",
+    "@peertubePlatforms": {},
+    "phoneSettings": "Nastavení telefonu",
+    "@phoneSettings": {},
+    "plateformsHistory": "Historie platforem",
+    "@plateformsHistory": {},
+    "platformHistory": "Historie platformy",
+    "@platformHistory": {},
+    "platformInstanceName": "Platforma {platformName}",
+    "@platformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "platforms": "Platformy",
+    "@platforms": {},
+    "platformIsNotResponding": "Platforma {platformName} neodpovídá, zkuste to prosím později.",
+    "@platformIsNotResponding": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "playbackSettings": "Nastavení přehrávání",
+    "@playbackSettings": {},
+    "playVideo": "Přehrát video",
+    "@playVideo": {},
+    "portugueseBrazilian": "Portugalština (brazilština)",
+    "@portugueseBrazilian": {},
+    "onlyHttpsUrls": "Povoleny jsou pouze adresy URL HTTPS.",
+    "@onlyHttpsUrls": {},
+    "infiniteScrollingDescription2": "Tento „dark pattern“ („záludné rozhraní“) jsme nahradili jasným stránkováním. Díky tomu je počet již zobrazených videí lépe viditelný. Pomáhá vám to přestat používat aplikaci, pokud dáváte přednost jiné činnosti.",
+    "@infiniteScrollingDescription2": {},
+    "platformDeletionConfirmation": "Jste si jisti, že chcete odstranit {instanceName} ze seznamu platforem? Chcete-li se k ní znovu dostat, budete ji muset vyhledat ručně prostřednictvím aplikace.",
+    "@platformDeletionConfirmation": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "peertubeOnBoardingDescription": "S aplikací PeerTube jste se rozhodli pro nezávislost na velkých technologických společnostech! Čeká na vás více než 1 700 nezávislých video platforem.",
+    "@peertubeOnBoardingDescription": {},
+    "leastRecent": "Nejstarší",
+    "@leastRecent": {},
+    "removeInstanceDialogConfirm": "Ano, odstraňte platformu",
+    "@removeInstanceDialogConfirm": {},
+    "returnToHome": "Zpět na hlavní stranu",
+    "@returnToHome": {},
+    "selectAll": "Vybrat vše",
+    "@selectAll": {},
+    "sentryIsNotActivatedPleaseTryAgainLater": "Hlídač není aktivován. Zkuste to prosím později.",
+    "@sentryIsNotActivatedPleaseTryAgainLater": {},
+    "sepiaDefeated": "Sepia poražena",
+    "@sepiaDefeated": {},
+    "sepiaPeertubeMascot": "Sepia, maskot PeerTube",
+    "@sepiaPeertubeMascot": {},
+    "selectTheme": "Vyberte téma",
+    "@selectTheme": {},
+    "simplifiedChinese": "Zjednodušená čínština",
+    "@simplifiedChinese": {},
+    "spamAdOrFalseNewsDescription": "Obsahuje marketing, spam, záměrně klamavé zprávy, nebo jinak zavádějící náhledy / text / štítky. Uveďte prosím seriózní zdroje pro hlášení hoaxů.",
+    "@spamAdOrFalseNewsDescription": {},
+    "traditionalChinese": "Tradiční čínština",
+    "@traditionalChinese": {},
+    "unpin": "Odepnout",
+    "@unpin": {},
+    "removeInstanceDialog": "Opravdu chcete odstranit {instanceName} ze seznamu platforem? Stále se bude zobrazovat v historii.",
+    "@removeInstanceDialog": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "removeInstanceDialogHeader": "Potvrzení",
+    "@removeInstanceDialogHeader": {},
+    "reset": "Obnovit",
+    "@reset": {},
+    "sepiaPointing": "Maskot Peertube, Sepia, ukazuje",
+    "@sepiaPointing": {},
+    "themeMode": "Vyberte si motiv",
+    "@themeMode": {},
+    "serboCroatian": "Srbochorvatština",
+    "@serboCroatian": {},
+    "runningPlatform": "Běžící platforma",
+    "@runningPlatform": {},
+    "privacyBreachOrDoxxing": "Porušení soukromí nebo neoprávněné odhalení",
+    "@privacyBreachOrDoxxing": {},
+    "quechua": "Kečuánština",
+    "@quechua": {},
+    "pushto": "Paštština",
+    "@pushto": {},
+    "report": "Nahlášení",
+    "@report": {},
+    "resetFilters": "Obnovit filtry",
+    "@resetFilters": {},
+    "russianSignLanguage": "Ruská znaková řeč",
+    "@russianSignLanguage": {},
+    "scienceTechnology": "Věda a technika",
+    "@scienceTechnology": {},
+    "saudiArabianSignLanguage": "Saudská arabská znaková řeč",
+    "@saudiArabianSignLanguage": {},
+    "scottishGaelic": "Skotská gaelština",
+    "@scottishGaelic": {},
+    "sichuanYi": "Nuosu",
+    "@sichuanYi": {},
+    "sinhala": "Sinhálština",
+    "@sinhala": {},
+    "slovak": "Slovenština",
+    "@slovak": {},
+    "sindhi": "Sindhština",
+    "@sindhi": {},
+    "southernSotho": "Jižní sotština",
+    "@southernSotho": {},
+    "southNdebele": "Jižní ndebelština",
+    "@southNdebele": {},
+    "slovenian": "Slovinština",
+    "@slovenian": {},
+    "spamAdOrFalseNews": "Spam, reklama nebo falešné zprávy",
+    "@spamAdOrFalseNews": {},
+    "somali": "Somálština",
+    "@somali": {},
+    "southAfricanSignLanguage": "Jihoafrická znaková řeč",
+    "@southAfricanSignLanguage": {},
+    "swati": "Swati",
+    "@swati": {},
+    "swahilimacrolanguage": "Svahilština",
+    "@swahilimacrolanguage": {},
+    "swedishSignLanguage": "Švédská znaková řeč",
+    "@swedishSignLanguage": {},
+    "swedish": "Švédština",
+    "@swedish": {},
+    "tagalog": "Tagalog",
+    "@tagalog": {},
+    "travels": "Cestování",
+    "@travels": {},
+    "trending": "Trendy",
+    "@trending": {},
+    "tsonga": "Tsongština",
+    "@tsonga": {},
+    "tswana": "Setswanština",
+    "@tswana": {},
+    "turkish": "Turečtina",
+    "@turkish": {},
+    "twi": "Twi",
+    "@twi": {},
+    "turkmen": "Turkmenština",
+    "@turkmen": {},
+    "unknownLanguage": "Neznámý jazyk",
+    "@unknownLanguage": {},
+    "presentation": "Prezentace",
+    "@presentation": {},
+    "privacyBreachOrDoxxingDescription": "Obsahuje osobní údaje, které by mohly být použity ke sledování, identifikaci, kontaktování nebo vydávání se za někoho jiného (např. jméno, adresa, telefonní číslo, e-mail nebo údaje o kreditní kartě).",
+    "@privacyBreachOrDoxxingDescription": {},
+    "recentlyAdded": "Nedávno přidané",
+    "@recentlyAdded": {},
+    "romanian": "Rumunština",
+    "@romanian": {},
+    "romansh": "Rétorománština",
+    "@romansh": {},
+    "rundi": "Kirundi",
+    "@rundi": {},
+    "russian": "Ruština",
+    "@russian": {},
+    "samoan": "Samojština",
+    "@samoan": {},
+    "sardinian": "Sardínština",
+    "@sardinian": {},
+    "serbian": "Srbština",
+    "@serbian": {},
+    "settings": "Nastavení",
+    "@settings": {},
+    "share": "Sdílet",
+    "@share": {},
+    "shona": "Shona",
+    "@shona": {},
+    "sports": "Sport",
+    "@sports": {},
+    "startAt": "Začít v čase",
+    "@startAt": {},
+    "stopAt": "Zastavit v čase",
+    "@stopAt": {},
+    "submit": "Odeslat",
+    "@submit": {},
+    "subscribe": "Odebírat",
+    "@subscribe": {},
+    "sundanese": "Sundština",
+    "@sundanese": {},
+    "support": "Podpora",
+    "@support": {},
+    "systemTheme": "Systém",
+    "@systemTheme": {},
+    "tags": "Štítky",
+    "@tags": {},
+    "tahitian": "Tahitština",
+    "@tahitian": {},
+    "tajik": "Tádžičtina",
+    "@tajik": {},
+    "tamil": "Tamilština",
+    "@tamil": {},
+    "tatar": "Tatarština",
+    "@tatar": {},
+    "telugu": "Telugština",
+    "@telugu": {},
+    "thai": "Thajština",
+    "@thai": {},
+    "theme": "Motiv",
+    "@theme": {},
+    "uighur": "Ujgurština",
+    "@uighur": {},
+    "ukrainian": "Ukrajinština",
+    "@ukrainian": {},
+    "sango": "Sango",
+    "@sango": {},
+    "searchPeertubeContent": "Vyhledávání obsahu PeerTube",
+    "@searchPeertubeContent": {},
+    "searchPeertubePlatforms": "Vyhledávání na platformách PeerTube",
+    "@searchPeertubePlatforms": {},
+    "showInformation": "Zobrazit informace",
+    "@showInformation": {},
+    "showFullHistory": "Zobrazit celou historii",
+    "@showFullHistory": {},
+    "showMorePlatforms": "Zobrazit další platformy",
+    "@showMorePlatforms": {},
+    "showMoreVideos": "Zobrazit další videa",
+    "@showMoreVideos": {},
+    "showPlatformFeatures": "Zobrazit funkce platformy",
+    "@showPlatformFeatures": {},
+    "spanishSpain": "Španělština (Španělsko)",
+    "@spanishSpain": {},
+    "spanishLatinAmerica": "Španělština (Latinská Amerika)",
+    "@spanishLatinAmerica": {},
+    "totalViews": "{viewsCount} zobrazení",
+    "@totalViews": {
+        "placeholders": {
+            "viewsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "unknownVersion": "Neznámá verze",
+    "@unknownVersion": {},
+    "portuguesePortugal": "Portugalština (Portugalsko)",
+    "@portuguesePortugal": {},
+    "redirection": "Přístup k platformě {platformName}",
+    "@redirection": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "redirectionPlatform": "Dostanete se na stránku platformy {platformName} a opustíte aplikaci Explore.",
+    "@redirectionPlatform": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "refreshList": "Obnovit seznam",
+    "@refreshList": {},
+    "removeInstanceDialogCancel": "Zrušit a vrátit se na můj seznam",
+    "@removeInstanceDialogCancel": {},
+    "reportBug": "Nahlásit chybu",
+    "@reportBug": {},
+    "reportVideo": "Nahlásit video \"{videoName}\"",
+    "@reportVideo": {
+        "placeholders": {
+            "videoName": {
+                "type": "String"
+            }
+        }
+    },
+    "selectContentLanguages": "Výběr jazyků obsahu",
+    "@selectContentLanguages": {},
+    "selectionOfPopularContent": "Zde je výběr populárního obsahu.",
+    "@selectionOfPopularContent": {},
+    "setYourPreferences": "Nastavte si předvolby tak, aby se zobrazoval obsah podle vašeho vkusu!",
+    "@setYourPreferences": {},
+    "shortestDuration": "Nejkratší doba trvání",
+    "@shortestDuration": {},
+    "thankYouForYourReport": "Děkujeme za zprávu!",
+    "@thankYouForYourReport": {},
+    "thisUrlDoesNotWork": "Tato URL adresa nefunguje : {error}",
+    "@thisUrlDoesNotWork": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "unableToConnect": "Nelze se připojit",
+    "@unableToConnect": {},
+    "unbookmarkedPlatforms": "Neoznačené platformy",
+    "@unbookmarkedPlatforms": {},
+    "switchToPlatformInstanceName": "Přepnutí na platformu {platformName}",
+    "@switchToPlatformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "selectLanguage": "Vybrat jazyk",
+    "@selectLanguage": {},
+    "videochannelFollowersCount": "{followersCount} sledujících",
+    "@videochannelFollowersCount": {
+        "placeholders": {
+            "followersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "weeksAgo": "před {number} týdny",
+    "@weeksAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "worstMatch": "Nejhorší shoda",
+    "@worstMatch": {},
+    "yearsAgo": "před {number} lety",
+    "@yearsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "totalFollowers": "{followerscount} sledujících",
+    "@totalFollowers": {
+        "placeholders": {
+            "followerscount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalUsers": "{usersCount} uživatelů",
+    "@totalUsers": {
+        "placeholders": {
+            "usersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalVideos": "{total} videí",
+    "@totalVideos": {
+        "placeholders": {
+            "total": {
+                "type": "String"
+            }
+        }
+    },
+    "totalVideosDisplayed": "{totalVideos} zobrazených videí",
+    "@totalVideosDisplayed": {
+        "placeholders": {
+            "totalVideos": {
+                "type": "String"
+            }
+        }
+    },
+    "totalViewers": "{viewers} diváků",
+    "@totalViewers": {
+        "placeholders": {
+            "viewers": {
+                "type": "String"
+            }
+        }
+    },
+    "updateMyInterests": "Aktualizovat mé zájmy",
+    "@updateMyInterests": {},
+    "valencian": "Valenciánština",
+    "@valencian": {},
+    "watchThisVideo": "Přehrát toto video",
+    "@watchThisVideo": {},
+    "tokiPona": "Toki Pona",
+    "@tokiPona": {},
+    "username": "Uživatelské jméno",
+    "@username": {},
+    "urdu": "Urdština",
+    "@urdu": {},
+    "uzbek": "Uzbečtina",
+    "@uzbek": {},
+    "venda": "Vendština",
+    "@venda": {},
+    "videos": "Videa",
+    "@videos": {},
+    "videoSettings": "Nastavení videí",
+    "@videoSettings": {},
+    "vietnamese": "Vietnamština",
+    "@vietnamese": {},
+    "views": "zobrazení",
+    "@views": {},
+    "vodVideos": "VOD videa",
+    "@vodVideos": {},
+    "violentOrRepulsiveDescription": "Obsahuje urážlivý, násilný nebo hrubý jazyk nebo ikonografii.",
+    "@violentOrRepulsiveDescription": {},
+    "westernFrisian": "Západofríština",
+    "@westernFrisian": {},
+    "welsh": "Velština",
+    "@welsh": {},
+    "wolof": "Wolofština",
+    "@wolof": {},
+    "xhosa": "Xhoština",
+    "@xhosa": {},
+    "yiddish": "Jidiš",
+    "@yiddish": {},
+    "zhuang": "Čuangština",
+    "@zhuang": {},
+    "zulu": "Zuluština",
+    "@zulu": {},
+    "thumbnails": "Náhledy",
+    "@thumbnails": {},
+    "thumbnailsReportDescription": "Výše uvedené lze zobrazit pouze v náhledech.",
+    "@thumbnailsReportDescription": {},
+    "tibetan": "Tibetština",
+    "@tibetan": {},
+    "tigrinya": "Tigrinya",
+    "@tigrinya": {},
+    "tongaTongaIslands": "Tongánština",
+    "@tongaTongaIslands": {},
+    "vehicles": "Vozidla",
+    "@vehicles": {},
+    "violentOrRepulsive": "Násilný nebo odpudivý",
+    "@violentOrRepulsive": {},
+    "walloon": "Valonština",
+    "@walloon": {},
+    "watchLater": "Přehrát později",
+    "@watchLater": {},
+    "yoruba": "Jorubština",
+    "@yoruba": {},
+    "version": "Verze",
+    "@version": {},
+    "versionTooOld": "Verze této platformy je příliš stará.",
+    "@versionTooOld": {},
+    "videoChannelBanner": "Banner videokanálu",
+    "@videoChannelBanner": {},
+    "videoFilters": "Video filtry",
+    "@videoFilters": {},
+    "videoChannelManagedBy": "Video kanál spravovaný",
+    "@videoChannelManagedBy": {},
+    "videoList": "Seznam videí",
+    "@videoList": {},
+    "wordSeparator": " ",
+    "@wordSeparator": {},
+    "yourReportWillBeSentToModeratorsOfCurrenthost": "Vaše zpráva bude zaslána moderátorům {currenthost}.",
+    "@yourReportWillBeSentToModeratorsOfCurrenthost": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            }
+        }
+    },
+    "toInstanceName": "na {instanceName}",
+    "@toInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "videoItem": "Video položka",
+    "@videoItem": {},
+    "welcomeOnPeertube": "Vítejte na PeerTube!",
+    "@welcomeOnPeertube": {},
+    "yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": "Vaše zpráva bude zaslána moderátorům {currenthost} a bude předána i původci videa ({otherHost}).",
+    "@yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            },
+            "otherHost": {
+                "type": "String"
+            }
+        }
+    },
+    "totalChannels": "{channelscount} kanály",
+    "@totalChannels": {
+        "placeholders": {
+            "channelscount": {
+                "type": "String"
+            }
+        }
+    },
+    "reportAnAccount": "Nahlásit účet",
+    "@reportAnAccount": {},
+    "reportAVideo": "Nahlásit video",
+    "@reportAVideo": {},
+    "similarVideos": "Podobná videa",
+    "@similarVideos": {},
+    "totalComments": "{commentsCount} Komentáře",
+    "@totalComments": {
+        "placeholders": {
+            "commentsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "reportAComment": "Nahlásit komentář",
+    "@reportAComment": {},
+    "accountAlreadyLoggedIn": "Tento účet je v tomto zařízení již přihlášen.",
+    "@accountAlreadyLoggedIn": {},
+    "addAnAccount": "Přidat účet",
+    "@addAnAccount": {},
+    "deleteAccount": "Smazat účet",
+    "@deleteAccount": {},
+    "deleteThisAccount": "Smazat tento účet",
+    "@deleteThisAccount": {},
+    "favoriteAccount": "Oblíbený účet",
+    "@favoriteAccount": {},
+    "favoriteAccountDescription": "Oblíbený účet je účet, který se ve výchozím nastavení otevře při spuštění aplikace.",
+    "@favoriteAccountDescription": {},
+    "incorrectUsernameOrPassword": "Nesprávné uživatelské jméno nebo heslo.",
+    "@incorrectUsernameOrPassword": {},
+    "linkedToThePlatform": "Propojeno s platformou {platformHost}",
+    "@linkedToThePlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "linkedToThisDevice": "Propojeno s tímto zařízením",
+    "@linkedToThisDevice": {},
+    "loginToPlatformName": "Přihlášení k {platformName}",
+    "@loginToPlatformName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "logOut": "Odhlášení",
+    "@logOut": {},
+    "platformDoesNotAllowRemoteContent": "Vaše platforma neumožňuje sledovat obsah z jiných platforem.",
+    "@platformDoesNotAllowRemoteContent": {},
+    "pleaseContactYourPlatformAdministrator": "Další informace o dostupných možnostech získáte od správce platformy.",
+    "@pleaseContactYourPlatformAdministrator": {},
+    "sepiaTheCuttlefish": "Sépiová sépie",
+    "@sepiaTheCuttlefish": {},
+    "pleaseEnterYourPassword": "Zadejte své heslo.",
+    "@pleaseEnterYourPassword": {},
+    "pleaseEnterYourUsername": "Zadejte své uživatelské jméno.",
+    "@pleaseEnterYourUsername": {},
+    "searchForAnotherPlatform": "Vyhledat jinou platformu",
+    "@searchForAnotherPlatform": {},
+    "setAsFavoriteAccount": "Nastavit jako oblíbený účet",
+    "@setAsFavoriteAccount": {},
+    "unauthorizedAction": "Neoprávněná akce",
+    "@unauthorizedAction": {},
+    "youAreAboutToDeleteThisAccount": "Tento účet se chystáte smazat.Tím ukončíte relaci pro tento účet.",
+    "@youAreAboutToDeleteThisAccount": {},
+    "youAreAboutToLogOut": "Chystáte se odhlásit. Tím ukončíte relaci pro tento účet.",
+    "@youAreAboutToLogOut": {},
+    "youAreCurrentlyOnThePlatform": "Právě jste na platformě:",
+    "@youAreCurrentlyOnThePlatform": {},
+    "yourOtherAccounts": "Vaše další účty",
+    "@yourOtherAccounts": {},
+    "addComment": "Přidat komentář…",
+    "@addComment": {},
+    "comment": "Komentář",
+    "@comment": {},
+    "deleted": "Smazáno",
+    "@deleted": {},
+    "doYouReallyWantToDeleteThisComment": "Opravdu chcete tento komentář smazat?",
+    "@doYouReallyWantToDeleteThisComment": {},
+    "errorCommentNotPublished": "Chyba.Komentář nebyl zveřejněn: {error}",
+    "@errorCommentNotPublished": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "errorCommentNotRemoved": "Chyba. Komentář nebyl odstraněn: {error}",
+    "@errorCommentNotRemoved": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "loginFailedPleaseCheckYourCredentialsAndTryAgain": "Přihlášení se nezdařilo. Zkontrolujte prosím své přihlašovací údaje a zkuste to znovu.",
+    "@loginFailedPleaseCheckYourCredentialsAndTryAgain": {},
+    "oneReply": "1 reakce",
+    "@oneReply": {},
+    "thisCommentHasBeenDeleted": "Tento komentář byl smazán",
+    "@thisCommentHasBeenDeleted": {},
+    "totalReplies": "{count} odpovědi",
+    "@totalReplies": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "leastRelevant": "Nejméně relevantní",
+    "@leastRelevant": {},
+    "failedToSubscribe": "Nepodařilo se přihlásit k odběru. Zkuste to prosím znovu.",
+    "@failedToSubscribe": {},
+    "failedToUnsubscribe": "Nepodařilo se odhlásit. Zkuste to prosím znovu.",
+    "@failedToUnsubscribe": {},
+    "seeAll": "Viz .\nVšechny stránky",
+    "@seeAll": {},
+    "unsubscribe": "Odhlásit se z odběru",
+    "@unsubscribe": {},
+    "relevance": "Relevantnost",
+    "@relevance": {},
+    "mySubscriptions": "Moje odběry",
+    "@mySubscriptions": {},
+    "error": "Chyba",
+    "@error": {
+        "placeholders": {
+            "errorContent": {
+                "type": "String"
+            }
+        }
+    },
+    "deletePlaylist": "Smazat playlist",
+    "@deletePlaylist": {},
+    "done": "Hotovo",
+    "@done": {},
+    "playlists": "Playlisty",
+    "@playlists": {},
+    "deleteFromHistory": "Vymazat z historie",
+    "@deleteFromHistory": {},
+    "deletePlaylistConfirmation": "Opravdu chcete tento playlist smazat?",
+    "@deletePlaylistConfirmation": {},
+    "newPlaylist": "Nový playlist",
+    "@newPlaylist": {},
+    "onePlaylist": "1 playlist",
+    "@onePlaylist": {},
+    "saveToPlaylist": "Uložit do playlistu",
+    "@saveToPlaylist": {},
+    "thisChannelDoesNotHavePlaylists": "Tento kanál nemá playlisty.",
+    "@thisChannelDoesNotHavePlaylists": {},
+    "totalPlaylists": "{count} playlistů",
+    "@totalPlaylists": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "videoAddedInPlaylist": "Video přidáno do {displayname}",
+    "@videoAddedInPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "videoRemovedFromPlaylist": "Video odstraněno z {displayname}",
+    "@videoRemovedFromPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "saveVideoTo": "Uložit video do...",
+    "@saveVideoTo": {},
+    "startsAt": "Začíná na {duration}",
+    "@startsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "backToExplore": "Zpět na Prozkoumat",
+    "@backToExplore": {},
+    "createAPlaylist": "Vytvoření seznamu skladeb",
+    "@createAPlaylist": {},
+    "endOfPlaylist": "Konec seznamu skladeb",
+    "@endOfPlaylist": {},
+    "errorWhileLoadingPlaylist": "Chyba při načítání seznamu skladeb.",
+    "@errorWhileLoadingPlaylist": {},
+    "languageOfTheApp": "Jazyk aplikace",
+    "@languageOfTheApp": {},
+    "nextInPlaylist": "Další: {element}",
+    "@nextInPlaylist": {
+        "placeholders": {
+            "element": {
+                "type": "String"
+            }
+        }
+    },
+    "noDataAvailable": "Nejsou k dispozici žádné údaje.",
+    "@noDataAvailable": {},
+    "noResult": "Žádný výsledek.",
+    "@noResult": {},
+    "noVideoSelected": "Není vybráno žádné video",
+    "@noVideoSelected": {},
+    "off": "Vypnuto",
+    "@off": {},
+    "playAll": "Přehrát vše",
+    "@playAll": {},
+    "showLess": "Zobrazit méně",
+    "@showLess": {},
+    "showMeThisAgain": "Ukažte mi to znovu",
+    "@showMeThisAgain": {},
+    "startsAtAndStopsAt": "Začíná na {startDuration} a končí na {stopTime}",
+    "@startsAtAndStopsAt": {
+        "placeholders": {
+            "startDuration": {
+                "type": "String"
+            },
+            "stopTime": {
+                "type": "String"
+            }
+        }
+    },
+    "stopsAt": "Končí na {duration}",
+    "@stopsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "automaticallyPlayVideos": "Automatické přehrávání videí",
+    "@automaticallyPlayVideos": {},
+    "automaticallyPlayVideosDescription": "Když jste na stránce s videem, spusťte přímo přehrávání videa.",
+    "@automaticallyPlayVideosDescription": {},
+    "public": "Veřejné",
+    "@public": {},
+    "searchLanguage": "Jazyk hledání",
+    "@searchLanguage": {},
+    "switchToThisAccount": "Přepnout na tento účet",
+    "@switchToThisAccount": {},
+    "updatePlaylist": "Aktualizovat seznam skladeb",
+    "@updatePlaylist": {},
+    "contentLanguagesDescription": "Videa se zobrazují pouze v následujících jazycích/podtitulcích",
+    "@contentLanguagesDescription": {},
+    "description": "Popis",
+    "@description": {},
+    "displayName": "Zobrazované jméno",
+    "@displayName": {},
+    "errorWord": "Chyba",
+    "@errorWord": {},
+    "mfaToken": "Token dvoufaktorového ověřování",
+    "@mfaToken": {},
+    "noComments": "Žádné komentáře.",
+    "@noComments": {},
+    "password": "Heslo",
+    "@password": {},
+    "privacy": "Soukromí",
+    "@privacy": {},
+    "private": "Soukromé",
+    "@private": {},
+    "search": "Hledat",
+    "@search": {},
+    "showMore": "Zobrazit více",
+    "@showMore": {},
+    "speed": "Rychlost",
+    "@speed": {},
+    "subtitlesCc": "Titulky",
+    "@subtitlesCc": {},
+    "success": "Úspěch",
+    "@success": {},
+    "unlisted": "Nezobrazeno",
+    "@unlisted": {},
+    "videoChannel": "Video kanál",
+    "@videoChannel": {},
+    "mfaTokenDescription": "Zadejte dvoufaktorový kód vygenerovaný aplikací v telefonu",
+    "@mfaTokenDescription": {},
+    "accountFederatedFromThisPlatform": "Účet federován z této platformy:",
+    "@accountFederatedFromThisPlatform": {},
+    "advancedSettings": "Pokročilá nastavení",
+    "@advancedSettings": {},
+    "cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": "Nelze nastavit stav „veřejný„ nebo „neveřejný“ u playlistu, který není přiřazen ke kanálu.",
+    "@cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": {},
+    "noInterestsTitle": "Zatím nebyly nastaveny žádné zájmy",
+    "@noInterestsTitle": {},
+    "noneChannel": "Žádný",
+    "@noneChannel": {},
+    "searchIndexUsedToDisplayVideosInTheExploreSectionOfTheLocalAccount": "Index vyhledávání používaný k zobrazování videí v sekci Procházet u místního účtu.",
+    "@searchIndexUsedToDisplayVideosInTheExploreSectionOfTheLocalAccount": {},
+    "indexUsedToDisplayTheListOfPeertubePlatforms": "Index použitý k zobrazení seznamu platforem PeerTube.",
+    "@indexUsedToDisplayTheListOfPeertubePlatforms": {},
+    "platformIndexHost": "Hostitel indexu platformy",
+    "@platformIndexHost": {},
+    "searchIndex": "Index vyhledávání",
+    "@searchIndex": {},
+    "videoChannelFederatedFromThisPlatform": "Videokanál federovaný z této platformy:",
+    "@videoChannelFederatedFromThisPlatform": {},
+    "youHaveBeenDisconnectedFromYourAccountPleaseLogInAgain": "Byli jste odpojeni od svého účtu. Přihlaste se prosím znovu.",
+    "@youHaveBeenDisconnectedFromYourAccountPleaseLogInAgain": {},
+    "searchIndexHost": "Hostitel indexu vyhledávání",
+    "@searchIndexHost": {},
+    "filterByMyInterestsWithCount": "Filtrovat podle mých zájmů ({count})",
+    "@filterByMyInterestsWithCount": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "platformIndex": "Index platformy",
+    "@platformIndex": {},
+    "noInterestsDescription": "V nastavení vyberte alespoň jeden zájem.",
+    "@noInterestsDescription": {},
+    "autoPlayVideoSettingUpdated": "Nastavení automatického přehrávání videa aktualizováno",
+    "@autoPlayVideoSettingUpdated": {},
+    "avatarUploadedSuccessfully": "Avatar úspěšně nahrán!",
+    "@avatarUploadedSuccessfully": {},
+    "chooseFromGallery": "Vyberte si z galerie",
+    "@chooseFromGallery": {},
+    "enterADescriptionAboutYourself": "Zadejte popis sebe sama",
+    "@enterADescriptionAboutYourself": {},
+    "enterYourCurrentPassword": "Zadejte své aktuální heslo",
+    "@enterYourCurrentPassword": {},
+    "enterYourDisplayName": "Zadejte své zobrazované jméno",
+    "@enterYourDisplayName": {},
+    "enterYourNewEmail": "Zadejte svůj nový e-mail",
+    "@enterYourNewEmail": {},
+    "fileIsTooLarge": "Soubor je příliš velký : maximální velikost je {size} KB",
+    "@fileIsTooLarge": {
+        "placeholders": {
+            "size": {
+                "type": "double",
+                "format": "compact"
+            }
+        }
+    },
+    "anEmailHasBeenSent": "Na adresu {email} byl odeslán e-mail s pokyny k obnovení hesla.",
+    "@anEmailHasBeenSent": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "connectionSettings": "Nastavení připojení",
+    "@connectionSettings": {},
+    "contentSettings": "Nastavení obsahu",
+    "@contentSettings": {},
+    "emailIsAwaitingEmailVerification": "{email} čeká na ověření e-mailem",
+    "@emailIsAwaitingEmailVerification": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "emailUpdatedSuccessfully": "E-mail byl úspěšně aktualizován: Zkontrolujte prosím své e-maily a ověřte si nový e-mail.",
+    "@emailUpdatedSuccessfully": {},
+    "enterYourNewPassword": "Zadejte nové heslo",
+    "@enterYourNewPassword": {},
+    "failedToCaptureImage": "Nepodařilo se zachytit obraz: {error}",
+    "@failedToCaptureImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToPickImage": "Nepodařilo se vybrat obrázek: {error}",
+    "@failedToPickImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToUpdateAutoPlayVideoSetting": "Nepodařilo se aktualizovat nastavení automatického přehrávání videa",
+    "@failedToUpdateAutoPlayVideoSetting": {},
+    "failedToUploadAvatar": "Nepodařilo se nahrát avatar: {error}",
+    "@failedToUploadAvatar": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "manageTwoFactorAuthentication": "Správa dvoufaktorového ověřování",
+    "@manageTwoFactorAuthentication": {},
+    "changeEmail": "Změnit e-mail",
+    "@changeEmail": {},
+    "changePassword": "Změnit heslo",
+    "@changePassword": {},
+    "currentPassword": "Současné heslo",
+    "@currentPassword": {},
+    "confirmNewPassword": "Potvrďte nové heslo",
+    "@confirmNewPassword": {},
+    "forgotYourPassword": "Zapomenuté heslo",
+    "@forgotYourPassword": {},
+    "forgotYourPasswordDescription": "Zadejte svou e-mailovou adresu a my vám zašleme odkaz pro obnovení hesla.",
+    "@forgotYourPasswordDescription": {},
+    "newEmail": "Nový e-mail",
+    "@newEmail": {},
+    "newPassword": "Nové heslo",
+    "@newPassword": {},
+    "newPasswordsDoNotCorrespond": "Nové heslo a jeho potvrzení nesouhlasí.",
+    "@newPasswordsDoNotCorrespond": {},
+    "noUserFound": "Nenalezen žádný uživatel",
+    "@noUserFound": {},
+    "youCanTSelectMoreThan20Items": "Nelze vybrat více než 20 položek, pokud nevyberete všechny.",
+    "@youCanTSelectMoreThan20Items": {},
+    "yourCurrentEmailIs": "Váš aktuální e-mail je {userEmail}. Nikdy se nezobrazuje veřejnosti.",
+    "@yourCurrentEmailIs": {
+        "placeholders": {
+            "userEmail": {
+                "type": "String"
+            }
+        }
+    },
+    "peopleCanFindYouUsingUsername": "Lidé vás mohou najít pomocí @{username}@{host}",
+    "@peopleCanFindYouUsingUsername": {
+        "placeholders": {
+            "username": {
+                "type": "String"
+            },
+            "host": {
+                "type": "String"
+            }
+        }
+    },
+    "takeAPhoto": "Vyfoťte se",
+    "@takeAPhoto": {},
+    "passwordUpdatedSuccessfully": "Heslo bylo úspěšně aktualizováno",
+    "@passwordUpdatedSuccessfully": {},
+    "profileSettings": "Nastavení profilu",
+    "@profileSettings": {},
+    "reEnterYourNewPassword": "Znovu zadejte nové heslo",
+    "@reEnterYourNewPassword": {},
+    "twoFactorAuthentication": "Dvoufaktorové ověřování",
+    "@twoFactorAuthentication": {},
+    "twoFactorAuthenticationDescription": "Dvoufaktorové ověřování přidává k vašemu účtu další úroveň zabezpečení tím, že při přihlašování vyžaduje číselný kód z jiného zařízení (nejčastěji mobilního telefonu).",
+    "@twoFactorAuthenticationDescription": {},
+    "saveProfile": "Uložit profil",
+    "@saveProfile": {},
+    "yourDeviceIsNotOfficiallySupported": "Vaše zařízení není oficiálně podporováno.",
+    "@yourDeviceIsNotOfficiallySupported": {},
+    "unsupportedVersion": "Nepodporovaná verze",
+    "@unsupportedVersion": {},
+    "weRecommendUsingAndroidMinVersion": "Vaše zařízení používá starší verzi systému Android. Doporučujeme používat Android {androidMinVersion} nebo vyšší, abyste dosáhli co nejlepších výsledků.",
+    "@weRecommendUsingAndroidMinVersion": {
+        "placeholders": {
+            "androidMinVersion": {
+                "type": "String"
+            }
+        }
+    },
+    "weRecommendUsingiOSMinVersion": "Vaše zařízení používá starší verzi systému iOS. Doporučujeme používat iOS {iosMinVersion} nebo vyšší, abyste dosáhli co nejlepších výsledků.",
+    "@weRecommendUsingiOSMinVersion": {
+        "placeholders": {
+            "iosMinVersion": {
+                "type": "String"
+            }
+        }
+    },
+    "hottest": "Nejžhavější",
+    "@hottest": {},
+    "noInternetConnection": "Žádné připojení k internetu",
+    "@noInternetConnection": {},
+    "findNewVideos": "Najít nová videa",
+    "@findNewVideos": {},
+    "pleaseChooseAPlatform": "Vyberte prosím platformu pro přístup k její domovské stránce.",
+    "@pleaseChooseAPlatform": {},
+    "onHostPlatform": "Na platformě {platformHost}",
+    "@onHostPlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "hidePassword": "Skrýt heslo",
+    "@hidePassword": {},
+    "illustrationOfDifferentPeertubePlatforms": "Ilustrace různých peertube platforem",
+    "@illustrationOfDifferentPeertubePlatforms": {},
+    "saveVideoToPlaylistDisplayname": "Uložit video do {playlistDisplayname}",
+    "@saveVideoToPlaylistDisplayname": {
+        "placeholders": {
+            "playlistDisplayname": {
+                "type": "String"
+            }
+        }
+    },
+    "playlistThumbnail": "Miniatura playlistu",
+    "@playlistThumbnail": {},
+    "showPassword": "Zobrazit heslo",
+    "@showPassword": {},
+    "platformBanner": "Banner platformy",
+    "@platformBanner": {},
+    "close": "Zavřít",
+    "@close": {},
+    "defaultPath": "Výchozí cesta",
+    "@defaultPath": {},
+    "deleteFromDownloads": "Odstranit ze stažených souborů",
+    "@deleteFromDownloads": {},
+    "downloadFailed": "Stažení se nezdařilo",
+    "@downloadFailed": {},
+    "downloading": "Stahování…",
+    "@downloading": {},
+    "downloadingWithProgress": "Stahování… {progress} %",
+    "@downloadingWithProgress": {
+        "placeholders": {
+            "progress": {
+                "type": "String"
+            }
+        }
+    },
+    "downloadIsNotEnabledForThisVideo": "Stahování tohoto videa není povoleno.",
+    "@downloadIsNotEnabledForThisVideo": {},
+    "downloadPath": "Cesta ke stažení",
+    "@downloadPath": {},
+    "downloadSettings": "Nastavení stahování",
+    "@downloadSettings": {},
+    "downloadTheVideo": "Stáhnout video",
+    "@downloadTheVideo": {},
+    "noFileFound": "Nenalezen žádný soubor",
+    "@noFileFound": {},
+    "selectDownloadDirectory": "Vyberte adresář pro stažení",
+    "@selectDownloadDirectory": {},
+    "startDownload": "Spustit stahování",
+    "@startDownload": {},
+    "videoDeletedFromDownloads": "Video smazáno ze stažených souborů",
+    "@videoDeletedFromDownloads": {},
+    "youWillNoLongerBeAbleToWatchThisVideoOffline": "Toto video již nebude možné sledovat offline.",
+    "@youWillNoLongerBeAbleToWatchThisVideoOffline": {},
+    "downloads": "Stahování",
+    "@downloads": {},
+    "myAccount": "Můj účet",
+    "@myAccount": {},
+    "show": "Zobrazit",
+    "@show": {},
+    "audioOnly": "Pouze zvuk",
+    "@audioOnly": {},
+    "auto": "Automaticky",
+    "@auto": {},
+    "brightness": "Jas",
+    "@brightness": {},
+    "disableClosedCaptions": "Vypnout titulky",
+    "@disableClosedCaptions": {},
+    "h1080p": "1080p",
+    "@h1080p": {},
+    "h1440p": "1440p",
+    "@h1440p": {},
+    "h144p": "144p",
+    "@h144p": {},
+    "h240p": "240p",
+    "@h240p": {},
+    "h360p": "360p",
+    "@h360p": {},
+    "h480p": "480p",
+    "@h480p": {},
+    "h4k": "4K",
+    "@h4k": {},
+    "h720p": "720p",
+    "@h720p": {},
+    "normal": "Normální",
+    "@normal": {},
+    "selectPlaybackSpeed": "Vyberte rychlost přehrávání",
+    "@selectPlaybackSpeed": {},
+    "videoProgressIndicator": "Indikátor postupu videa",
+    "@videoProgressIndicator": {},
+    "volume": "Hlasitost",
+    "@volume": {},
+    "theVerificationCodeIsNotValid": "Ověřovací kód není platný.",
+    "@theVerificationCodeIsNotValid": {},
+    "downloadHasCompletedSuccessfully": "Stahování souboru \"{videoName}\" bylo úspěšně dokončeno.",
+    "@downloadHasCompletedSuccessfully": {
+        "placeholders": {
+            "videoName": {
+                "type": "String"
+            }
+        }
+    },
+    "loginInProgress": "Probíhá přihlášení...",
+    "@loginInProgress": {},
+    "orSignInWith": "Nebo se přihlaste pomocí",
+    "@orSignInWith": {},
+    "connectedAccountDescriptionAppbarDialog": "Chcete se přihlásit k odběru kanálu? Chcete mít přístup ke své historii z počítače? Vytvořte si účet na platformě PeerTube podle svého výběru!",
+    "@connectedAccountDescriptionAppbarDialog": {},
+    "discoverPlatforms": "objevte platformy",
+    "@discoverPlatforms": {},
+    "keepControlOverYourVideos": "Mějte kontrolu nad svými videi",
+    "@keepControlOverYourVideos": {},
+    "thisDataIsOnlyStoredOnYourPhone": "Tyto údaje jsou uloženy pouze ve vašem telefonu.",
+    "@thisDataIsOnlyStoredOnYourPhone": {},
+    "whatIsALocalAccount": "Co je to místní účet?",
+    "@whatIsALocalAccount": {},
+    "yourLocalAccountAllowsYouTo": "Místní účet vám umožňuje:",
+    "@yourLocalAccountAllowsYouTo": {},
+    "yourLocalAccountAllowsYouTo1": "objevte nová videa",
+    "@yourLocalAccountAllowsYouTo1": {},
+    "yourLocalAccountAllowsYouTo2": "zobrazte si historii",
+    "@yourLocalAccountAllowsYouTo2": {},
+    "yourLocalAccountAllowsYouTo3": "přidejte si videa ke zhlédnutí později",
+    "@yourLocalAccountAllowsYouTo3": {}
+}

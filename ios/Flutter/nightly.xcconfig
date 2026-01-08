@@ -1,0 +1,5 @@
+#include? "Pods/Target Support Files/Pods-Runner/Pods-Runner.debug-nightly.xcconfig"
+#include "Generated.xcconfig"
+
+PEERTUBE_ID = org.framasoft.peertube.nightly
+PEERTUBE_BUNDLE_NAME = PeerTube Nighlty

@@ -1,0 +1,12 @@
+Features
+- Ability to download videos
+- Player enhancement: 
+  - Audio-only player for downloaded audio files
+  - Gesture to change the volume
+  - Gesture to change the brightness
+  - Auto full-screen on screen rotation
+
+Fixes
+- Accessibility: Better display when the smartphone's display size (system settings) is set to large
+- Display a message when two-factor login fails
+- Better management of offline mode

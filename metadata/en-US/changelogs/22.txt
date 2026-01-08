@@ -1,0 +1,3 @@
+- Fixed various UI and UX issues.
+- Fixed loading captions that were blocking the video screen.
+- Fixed logout issues.

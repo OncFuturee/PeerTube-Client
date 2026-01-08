@@ -1,0 +1,12 @@
+Features
+- OpenID authentication
+- Added search functionality on the platform home screen
+
+Changed
+- Refactored onboarding screen and dialogs content.
+- Refactored force reconnect system.  
+- Minor style changes.
+
+Fixed
+- Fixed undesired screen rebuilds.
+- Fixed seek to current time from user history.

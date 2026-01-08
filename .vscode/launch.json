@@ -1,0 +1,66 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Nightly Debug",
+            "request": "launch",
+            "args": [
+                "--dart-define-from-file=env-nightly.json",
+                "--dart-define=logLevel=0",
+                // "--dart-define=localPlatformHost=pt.test",
+                "--flavor=nightly"
+            ],
+            "type": "dart"
+        },
+        {
+            "name": "Nightly Profile",
+            "request": "launch",
+            "args": [
+                "--dart-define-from-file=env-nightly.json",
+                "--flavor=nightly"
+            ],
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "Nightly Release",
+            "request": "launch",
+            "args": [
+                "--dart-define-from-file=env-nightly.json",
+                "--flavor=nightly"
+            ],
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "Stable Debug",
+            "request": "launch",
+            "args": [
+                "--dart-define-from-file=env-stable.json",
+                "--dart-define=logLevel=0",
+                "--flavor=stable"
+            ],
+            "type": "dart"
+        },
+        {
+            "name": "Stable Profile",
+            "request": "launch",
+            "args": [
+                "--dart-define-from-file=env-stable.json",
+                "--flavor=stable"
+            ],
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "Stable Release",
+            "request": "launch",
+            "args": [
+                "--dart-define-from-file=env-stable.json",
+                "--flavor=stable"
+            ],
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}

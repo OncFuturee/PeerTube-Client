@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+   <g transform="translate(0 -1.95)">
+      <g transform="matrix(1.6014 0 0 1.6014 659.77 -1519.4)">
+         <g class="fills">
+            <path x="-404" y="962" width="4" height="7"
+               d="m-403 962h2a1 1 0 0 1 1 1v6h-4v-6a1 1 0 0 1 1-1z" fill="#f2690d" />
+         </g>
+      </g>
+      <g class="fills" transform="matrix(1.6014 0 0 1.6014 659.77 -1519.4)">
+         <path
+            d="m-410 957.31 8-6.272 8 6.272v9.856c0 0.99-0.796 1.792-1.778 1.792h-12.444c-0.982 0-1.778-0.802-1.778-1.792z"
+            fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <g class="strokes" transform="matrix(1.6014 0 0 1.6014 659.77 -1519.4)" stroke-linecap="round"
+         stroke-linejoin="round">
+         <g class="stroke-shape">
+            <path
+               d="m-410 957.31 8-6.272 8 6.272v9.856c0 0.99-0.796 1.792-1.778 1.792h-12.444c-0.982 0-1.778-0.802-1.778-1.792z"
+               fill="none" stroke="#f4f4f5" stroke-width="2" />
+         </g>
+      </g>
+      <g transform="matrix(1.6014 0 0 1.6014 659.77 -1519.4)">
+         <g class="fills">
+            <circle cx="-402" cy="959" r="2" fill="#f2690d" />
+         </g>
+      </g>
+   </g>
+</svg>

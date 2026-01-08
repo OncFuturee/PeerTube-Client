@@ -1,0 +1,15 @@
+- Login feature
+- Two-Factor Authentication (2FA)  
+- Subscriptions  
+- Comments :  
+  * Display 
+  * Add and reply to comments  
+- Notification bubbles
+- Playlist management :
+  * create, edit, delete, display
+  * playback support  
+- User watch history  
+- Video rating system 
+- Report video, comment, account 
+- Account management and user settings
+- Deep linking

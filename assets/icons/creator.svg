@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="32"
+   height="32"
+   id="screenshot-e3a7343c-2bd6-80de-8007-28a77511dca2"
+   viewBox="0 0 32 32"
+   fill="none"
+   version="1.1"
+   sodipodi:docname="creator.svg"
+   inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs6" />
+  <sodipodi:namedview
+     id="namedview6"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="11.785113"
+     inkscape:cx="4.6669048"
+     inkscape:cy="12.98248"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="screenshot-e3a7343c-2bd6-80de-8007-28a77511dca2" />
+  <g
+     id="shape-e3a7343c-2bd6-80de-8007-28a77511dca2"
+     width="24"
+     class="lucide lucide-clapperboard-icon lucide-clapperboard"
+     height="24"
+     rx="0"
+     ry="0"
+     style="fill:#000000"
+     transform="matrix(1.4012909,0,0,1.4012909,-0.13061215,-0.13066207)">
+    <g
+       id="shape-e3a7343c-2bd6-80de-8007-28a77511dca3"
+       style="display:none">
+      <g
+         class="fills"
+         id="fills-e3a7343c-2bd6-80de-8007-28a77511dca3">
+        <rect
+           width="24"
+           height="24"
+           x="0"
+           stroke-linejoin="round"
+           style="fill:none"
+           ry="0"
+           fill="none"
+           stroke-linecap="round"
+           rx="0"
+           y="0"
+           id="rect1" />
+      </g>
+      <g
+         fill="none"
+         stroke-linejoin="round"
+         stroke-linecap="round"
+         id="strokes-9553e478-7736-8098-8007-28c2f1750550-e3a7343c-2bd6-80de-8007-28a77511dca3"
+         class="strokes">
+        <g
+           class="inner-stroke-shape"
+           id="g2">
+          <defs
+             id="defs1">
+            <clipPath
+               id="inner-stroke-render-2-e3a7343c-2bd6-80de-8007-28a77511dca3-0">
+              <use
+                 href="#stroke-shape-render-2-e3a7343c-2bd6-80de-8007-28a77511dca3-0"
+                 id="use1" />
+            </clipPath>
+            <rect
+               rx="0"
+               ry="0"
+               x="0"
+               y="0"
+               width="24"
+               height="24"
+               id="stroke-shape-render-2-e3a7343c-2bd6-80de-8007-28a77511dca3-0"
+               style="fill:none;stroke:#f4f4f5;stroke-width:4;stroke-opacity:1" />
+          </defs>
+          <use
+             href="#stroke-shape-render-2-e3a7343c-2bd6-80de-8007-28a77511dca3-0"
+             clip-path="url(#inner-stroke-render-2-e3a7343c-2bd6-80de-8007-28a77511dca3-0)"
+             id="use2" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="shape-e3a7343c-2bd6-80de-8007-28a77511dca4">
+      <g
+         class="fills"
+         id="fills-e3a7343c-2bd6-80de-8007-28a77511dca4">
+        <path
+           d="M 20.200014,6.00003 2.999995,11.000031 2.1000011,8.6000061 C 1.7999827,7.50003 2.3999889,6.4000545 3.3999889,6.1000056 l 13.4999991,-4 c 1.100006,-0.2999267 2.20002,0.3000489 2.500008,1.3000489 L 20.200014,6.00003"
+           fill="none"
+           stroke-linejoin="round"
+           stroke-linecap="round"
+           style="fill:none"
+           id="path2" />
+      </g>
+      <g
+         fill="none"
+         stroke-linejoin="round"
+         stroke-linecap="round"
+         id="strokes-9553e478-7736-8098-8007-28c2f17583fe-e3a7343c-2bd6-80de-8007-28a77511dca4"
+         class="strokes">
+        <g
+           class="inner-stroke-shape"
+           id="g4">
+          <defs
+             id="defs3">
+            <clipPath
+               id="inner-stroke-render-3-e3a7343c-2bd6-80de-8007-28a77511dca4-0">
+              <use
+                 href="#stroke-shape-render-3-e3a7343c-2bd6-80de-8007-28a77511dca4-0"
+                 id="use3" />
+            </clipPath>
+            <path
+               d="M 20.200014,6.00003 2.999995,11.000031 2.1000011,8.6000061 C 1.7999827,7.50003 2.3999889,6.4000545 3.3999889,6.1000056 l 13.4999991,-4 c 1.100006,-0.2999267 2.20002,0.3000489 2.500008,1.3000489 L 20.200014,6.00003"
+               id="stroke-shape-render-3-e3a7343c-2bd6-80de-8007-28a77511dca4-0"
+               style="fill:none;stroke:#f4f4f5;stroke-width:4;stroke-opacity:1" />
+          </defs>
+          <use
+             href="#stroke-shape-render-3-e3a7343c-2bd6-80de-8007-28a77511dca4-0"
+             clip-path="url(#inner-stroke-render-3-e3a7343c-2bd6-80de-8007-28a77511dca4-0)"
+             id="use4" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="shape-e3a7343c-2bd6-80de-8007-28a77511dca7">
+      <g
+         class="fills"
+         id="fills-e3a7343c-2bd6-80de-8007-28a77511dca7">
+        <path
+           d="m 2.999995,11.000031 h 18.000007 v 8 c 0,1.104614 -0.895416,2 -2,2 H 4.9999948 c -1.1045835,0 -1.9999998,-0.895386 -1.9999998,-2 z"
+           fill="none"
+           stroke-linejoin="round"
+           stroke-linecap="round"
+           style="fill:none"
+           id="path4" />
+      </g>
+      <g
+         fill="none"
+         stroke-linejoin="round"
+         stroke-linecap="round"
+         id="strokes-9553e478-7736-8098-8007-28c2f175e290-e3a7343c-2bd6-80de-8007-28a77511dca7"
+         class="strokes">
+        <g
+           class="inner-stroke-shape"
+           id="g6">
+          <defs
+             id="defs5">
+            <clipPath
+               id="inner-stroke-render-4-e3a7343c-2bd6-80de-8007-28a77511dca7-0">
+              <use
+                 href="#stroke-shape-render-4-e3a7343c-2bd6-80de-8007-28a77511dca7-0"
+                 id="use5" />
+            </clipPath>
+            <path
+               d="m 2.999995,11.000031 h 18.000007 v 8 c 0,1.104614 -0.895416,2 -2,2 H 4.9999948 c -1.1045835,0 -1.9999998,-0.895386 -1.9999998,-2 z"
+               id="stroke-shape-render-4-e3a7343c-2bd6-80de-8007-28a77511dca7-0"
+               style="fill:none;stroke:#f4f4f5;stroke-width:4;stroke-opacity:1" />
+          </defs>
+          <use
+             href="#stroke-shape-render-4-e3a7343c-2bd6-80de-8007-28a77511dca7-0"
+             clip-path="url(#inner-stroke-render-4-e3a7343c-2bd6-80de-8007-28a77511dca7-0)"
+             id="use6" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

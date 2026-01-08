@@ -1,0 +1,2167 @@
+{
+    "abkhazian": "Abkhaze",
+    "@abkhazian": {},
+    "about": "À propos",
+    "@about": {},
+    "aboutInstanceName": "À propos de {instanceName}",
+    "@aboutInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "aboutPeertube": "À propos de PeerTube",
+    "@aboutPeertube": {},
+    "accessAccountSettings": "Accéder aux paramètres du compte",
+    "@accessAccountSettings": {},
+    "accountManagement": "Gestion des comptes",
+    "@accountManagement": {},
+    "accountsDescription": "Vous pouvez également vous connecter à votre plateforme. Les comptes connectés vous permettent de vous synchroniser avec d'autres appareils et avec le web, ce qui garantit un accès constant à votre contenu. De plus, vous pouvez vous connecter à une plateforme et bénéficier d'autres fonctionnalités, telles que la gestion des abonnements et la possibilité de laisser des commentaires.",
+    "@accountsDescription": {},
+    "activeAccount": "Compte actif",
+    "@activeAccount": {},
+    "activePlatform": "Plate-forme active",
+    "@activePlatform": {},
+    "activism": "Activisme",
+    "@activism": {},
+    "addAnotherPlatform": "Ajouter une autre plateforme",
+    "@addAnotherPlatform": {},
+    "addAPlatform": "Ajouter une plateforme",
+    "@addAPlatform": {},
+    "addAPlatformWithItsUrl": "Ajouter une plateforme avec son URL",
+    "@addAPlatformWithItsUrl": {},
+    "afar": "Afar",
+    "@afar": {},
+    "afrikaans": "Afrikaans",
+    "@afrikaans": {},
+    "akan": "Akan",
+    "@akan": {},
+    "albanian": "Albanais",
+    "@albanian": {},
+    "americanSignLanguage": "Langue des signes américaine",
+    "@americanSignLanguage": {},
+    "amharic": "Amharique",
+    "@amharic": {},
+    "animals": "Animaux",
+    "@animals": {},
+    "apply": "Appliquer",
+    "@apply": {},
+    "arabic": "Arabe",
+    "@arabic": {},
+    "aragonese": "Aragonais",
+    "@aragonese": {},
+    "armenian": "Arménien",
+    "@armenian": {},
+    "art": "Art",
+    "@art": {},
+    "assamese": "Assamais",
+    "@assamese": {},
+    "austrianSignLanguage": "Langue des signes autrichienne",
+    "@austrianSignLanguage": {},
+    "avaric": "Avar",
+    "@avaric": {},
+    "aymara": "Aymara",
+    "@aymara": {},
+    "azerbaijani": "Azéri",
+    "@azerbaijani": {},
+    "back": "Précédent",
+    "@back": {},
+    "bambara": "Bambara",
+    "@bambara": {},
+    "bashkir": "Bachkir",
+    "@bashkir": {},
+    "basque": "Basque",
+    "@basque": {},
+    "belarusian": "Biélorusse",
+    "@belarusian": {},
+    "bengali": "Bengali",
+    "@bengali": {},
+    "bestMatch": "Meilleure Correspondance",
+    "@bestMatch": {},
+    "bislama": "Bislama",
+    "@bislama": {},
+    "bookmarkedPlatforms": "Plateformes mises en signet",
+    "@bookmarkedPlatforms": {},
+    "bosnian": "Bosnien",
+    "@bosnian": {},
+    "brazilianSignLanguage": "Langue des signes brésilienne",
+    "@brazilianSignLanguage": {},
+    "breaksServerRules": "Brise les règles du serveur",
+    "@breaksServerRules": {},
+    "breaksServerRulesDescription": "Tout ce qui n’est pas inclus dans ce qui précède et qui enfreint les conditions de service, le code de conduite ou les règles générales en vigueur sur le serveur.",
+    "@breaksServerRulesDescription": {},
+    "breton": "Breton",
+    "@breton": {},
+    "britishSignLanguage": "Langue des signes britannique",
+    "@britishSignLanguage": {},
+    "bulgarian": "Bulgare",
+    "@bulgarian": {},
+    "burmese": "Birman",
+    "@burmese": {},
+    "cancel": "Annuler",
+    "@cancel": {},
+    "captionReportDescription": "Ce qui précède ne peut être vu que dans les sous-titres (veuillez décrire lesquelles).",
+    "@captionReportDescription": {},
+    "captions": "Sous-titres",
+    "@captions": {},
+    "catalan": "Catalan",
+    "@catalan": {},
+    "categories": "Catégories",
+    "@categories": {},
+    "chamorro": "Chamorro",
+    "@chamorro": {},
+    "channelName": "Nom de la chaîne",
+    "@channelName": {},
+    "channels": "Chaînes",
+    "@channels": {},
+    "chechen": "Tchétchène",
+    "@chechen": {},
+    "chinese": "Chinois",
+    "@chinese": {},
+    "chineseSignLanguage": "Langue des signes chinoise",
+    "@chineseSignLanguage": {},
+    "chuvash": "Tchouvache",
+    "@chuvash": {},
+    "closeVideo": "Fermer la vidéo",
+    "@closeVideo": {},
+    "comedy": "Comédie",
+    "@comedy": {},
+    "comments": "Commentaires",
+    "@comments": {},
+    "confirm": "Confirmer",
+    "@confirm": {},
+    "confirmation": "Confirmation",
+    "@confirmation": {},
+    "connect": "Se connecter",
+    "@connect": {},
+    "content": "Contenu",
+    "@content": {},
+    "contentLanguages": "Langues du contenu",
+    "@contentLanguages": {},
+    "copyright": "Droit d'auteur",
+    "@copyright": {},
+    "copyrightDescription": "Enfreint le droit d'auteur vis-à-vis des lois locales auxquelles le serveur doit se conformer.",
+    "@copyrightDescription": {},
+    "cornish": "Cornique",
+    "@cornish": {},
+    "corsican": "Corse",
+    "@corsican": {},
+    "cree": "Cri",
+    "@cree": {},
+    "croatian": "Croate",
+    "@croatian": {},
+    "currentLives": "Diffusions en cours",
+    "@currentLives": {},
+    "czech": "Tchèque",
+    "@czech": {},
+    "czechSignLanguage": "Langue des signes tchèque",
+    "@czechSignLanguage": {},
+    "danish": "Danois",
+    "@danish": {},
+    "danishSignLanguage": "Langue des signes danoise",
+    "@danishSignLanguage": {},
+    "darkTheme": "Sombre",
+    "@darkTheme": {},
+    "daysAgo": "Il y a {number} jours",
+    "@daysAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "defineMyInterests": "Définir mes centres d'intérêt",
+    "@defineMyInterests": {},
+    "delete": "Supprimer",
+    "@delete": {},
+    "deleteAll": "Supprimer tout ?",
+    "@deleteAll": {},
+    "deleteAllConfirmation": "Voulez-vous vraiment supprimer tous les éléments ?",
+    "@deleteAllConfirmation": {},
+    "deleteElement": "Supprimer {elementName} ?",
+    "@deleteElement": {
+        "placeholders": {
+            "elementName": {
+                "type": "String"
+            }
+        }
+    },
+    "deleteElementConfirmation": "Voulez-vous vraiment supprimer cet élément ?",
+    "@deleteElementConfirmation": {},
+    "descriptionIsRequired": "La description est obligatoire",
+    "@descriptionIsRequired": {},
+    "deselectAll": "Désélectionner tout",
+    "@deselectAll": {},
+    "dhivehi": "Dhivehi",
+    "@dhivehi": {},
+    "discoverContent": "Découvrir le contenu",
+    "@discoverContent": {},
+    "display": "Afficher",
+    "@display": {},
+    "displayOnly": "Afficher seulement :",
+    "@displayOnly": {},
+    "duration": "Durée",
+    "@duration": {},
+    "dutch": "Néerlandais",
+    "@dutch": {},
+    "dzongkha": "Dzongkha",
+    "@dzongkha": {},
+    "edit": "Modifier",
+    "@edit": {},
+    "education": "Éducation",
+    "@education": {},
+    "email": "E-mail",
+    "@email": {},
+    "enableClosedCaptions": "Activer les sous-titres codés",
+    "@enableClosedCaptions": {},
+    "english": "Anglais",
+    "@english": {},
+    "enterAUrl": "Saisir une URL (par exemple https://peertube.example.com)",
+    "@enterAUrl": {},
+    "enterFullScreen": "Passer en mode plein écran",
+    "@enterFullScreen": {},
+    "entertainment": "Divertissement",
+    "@entertainment": {},
+    "entitynameFederatedFromThisPlatform": "{entityname} fédéré à partir de cette plateforme :",
+    "@entitynameFederatedFromThisPlatform": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            }
+        }
+    },
+    "esperanto": "Espéranto",
+    "@esperanto": {},
+    "estonian": "Estonien",
+    "@estonian": {},
+    "ewe": "Ewe",
+    "@ewe": {},
+    "exitFullScreen": "Quitter le mode plein écran",
+    "@exitFullScreen": {},
+    "explore": "Explorer",
+    "@explore": {},
+    "explorePeertube": "Explorer PeerTube",
+    "@explorePeertube": {},
+    "faroese": "Féroïen",
+    "@faroese": {},
+    "featuresFoundOnThisPlatform": "Fonctionnalités trouvées sur cette plateforme",
+    "@featuresFoundOnThisPlatform": {},
+    "federationInformationDescription": "{entityname} est fédéré avec la plateforme ({instanceName1} via le réseau PeerTube. Son contenu est partagé avec toutes les plateformes fédérées, le rendant accessible sur l'instance actuelle, {instanceName2}, tout en respectant les principes de la décentralisation.",
+    "@federationInformationDescription": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            },
+            "instanceName1": {
+                "type": "String"
+            },
+            "instanceName2": {
+                "type": "String"
+            }
+        }
+    },
+    "federationInformationTitle": "Informations sur la Fédération",
+    "@federationInformationTitle": {},
+    "fewestLikes": "Le moins de « J'aimes »",
+    "@fewestLikes": {},
+    "fewestViews": "Le moins de vues",
+    "@fewestViews": {},
+    "fieldRequired": "Ce champ est obligatoire",
+    "@fieldRequired": {},
+    "fijian": "Fidjien",
+    "@fijian": {},
+    "films": "Films",
+    "@films": {},
+    "filterByMyInterests": "Filtrer par « mes centres d'intérêt »",
+    "@filterByMyInterests": {},
+    "finnish": "Finnois",
+    "@finnish": {},
+    "finnishSignLanguage": "Langue des signes finlandaise",
+    "@finnishSignLanguage": {},
+    "food": "Cuisine",
+    "@food": {},
+    "forgotMyPassword": "J'ai oublié mon mot de passe",
+    "@forgotMyPassword": {},
+    "french": "Français",
+    "@french": {},
+    "frenchSignLanguage": "Langue des signes française",
+    "@frenchSignLanguage": {},
+    "fulah": "Peul",
+    "@fulah": {},
+    "galician": "Galicien",
+    "@galician": {},
+    "gaming": "Jeux-vidéos",
+    "@gaming": {},
+    "ganda": "Luganda",
+    "@ganda": {},
+    "georgian": "Géorgien",
+    "@georgian": {},
+    "german": "Allemand",
+    "@german": {},
+    "germanSignLanguage": "Langue des signes allemande",
+    "@germanSignLanguage": {},
+    "giveMyOpinion": "Je donne mon avis sur l'application",
+    "@giveMyOpinion": {},
+    "goToThisPlatform": "Accéder à cette plateforme",
+    "@goToThisPlatform": {},
+    "greek": "Grec",
+    "@greek": {},
+    "guadeloupeanCreoleFrench": "Créole guadeloupéen Français",
+    "@guadeloupeanCreoleFrench": {},
+    "guarani": "Guarani",
+    "@guarani": {},
+    "gujarati": "Goudjarati",
+    "@gujarati": {},
+    "haitian": "Haïtien",
+    "@haitian": {},
+    "hatefulOrAbusive": "Haineux ou abusif",
+    "@hatefulOrAbusive": {},
+    "hatefulOrAbusiveDescription": "Contient un langage ou une iconographie abusif, raciste ou sexiste.",
+    "@hatefulOrAbusiveDescription": {},
+    "hausa": "Haoussa",
+    "@hausa": {},
+    "hebrew": "Hébreu",
+    "@hebrew": {},
+    "helperTextLogin": "Ou adresse électronique. Exemple : mail@exemple.fr",
+    "@helperTextLogin": {},
+    "herero": "Héréro",
+    "@herero": {},
+    "hide": "Cacher",
+    "@hide": {},
+    "hindi": "Hindi",
+    "@hindi": {},
+    "hiriMotu": "Hiri Motou",
+    "@hiriMotu": {},
+    "history": "Historique",
+    "@history": {},
+    "hoursAgo": "Il y a {number} heures",
+    "@hoursAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "howTo": "Mode d'emploi",
+    "@howTo": {},
+    "hungarian": "Hongrois",
+    "@hungarian": {},
+    "icelandic": "Islandais",
+    "@icelandic": {},
+    "igbo": "Igbo",
+    "@igbo": {},
+    "iKnowWhereToGo": "Je sais où aller",
+    "@iKnowWhereToGo": {},
+    "indonesian": "Indonésien",
+    "@indonesian": {},
+    "infiniteScrollingDescription1": "Certaines applications utilisent le scroll infini pour que vous restiez plus longtemps devant l’écran. ",
+    "@infiniteScrollingDescription1": {},
+    "infiniteScrollingDescription2": "Nous avons remplacé ce “dark pattern” (“interface truquée”) par une pagination claire. Ainsi, le nombre de vidéos déjà affichées est plus visible. Cela vous aide à arrêter d’utiliser l’application si vous préférez faire autre chose.",
+    "@infiniteScrollingDescription2": {},
+    "infiniteScrollingTitle": "PeerTube respecte votre attention",
+    "@infiniteScrollingTitle": {},
+    "inuktitut": "Inuktitut",
+    "@inuktitut": {},
+    "inupiaq": "Inupiaq",
+    "@inupiaq": {},
+    "irish": "Irlandais",
+    "@irish": {},
+    "italian": "Italien",
+    "@italian": {},
+    "japanese": "Japonais",
+    "@japanese": {},
+    "japaneseSignLanguage": "Langue des signes japonaise",
+    "@japaneseSignLanguage": {},
+    "javanese": "Javanais",
+    "@javanese": {},
+    "justNow": "à l'instant",
+    "@justNow": {},
+    "kabyle": "Kabyle",
+    "@kabyle": {},
+    "kalaallisut": "Groenlandais",
+    "@kalaallisut": {},
+    "kannada": "Kannada",
+    "@kannada": {},
+    "kanuri": "Kanouri",
+    "@kanuri": {},
+    "kashmiri": "Cachemiri",
+    "@kashmiri": {},
+    "kazakh": "Kazakhe",
+    "@kazakh": {},
+    "khmer": "Cambodgien",
+    "@khmer": {},
+    "kids": "Enfants",
+    "@kids": {},
+    "kikuyu": "Kikuyu",
+    "@kikuyu": {},
+    "kinyarwanda": "Kinyarwanda",
+    "@kinyarwanda": {},
+    "kirghiz": "Kirghize",
+    "@kirghiz": {},
+    "klingon": "Klingon",
+    "@klingon": {},
+    "komi": "Komi",
+    "@komi": {},
+    "kongo": "Kongo",
+    "@kongo": {},
+    "korean": "Coréen",
+    "@korean": {},
+    "kotava": "Kotava",
+    "@kotava": {},
+    "kuanyama": "Kuanyama",
+    "@kuanyama": {},
+    "kurdish": "Kurde",
+    "@kurdish": {},
+    "language": "Français",
+    "@language": {},
+    "languagesSettings": "Paramètres linguistiques",
+    "@languagesSettings": {},
+    "lao": "Lao",
+    "@lao": {},
+    "latin": "Latin",
+    "@latin": {},
+    "latvian": "Letton",
+    "@latvian": {},
+    "leastRecent": "Le moins récent",
+    "@leastRecent": {},
+    "library": "Bibliothèque",
+    "@library": {},
+    "lightTheme": "Clair",
+    "@lightTheme": {},
+    "limburgan": "Limbourgeois",
+    "@limburgan": {},
+    "lingala": "Lingala",
+    "@lingala": {},
+    "linkedToAccountAccountName": "Lié au compte : {accountName}",
+    "@linkedToAccountAccountName": {
+        "placeholders": {
+            "accountName": {
+                "type": "String"
+            }
+        }
+    },
+    "lithuanian": "Lituanien",
+    "@lithuanian": {},
+    "live": "Diffusion en direct",
+    "@live": {},
+    "liveVideos": "Vidéos en direct",
+    "@liveVideos": {},
+    "localAccount": "Compte local",
+    "@localAccount": {},
+    "localAccountDescription": "Par défaut, un compte local est créé pour vous, conservant vos données uniquement sur votre appareil. Ce compte local vous permet de découvrir du contenu et vous donne accès à des fonctionnalités comme consulter votre historique de visionnage ou la liste de lecture « Regarder plus tard ».",
+    "@localAccountDescription": {},
+    "localAccountShortDescription": "Votre compte local vous permet de gérer votre historique et votre liste de lecture « Regarder plus tard » sur votre appareil.",
+    "@localAccountShortDescription": {},
+    "localVideos": "Vidéos locales",
+    "@localVideos": {},
+    "login": "Connexion",
+    "@login": {},
+    "lojban": "Lojban",
+    "@lojban": {},
+    "longestDuration": "Durée la plus longue",
+    "@longestDuration": {},
+    "lubaKatanga": "Luba-Katanga",
+    "@lubaKatanga": {},
+    "luxembourgish": "Luxembourgeois",
+    "@luxembourgish": {},
+    "macedonian": "Macédonien",
+    "@macedonian": {},
+    "malagasy": "Malagache",
+    "@malagasy": {},
+    "malayalam": "Malayalam",
+    "@malayalam": {},
+    "malaymacrolanguage": "Malais (macro-langue)",
+    "@malaymacrolanguage": {},
+    "maltese": "Maltais",
+    "@maltese": {},
+    "manageAccounts": "Gérer les comptes",
+    "@manageAccounts": {},
+    "manx": "Mannois",
+    "@manx": {},
+    "maori": "Maori",
+    "@maori": {},
+    "marathi": "Marathi",
+    "@marathi": {},
+    "marshallese": "Marshallais",
+    "@marshallese": {},
+    "minAgo": "Il y a {number} minutes",
+    "@minAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "mongolian": "Mongol",
+    "@mongolian": {},
+    "monthsAgo": "Il y a {number} mois",
+    "@monthsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "moreFilters": "Plus de filtres",
+    "@moreFilters": {},
+    "mostLikes": "Le plus de « J'aimes »",
+    "@mostLikes": {},
+    "mostRecent": "Plus récent",
+    "@mostRecent": {},
+    "mostViews": "Le plus de vues",
+    "@mostViews": {},
+    "music": "Musique",
+    "@music": {},
+    "myAccounts": "Mes comptes",
+    "@myAccounts": {},
+    "myInterests": "Mes centres d'intérêt",
+    "@myInterests": {},
+    "myOtherPlatforms": "Mes autres plateformes",
+    "@myOtherPlatforms": {},
+    "myPlatforms": "Mes plateformes",
+    "@myPlatforms": {},
+    "myPlaylists": "Mes listes de lecture",
+    "@myPlaylists": {},
+    "name": "Nom",
+    "@name": {},
+    "nameAZ": "Nom (A-Z)",
+    "@nameAZ": {},
+    "nameZA": "Nom (Z-A)",
+    "@nameZA": {},
+    "nauru": "Nauruan",
+    "@nauru": {},
+    "navajo": "Navajo",
+    "@navajo": {},
+    "navigateToAccount": "Naviguer vers le compte",
+    "@navigateToAccount": {},
+    "navigateToChannel": "Aller vers la chaîne",
+    "@navigateToChannel": {},
+    "ndonga": "Ndonga",
+    "@ndonga": {},
+    "nepalimacrolanguage": "Népalais (macro-langue)",
+    "@nepalimacrolanguage": {},
+    "newest": "Le plus récent",
+    "@newest": {},
+    "newsPolitics": "Actualité & Politique",
+    "@newsPolitics": {},
+    "next": "Suivant",
+    "@next": {},
+    "nolinguisticcontent": "Pas de contenu linguistique",
+    "@nolinguisticcontent": {},
+    "noPlatformsFound": "Aucune plateforme trouvée",
+    "@noPlatformsFound": {},
+    "northernSami": "Same du Nord",
+    "@northernSami": {},
+    "northNdebele": "Ndébélé du Zimbabwe",
+    "@northNdebele": {},
+    "norwegian": "Norvégien",
+    "@norwegian": {},
+    "norwegianBokmal": "Norvégien (Bokmål)",
+    "@norwegianBokmal": {},
+    "norwegianNynorsk": "Norvégien (Nynorsk)",
+    "@norwegianNynorsk": {},
+    "notNow": "Pas maintenant",
+    "@notNow": {},
+    "noVideosInHistoryYet": "Aucune vidéo dans l'historique pour l'instant",
+    "@noVideosInHistoryYet": {},
+    "noVideosInWatchLaterPlaylist": "Aucune vidéo dans la liste de lecture « Regarder plus tard »",
+    "@noVideosInWatchLaterPlaylist": {},
+    "nyanja": "Chewa",
+    "@nyanja": {},
+    "occitan": "Occitan",
+    "@occitan": {},
+    "ojibwa": "Ojibwé",
+    "@ojibwa": {},
+    "oldest": "Le plus ancien",
+    "@oldest": {},
+    "onDate": "Le {date}",
+    "@onDate": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
+    "oneDayAgo": "il y a 1 jour",
+    "@oneDayAgo": {},
+    "oneHourAgo": "Il y a 1 heure",
+    "@oneHourAgo": {},
+    "oneMonthAgo": "Il y a 1 mois",
+    "@oneMonthAgo": {},
+    "oneWeekAgo": "il y a 1 semaine",
+    "@oneWeekAgo": {},
+    "oneYearAgo": "il y a 1 an",
+    "@oneYearAgo": {},
+    "onlineVideos": "Vidéos en ligne",
+    "@onlineVideos": {},
+    "onlyHttpsUrls": "Seules les URL HTTPS sont autorisées.",
+    "@onlyHttpsUrls": {},
+    "onThePlatform": "Sur la plateforme {instanceName}",
+    "@onThePlatform": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "oriyamacrolanguage": "Odia (macro-langue)",
+    "@oriyamacrolanguage": {},
+    "oromo": "Oromo",
+    "@oromo": {},
+    "ossetian": "Ossète",
+    "@ossetian": {},
+    "pakistanSignLanguage": "Langue des signes pakistanaise",
+    "@pakistanSignLanguage": {},
+    "panjabi": "Pendjabi",
+    "@panjabi": {},
+    "pauseVideo": "Mettre la vidéo en pause",
+    "@pauseVideo": {},
+    "peertubeOnBoardingDescription": "Avec PeerTube, vous avez choisi l’indépendance face aux GAFAM ! Plus de 1700 plateformes de vidéos indépendantes vous attendent.",
+    "@peertubeOnBoardingDescription": {},
+    "peertubePlatforms": "Plateformes PeerTube",
+    "@peertubePlatforms": {},
+    "people": "Personnalités",
+    "@people": {},
+    "persian": "Perse",
+    "@persian": {},
+    "phoneSettings": "Paramètres de l'appareil",
+    "@phoneSettings": {},
+    "pin": "Épingler",
+    "@pin": {},
+    "plateformsHistory": "Historique des plateformes",
+    "@plateformsHistory": {},
+    "platformDeletionConfirmation": "Êtes-vous certain·e de vouloir supprimer {instanceName} de votre liste de plateformes ? Pour y accéder de nouveau, vous devrez la chercher manuellement via l'application.",
+    "@platformDeletionConfirmation": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformHistory": "Historique de la plateforme",
+    "@platformHistory": {},
+    "platformInstanceName": "Plateforme {platformName}",
+    "@platformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformIsNotResponding": "La plateforme {platformName} ne répond pas, veuillez réessayer plus tard.",
+    "@platformIsNotResponding": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformKeepItInMyList": "Non, la garder dans ma liste",
+    "@platformKeepItInMyList": {},
+    "platformRemove": "Oui, supprimer la plateforme",
+    "@platformRemove": {},
+    "platforms": "Plateformes",
+    "@platforms": {},
+    "platformUrl": "URL de la plate-forme",
+    "@platformUrl": {},
+    "playbackSettings": "Paramètres de lecture",
+    "@playbackSettings": {},
+    "playVideo": "Lire la vidéo",
+    "@playVideo": {},
+    "pleaseDescribeTheIssue": "Veuillez décrire le problème...",
+    "@pleaseDescribeTheIssue": {},
+    "pleaseEnterAUrl": "Veuillez saisir une URL ou un hôte",
+    "@pleaseEnterAUrl": {},
+    "polish": "Polonais",
+    "@polish": {},
+    "portugueseBrazilian": "Portugais (brésilien)",
+    "@portugueseBrazilian": {},
+    "portuguesePortugal": "Portugais (Portugal)",
+    "@portuguesePortugal": {},
+    "presentation": "Présentation",
+    "@presentation": {},
+    "privacyBreachOrDoxxing": "Violation de la vie privée ou doxxing",
+    "@privacyBreachOrDoxxing": {},
+    "privacyBreachOrDoxxingDescription": "Contient des informations personnelles pouvant être utilisées pour pister, identifier, contacter ou se faire passer pour quelqu'un d'autre (par exemple, nom, adresse, numéro de téléphone, email ou détails des informations bancaires).",
+    "@privacyBreachOrDoxxingDescription": {},
+    "pushto": "Pachto",
+    "@pushto": {},
+    "quechua": "Quechua",
+    "@quechua": {},
+    "recentlyAdded": "Récemment ajouté",
+    "@recentlyAdded": {},
+    "redirection": "Accèder à la plateforme {platformName}",
+    "@redirection": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "redirectionPlatform": "Vous aller accéder à la page de la plateforme {platformName} et quitter Explorer.",
+    "@redirectionPlatform": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "refreshList": "Rafraîchir la liste",
+    "@refreshList": {},
+    "removeInstanceDialog": "Êtes-vous sûr de vouloir supprimer {instanceName} de votre liste de plateformes ? Elle apparaîtra toujours dans votre historique.",
+    "@removeInstanceDialog": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "removeInstanceDialogCancel": "Annuler et revenir à ma liste",
+    "@removeInstanceDialogCancel": {},
+    "removeInstanceDialogConfirm": "Oui, supprimer la plateforme",
+    "@removeInstanceDialogConfirm": {},
+    "removeInstanceDialogHeader": "Confirmation",
+    "@removeInstanceDialogHeader": {},
+    "report": "Signaler",
+    "@report": {},
+    "reportAComment": "Signaler un commentaire",
+    "@reportAComment": {},
+    "reportAnAccount": "Signaler un compte",
+    "@reportAnAccount": {},
+    "reportAVideo": "Signaler une vidéo",
+    "@reportAVideo": {},
+    "reportBug": "Signaler un bug",
+    "@reportBug": {},
+    "reportVideo": "Signaler la vidéo « {videoName} »",
+    "@reportVideo": {
+        "placeholders": {
+            "videoName": {
+                "type": "String"
+            }
+        }
+    },
+    "reset": "Réinitialiser",
+    "@reset": {},
+    "resetFilters": "Réinitialiser les filtres",
+    "@resetFilters": {},
+    "returnToHome": "Retour à l'accueil",
+    "@returnToHome": {},
+    "romanian": "Roumain",
+    "@romanian": {},
+    "romansh": "Romanche",
+    "@romansh": {},
+    "rundi": "Kirundi",
+    "@rundi": {},
+    "runningPlatform": "Plateforme en fonctionnement",
+    "@runningPlatform": {},
+    "russian": "Russe",
+    "@russian": {},
+    "russianSignLanguage": "Langue des signes russe",
+    "@russianSignLanguage": {},
+    "samoan": "Samoan",
+    "@samoan": {},
+    "sango": "Sango",
+    "@sango": {},
+    "sardinian": "Sarde",
+    "@sardinian": {},
+    "saudiArabianSignLanguage": "Langue des signes saoudienne",
+    "@saudiArabianSignLanguage": {},
+    "scienceTechnology": "Science & Technologie",
+    "@scienceTechnology": {},
+    "scottishGaelic": "Gaélique écossais",
+    "@scottishGaelic": {},
+    "searchPeertubeContent": "Rechercher du contenu PeerTube",
+    "@searchPeertubeContent": {},
+    "searchPeertubePlatforms": "Rechercher des plateformes PeerTube",
+    "@searchPeertubePlatforms": {},
+    "selectAll": "Tout sélectionner",
+    "@selectAll": {},
+    "selectContentLanguages": "Sélectionner les langues du contenu",
+    "@selectContentLanguages": {},
+    "selectionOfPopularContent": "Voici une sélection de contenus populaires.",
+    "@selectionOfPopularContent": {},
+    "selectLanguage": "Choisir la langue",
+    "@selectLanguage": {},
+    "selectTheme": "Sélectionner un thème",
+    "@selectTheme": {},
+    "sentryIsNotActivatedPleaseTryAgainLater": "Sentry n'est pas activé. Veuillez réessayer plus tard.",
+    "@sentryIsNotActivatedPleaseTryAgainLater": {},
+    "sepiaDefeated": "Sépia vaincu",
+    "@sepiaDefeated": {},
+    "sepiaPeertubeMascot": "Sepia, la mascotte de PeerTube",
+    "@sepiaPeertubeMascot": {},
+    "sepiaPointing": "La mascotte de Peertube, Sepia, pointant du doigt",
+    "@sepiaPointing": {},
+    "serbian": "Serbe",
+    "@serbian": {},
+    "serboCroatian": "Serbo-Croate",
+    "@serboCroatian": {},
+    "settings": "Paramètres",
+    "@settings": {},
+    "setYourPreferences": "Définissez vos préférences pour afficher le contenu qui correspond à vos goûts !",
+    "@setYourPreferences": {},
+    "share": "Partager",
+    "@share": {},
+    "shona": "Shona",
+    "@shona": {},
+    "shortestDuration": "Durée la plus courte",
+    "@shortestDuration": {},
+    "showFullHistory": "Afficher l'historique complet",
+    "@showFullHistory": {},
+    "showInformation": "Afficher les informations",
+    "@showInformation": {},
+    "showMorePlatforms": "Afficher plus de plateformes",
+    "@showMorePlatforms": {},
+    "showMoreVideos": "Afficher plus de vidéos",
+    "@showMoreVideos": {},
+    "showPlatformFeatures": "Afficher les caractéristiques de la plate-forme",
+    "@showPlatformFeatures": {},
+    "sichuanYi": "Yi",
+    "@sichuanYi": {},
+    "similarVideos": "Vidéos similaires",
+    "@similarVideos": {},
+    "simplifiedChinese": "Chinois simplifié",
+    "@simplifiedChinese": {},
+    "sindhi": "Sindhi",
+    "@sindhi": {},
+    "sinhala": "Singhalais",
+    "@sinhala": {},
+    "slovak": "Slovaque",
+    "@slovak": {},
+    "slovenian": "Slovène",
+    "@slovenian": {},
+    "somali": "Somali",
+    "@somali": {},
+    "southAfricanSignLanguage": "Langue des signes sud-africaine",
+    "@southAfricanSignLanguage": {},
+    "southernSotho": "Sotho du Sud",
+    "@southernSotho": {},
+    "southNdebele": "Ndébélé du Transvaal",
+    "@southNdebele": {},
+    "spamAdOrFalseNews": "Spam, publicité ou fausses nouvelles",
+    "@spamAdOrFalseNews": {},
+    "spamAdOrFalseNewsDescription": "Contient du marketing, du spam, des informations délibérément trompeuses ou des vignettes/textes/balises trompeuses. Veuillez indiquer des sources fiables pour signaler les canulars.",
+    "@spamAdOrFalseNewsDescription": {},
+    "spanishLatinAmerica": "Espagnol (Amérique latine)",
+    "@spanishLatinAmerica": {},
+    "spanishSpain": "Espagnol (Espagne)",
+    "@spanishSpain": {},
+    "sports": "Sports",
+    "@sports": {},
+    "startAt": "Démarrer à",
+    "@startAt": {},
+    "stopAt": "Arrêter à",
+    "@stopAt": {},
+    "submit": "Soumettre",
+    "@submit": {},
+    "subscribe": "S’abonner",
+    "@subscribe": {},
+    "sundanese": "Soundanais",
+    "@sundanese": {},
+    "support": "Soutenir",
+    "@support": {},
+    "swahilimacrolanguage": "Swahili (macro-langue)",
+    "@swahilimacrolanguage": {},
+    "swati": "Swati",
+    "@swati": {},
+    "swedish": "Suédois",
+    "@swedish": {},
+    "swedishSignLanguage": "Langue des signes suédoise",
+    "@swedishSignLanguage": {},
+    "switchToPlatformInstanceName": "Passer à la plateforme {platformName}",
+    "@switchToPlatformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "systemTheme": "Système",
+    "@systemTheme": {},
+    "tagalog": "Tagalog",
+    "@tagalog": {},
+    "tags": "Étiquettes",
+    "@tags": {},
+    "tahitian": "Tahitien",
+    "@tahitian": {},
+    "tajik": "Tadjik",
+    "@tajik": {},
+    "tamil": "Tamoul",
+    "@tamil": {},
+    "tatar": "Tatar",
+    "@tatar": {},
+    "telugu": "Télougou",
+    "@telugu": {},
+    "thai": "Thaï",
+    "@thai": {},
+    "thankYouForYourReport": "Merci pour votre rapport !",
+    "@thankYouForYourReport": {},
+    "theme": "Thème",
+    "@theme": {},
+    "themeMode": "Choisis ton thème",
+    "@themeMode": {},
+    "thisUrlDoesNotWork": "Cette URL ne fonctionne pas : {error}",
+    "@thisUrlDoesNotWork": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "thumbnails": "Vignettes",
+    "@thumbnails": {},
+    "thumbnailsReportDescription": "Ce qui précède ne peut être vu que sous forme de vignettes.",
+    "@thumbnailsReportDescription": {},
+    "tibetan": "Tibétain",
+    "@tibetan": {},
+    "tigrinya": "Tigrigna",
+    "@tigrinya": {},
+    "toInstanceName": "à {instanceName}",
+    "@toInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "tokiPona": "Toki Pona",
+    "@tokiPona": {},
+    "tongaTongaIslands": "Tonga",
+    "@tongaTongaIslands": {},
+    "totalChannels": "{channelscount} chaînes",
+    "@totalChannels": {
+        "placeholders": {
+            "channelscount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalComments": "{commentsCount} Commentaires",
+    "@totalComments": {
+        "placeholders": {
+            "commentsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalFollowers": "{followerscount} abonné·es",
+    "@totalFollowers": {
+        "placeholders": {
+            "followerscount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalUsers": "{usersCount} utilisateur·ices",
+    "@totalUsers": {
+        "placeholders": {
+            "usersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalVideos": "{total} vidéos",
+    "@totalVideos": {
+        "placeholders": {
+            "total": {
+                "type": "String"
+            }
+        }
+    },
+    "totalVideosDisplayed": "{totalVideos} vidéos affichées",
+    "@totalVideosDisplayed": {
+        "placeholders": {
+            "totalVideos": {
+                "type": "String"
+            }
+        }
+    },
+    "totalViewers": "{viewers} spectateur·ices",
+    "@totalViewers": {
+        "placeholders": {
+            "viewers": {
+                "type": "String"
+            }
+        }
+    },
+    "totalViews": "{viewsCount} vues",
+    "@totalViews": {
+        "placeholders": {
+            "viewsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "traditionalChinese": "Chinois traditionnel",
+    "@traditionalChinese": {},
+    "travels": "Voyages",
+    "@travels": {},
+    "trending": "Tendances",
+    "@trending": {},
+    "tsonga": "Tsonga",
+    "@tsonga": {},
+    "tswana": "Tswana",
+    "@tswana": {},
+    "turkish": "Turc",
+    "@turkish": {},
+    "turkmen": "Turkmène",
+    "@turkmen": {},
+    "twi": "Twi",
+    "@twi": {},
+    "uighur": "Ouïghour",
+    "@uighur": {},
+    "ukrainian": "Ukrainien",
+    "@ukrainian": {},
+    "unableToConnect": "Impossible de se connecter",
+    "@unableToConnect": {},
+    "unbookmarkedPlatforms": "Plateformes non-épinglées",
+    "@unbookmarkedPlatforms": {},
+    "unknownLanguage": "Langue inconnue",
+    "@unknownLanguage": {},
+    "unknownVersion": "Version inconnue",
+    "@unknownVersion": {},
+    "unpin": "Désépingler",
+    "@unpin": {},
+    "updateMyInterests": "Mettre à jour mes centres d'intérêt",
+    "@updateMyInterests": {},
+    "urdu": "Ourdou",
+    "@urdu": {},
+    "username": "Nom d'utilisateur·ice",
+    "@username": {},
+    "uzbek": "Ouzbek",
+    "@uzbek": {},
+    "valencian": "Valencien",
+    "@valencian": {},
+    "vehicles": "Véhicules",
+    "@vehicles": {},
+    "venda": "Venda",
+    "@venda": {},
+    "version": "Version",
+    "@version": {},
+    "versionTooOld": "La version de cette plateforme est trop ancienne.",
+    "@versionTooOld": {},
+    "videoChannelBanner": "Bannière de la chaîne vidéo",
+    "@videoChannelBanner": {},
+    "videochannelFollowersCount": "{followersCount} abonné·es",
+    "@videochannelFollowersCount": {
+        "placeholders": {
+            "followersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "videoChannelManagedBy": "Chaîne vidéo gérée par",
+    "@videoChannelManagedBy": {},
+    "videoFilters": "Filtres de vidéo",
+    "@videoFilters": {},
+    "videoItem": "Article vidéo",
+    "@videoItem": {},
+    "videoList": "Liste des vidéos",
+    "@videoList": {},
+    "videos": "Vidéos",
+    "@videos": {},
+    "videoSettings": "Paramètres vidéo",
+    "@videoSettings": {},
+    "vietnamese": "Vietnamien",
+    "@vietnamese": {},
+    "views": "vues",
+    "@views": {},
+    "violentOrRepulsive": "Violent ou répugnant",
+    "@violentOrRepulsive": {},
+    "violentOrRepulsiveDescription": "Contient un langage ou une iconographie offensant, violent ou grossier.",
+    "@violentOrRepulsiveDescription": {},
+    "vodVideos": "Vidéos VOD",
+    "@vodVideos": {},
+    "walloon": "Wallon",
+    "@walloon": {},
+    "watchLater": "Regarder plus tard",
+    "@watchLater": {},
+    "watchThisVideo": "Voir cette vidéo",
+    "@watchThisVideo": {},
+    "weeksAgo": "Il y a {number} semaines",
+    "@weeksAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "welcomeOnPeertube": "Bienvenue sur PeerTube !",
+    "@welcomeOnPeertube": {},
+    "welsh": "Gallois",
+    "@welsh": {},
+    "westernFrisian": "Frison occidental",
+    "@westernFrisian": {},
+    "wolof": "Wolof",
+    "@wolof": {},
+    "wordSeparator": " ",
+    "@wordSeparator": {},
+    "worstMatch": "La pire correspondance",
+    "@worstMatch": {},
+    "xhosa": "Xhosa",
+    "@xhosa": {},
+    "yearsAgo": "Il y a {number} années",
+    "@yearsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "yiddish": "Yidich",
+    "@yiddish": {},
+    "yoruba": "Yoruba",
+    "@yoruba": {},
+    "yourReportWillBeSentToModeratorsOfCurrenthost": "Votre rapport sera envoyé aux modérateur·ices de {currenthost}.",
+    "@yourReportWillBeSentToModeratorsOfCurrenthost": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            }
+        }
+    },
+    "yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": "Votre rapport sera envoyé aux modérateur·ices de {currenthost} et sera également transmis à l'hôte de la vidéo d'origine ({otherHost}).",
+    "@yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            },
+            "otherHost": {
+                "type": "String"
+            }
+        }
+    },
+    "zhuang": "Zhuang",
+    "@zhuang": {},
+    "zulu": "Zoulou",
+    "@zulu": {},
+    "accountAlreadyLoggedIn": "Ce compte est déjà connecté sur cet appareil.",
+    "@accountAlreadyLoggedIn": {},
+    "automaticallyPlayVideos": "Lire automatiquement les vidéos",
+    "@automaticallyPlayVideos": {},
+    "automaticallyPlayVideosDescription": "Sur la page d’une vidéo, démarrer immédiatement la lecture.",
+    "@automaticallyPlayVideosDescription": {},
+    "downloads": "Téléchargements",
+    "@downloads": {},
+    "addComment": "Ajouter un commentaire…",
+    "@addComment": {},
+    "contentLanguagesDescription": "Afficher uniquement les vidéos dans les langues / sous-titres suivants",
+    "@contentLanguagesDescription": {},
+    "changePassword": "Modifier le mot de passe",
+    "@changePassword": {},
+    "confirmNewPassword": "Confirmer le mot de passe",
+    "@confirmNewPassword": {},
+    "currentPassword": "Mot de passe actuel",
+    "@currentPassword": {},
+    "deleteAccount": "Supprimer le compte",
+    "@deleteAccount": {},
+    "deleted": "Supprimée",
+    "@deleted": {},
+    "done": "Terminer",
+    "@done": {},
+    "close": "Fermer",
+    "@close": {},
+    "description": "Description",
+    "@description": {},
+    "displayName": "Nom affiché",
+    "@displayName": {},
+    "cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": "Impossible de définir comme \"publique\" ou \"non répertoriée\" une liste de lecture qui n'est pas assignée à un canal.",
+    "@cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": {},
+    "audioOnly": "Audio uniquement",
+    "@audioOnly": {},
+    "auto": "Auto",
+    "@auto": {},
+    "brightness": "Luminosité",
+    "@brightness": {},
+    "disableClosedCaptions": "Désactiver les sous-titres",
+    "@disableClosedCaptions": {},
+    "downloadIsNotEnabledForThisVideo": "Le téléchargement n'est pas autorisé pour cette vidéo.",
+    "@downloadIsNotEnabledForThisVideo": {},
+    "downloadPath": "Chemin de téléchargement",
+    "@downloadPath": {},
+    "downloadSettings": "Paramètres des Téléchargements",
+    "@downloadSettings": {},
+    "createAPlaylist": "Créer une liste de lecture",
+    "@createAPlaylist": {},
+    "avatarUploadedSuccessfully": "Avatar téléchargé avec succès !",
+    "@avatarUploadedSuccessfully": {},
+    "autoPlayVideoSettingUpdated": "Mise à jour des paramètres de lecture automatique des vidéos",
+    "@autoPlayVideoSettingUpdated": {},
+    "anEmailHasBeenSent": "Un courriel a été envoyé à {email} avec les instructions pour réinitialiser votre mot de passe.",
+    "@anEmailHasBeenSent": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "connectionSettings": "Paramètres de connexion",
+    "@connectionSettings": {},
+    "contentSettings": "Paramètres du contenu",
+    "@contentSettings": {},
+    "addAnAccount": "Ajouter un compte",
+    "@addAnAccount": {},
+    "deleteThisAccount": "Supprimer ce compte",
+    "@deleteThisAccount": {},
+    "accountFederatedFromThisPlatform": "Compte fédéré à partir de cette plateforme :",
+    "@accountFederatedFromThisPlatform": {},
+    "deleteFromHistory": "Supprimer de l'historique",
+    "@deleteFromHistory": {},
+    "deletePlaylistConfirmation": "Voulez-vous vraiment supprimer cette liste de lecture ?",
+    "@deletePlaylistConfirmation": {},
+    "downloading": "Téléchargement en cours...",
+    "@downloading": {},
+    "downloadingWithProgress": "Téléchargement... {progress}%",
+    "@downloadingWithProgress": {
+        "placeholders": {
+            "progress": {
+                "type": "String"
+            }
+        }
+    },
+    "defaultPath": "Chemin d'accès par défaut",
+    "@defaultPath": {},
+    "deleteFromDownloads": "Supprimer des téléchargements",
+    "@deleteFromDownloads": {},
+    "downloadFailed": "Téléchargement échoué",
+    "@downloadFailed": {},
+    "comment": "Commentaire",
+    "@comment": {},
+    "chooseFromGallery": "Choisir dans la galerie",
+    "@chooseFromGallery": {},
+    "deletePlaylist": "Supprimer la liste de lecture",
+    "@deletePlaylist": {},
+    "emailIsAwaitingEmailVerification": "{email} est en attente de vérification",
+    "@emailIsAwaitingEmailVerification": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "downloadTheVideo": "Télécharger la vidéo",
+    "@downloadTheVideo": {},
+    "emailUpdatedSuccessfully": "L'email a été mis à jour avec succès : Veuillez consulter vos courriels pour valider votre nouvelle adresse électronique.",
+    "@emailUpdatedSuccessfully": {},
+    "doYouReallyWantToDeleteThisComment": "Souhaitez-vous vraiment supprimer ce commentaire ?",
+    "@doYouReallyWantToDeleteThisComment": {},
+    "enterADescriptionAboutYourself": "Entrez une description de vous-même",
+    "@enterADescriptionAboutYourself": {},
+    "endOfPlaylist": "Fin de la liste de lecture",
+    "@endOfPlaylist": {},
+    "enterYourDisplayName": "Saisissez votre nom d'affichage",
+    "@enterYourDisplayName": {},
+    "enterYourCurrentPassword": "Entrez votre mot de passe actuel",
+    "@enterYourCurrentPassword": {},
+    "error": "Erreur",
+    "@error": {
+        "placeholders": {
+            "errorContent": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToUpdateAutoPlayVideoSetting": "Échec de la mise à jour du paramètre de lecture automatique",
+    "@failedToUpdateAutoPlayVideoSetting": {},
+    "failedToSubscribe": "L'inscription n'a pas abouti. Veuillez réessayer.",
+    "@failedToSubscribe": {},
+    "enterYourNewPassword": "Entrez votre nouveau mot de passe",
+    "@enterYourNewPassword": {},
+    "errorWhileLoadingPlaylist": "Erreur lors du chargement de la liste de lecture.",
+    "@errorWhileLoadingPlaylist": {},
+    "failedToCaptureImage": "Échec de la capture d'image : {error}",
+    "@failedToCaptureImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToPickImage": "Échec de la sélection de l'image : {error}",
+    "@failedToPickImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "enterYourNewEmail": "Saisissez votre nouvel e-mail",
+    "@enterYourNewEmail": {},
+    "errorCommentNotPublished": "Erreur. Le commentaire n'a pas été publié : {error}",
+    "@errorCommentNotPublished": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "errorCommentNotRemoved": "Erreur. Le commentaire n'a pas été supprimé : {error}",
+    "@errorCommentNotRemoved": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToUnsubscribe": "Échec de la désinscription. Veuillez réessayer.",
+    "@failedToUnsubscribe": {},
+    "errorWord": "Erreur",
+    "@errorWord": {},
+    "filterByMyInterestsWithCount": "Filtrer par mes intérêts ({count})",
+    "@filterByMyInterestsWithCount": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "findNewVideos": "Trouver de nouvelles vidéos",
+    "@findNewVideos": {},
+    "favoriteAccount": "Compte favori",
+    "@favoriteAccount": {},
+    "failedToUploadAvatar": "Échec du téléchargement de l'avatar : {error}",
+    "@failedToUploadAvatar": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "favoriteAccountDescription": "Le compte favori est celui qui s'ouvre par défaut lorsque vous lancez l'application.",
+    "@favoriteAccountDescription": {},
+    "fileIsTooLarge": "Le fichier est trop grand : la taille maximale est de {size} KB",
+    "@fileIsTooLarge": {
+        "placeholders": {
+            "size": {
+                "type": "double",
+                "format": "compact"
+            }
+        }
+    },
+    "forgotYourPassword": "Mot de passe oublié",
+    "@forgotYourPassword": {},
+    "forgotYourPasswordDescription": "Saisissez votre email et nous vous enverrons un lien pour réinitialiser votre mot de passe.",
+    "@forgotYourPasswordDescription": {},
+    "h1080p": "1080p",
+    "@h1080p": {},
+    "h1440p": "1440p",
+    "@h1440p": {},
+    "h144p": "144p",
+    "@h144p": {},
+    "h240p": "240p",
+    "@h240p": {},
+    "h360p": "360p",
+    "@h360p": {},
+    "h480p": "480p",
+    "@h480p": {},
+    "h4k": "4k",
+    "@h4k": {},
+    "h720p": "720p",
+    "@h720p": {},
+    "hottest": "Les plus récents",
+    "@hottest": {},
+    "hidePassword": "Cacher le mot de passe",
+    "@hidePassword": {},
+    "indexUsedToDisplayTheListOfPeertubePlatforms": "Index utilisé pour afficher la liste des plateformes PeerTube.",
+    "@indexUsedToDisplayTheListOfPeertubePlatforms": {},
+    "leastRelevant": "Le moins pertinent",
+    "@leastRelevant": {},
+    "languageOfTheApp": "Langue de l'application",
+    "@languageOfTheApp": {},
+    "linkedToThisDevice": "Lié à cet appareil",
+    "@linkedToThisDevice": {},
+    "linkedToThePlatform": "Lié à la plateforme {platformHost}",
+    "@linkedToThePlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "illustrationOfDifferentPeertubePlatforms": "Illustration des différentes plateformes de peertubes",
+    "@illustrationOfDifferentPeertubePlatforms": {},
+    "incorrectUsernameOrPassword": "Nom d’utilisateur ou mot de passe incorrects.",
+    "@incorrectUsernameOrPassword": {},
+    "loginToPlatformName": "Se connecter à {platformName}",
+    "@loginToPlatformName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "loginFailedPleaseCheckYourCredentialsAndTryAgain": "La connexion a échoué. Veuillez vérifier vos informations d'identification et réessayer.",
+    "@loginFailedPleaseCheckYourCredentialsAndTryAgain": {},
+    "myAccount": "Mon compte",
+    "@myAccount": {},
+    "mySubscriptions": "Mes abonnements",
+    "@mySubscriptions": {},
+    "logOut": "Se déconnecter",
+    "@logOut": {},
+    "newEmail": "Nouvel email",
+    "@newEmail": {},
+    "mfaToken": "Jeton d'authentification à deux facteurs",
+    "@mfaToken": {},
+    "mfaTokenDescription": "Saisissez le code à deux facteurs généré par l'application de votre téléphone",
+    "@mfaTokenDescription": {},
+    "manageTwoFactorAuthentication": "Gérer l'authentification à deux facteurs",
+    "@manageTwoFactorAuthentication": {},
+    "noFileFound": "Aucun fichier trouvé",
+    "@noFileFound": {},
+    "noInterestsDescription": "Veuillez sélectionner au moins un intérêt dans les paramètres.",
+    "@noInterestsDescription": {},
+    "noInterestsTitle": "Aucun centre d'intérêt n'a encore été enregistré",
+    "@noInterestsTitle": {},
+    "noDataAvailable": "Aucune donnée disponible.",
+    "@noDataAvailable": {},
+    "newPlaylist": "Nouvelle liste de lecture",
+    "@newPlaylist": {},
+    "nextInPlaylist": "Suivant : {element}",
+    "@nextInPlaylist": {
+        "placeholders": {
+            "element": {
+                "type": "String"
+            }
+        }
+    },
+    "noComments": "Aucun commentaire.",
+    "@noComments": {},
+    "newPassword": "Nouveau mot de passe",
+    "@newPassword": {},
+    "newPasswordsDoNotCorrespond": "Les mots de passe ne correspondent pas.",
+    "@newPasswordsDoNotCorrespond": {},
+    "password": "Mot de passe",
+    "@password": {},
+    "noneChannel": "Aucun(e)",
+    "@noneChannel": {},
+    "off": "Désactivé",
+    "@off": {},
+    "privacy": "Visibilité",
+    "@privacy": {},
+    "private": "Privée",
+    "@private": {},
+    "playlists": "Listes de lecture",
+    "@playlists": {},
+    "search": "Chercher",
+    "@search": {},
+    "public": "Publique",
+    "@public": {},
+    "playlistThumbnail": "Vignette de liste de lecture",
+    "@playlistThumbnail": {},
+    "normal": "Normal",
+    "@normal": {},
+    "noResult": "Pas de résultat.",
+    "@noResult": {},
+    "platformDoesNotAllowRemoteContent": "Votre plateforme ne vous permet pas de regarder du contenu provenant d'autres plateformes.",
+    "@platformDoesNotAllowRemoteContent": {},
+    "platformIndex": "Index de la plate-forme",
+    "@platformIndex": {},
+    "onHostPlatform": "Sur la plateforme {platformHost}",
+    "@onHostPlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "passwordUpdatedSuccessfully": "Le mot de passe a été mis à jour avec succès",
+    "@passwordUpdatedSuccessfully": {},
+    "platformIndexHost": "Hôte de l'index de la plate-forme",
+    "@platformIndexHost": {},
+    "pleaseChooseAPlatform": "Veuillez choisir une plateforme pour accéder à sa page d'accueil.",
+    "@pleaseChooseAPlatform": {},
+    "pleaseEnterYourPassword": "Veuillez saisir votre mot de passe.",
+    "@pleaseEnterYourPassword": {},
+    "searchIndexUsedToDisplayVideosInTheExploreSectionOfTheLocalAccount": "Index de recherche utilisé pour afficher les vidéos dans la partie Explorer du compte local.",
+    "@searchIndexUsedToDisplayVideosInTheExploreSectionOfTheLocalAccount": {},
+    "noInternetConnection": "Pas de connexion internet",
+    "@noInternetConnection": {},
+    "saveVideoTo": "Enregistrer la vidéo sur...",
+    "@saveVideoTo": {},
+    "onePlaylist": "1 liste de lecture",
+    "@onePlaylist": {},
+    "oneReply": "1 réponse",
+    "@oneReply": {},
+    "playAll": "Jouer tout",
+    "@playAll": {},
+    "pleaseContactYourPlatformAdministrator": "Veuillez contacter l'administrateur de votre plateforme pour plus d'informations sur les options disponibles.",
+    "@pleaseContactYourPlatformAdministrator": {},
+    "profileSettings": "Paramètres du profil",
+    "@profileSettings": {},
+    "pleaseEnterYourUsername": "Veuillez saisir votre nom d'utilisateur.",
+    "@pleaseEnterYourUsername": {},
+    "searchIndexHost": "Hôte de l'index de recherche",
+    "@searchIndexHost": {},
+    "searchForAnotherPlatform": "Recherche d'une autre plateforme",
+    "@searchForAnotherPlatform": {},
+    "searchIndex": "Index de recherche",
+    "@searchIndex": {},
+    "reEnterYourNewPassword": "Saisissez à nouveau votre nouveau mot de passe",
+    "@reEnterYourNewPassword": {},
+    "saveProfile": "Sauvegarder le profil",
+    "@saveProfile": {},
+    "noVideoSelected": "Aucune vidéo sélectionnée",
+    "@noVideoSelected": {},
+    "platformBanner": "Bannière de la plate-forme",
+    "@platformBanner": {},
+    "peopleCanFindYouUsingUsername": "Les gens peuvent vous trouver en utilisant @{username}@{host}",
+    "@peopleCanFindYouUsingUsername": {
+        "placeholders": {
+            "username": {
+                "type": "String"
+            },
+            "host": {
+                "type": "String"
+            }
+        }
+    },
+    "saveVideoToPlaylistDisplayname": "Enregistrer la vidéo dans {playlistDisplayname}",
+    "@saveVideoToPlaylistDisplayname": {
+        "placeholders": {
+            "playlistDisplayname": {
+                "type": "String"
+            }
+        }
+    },
+    "relevance": "Pertinence",
+    "@relevance": {},
+    "saveToPlaylist": "Sauvegarder dans une liste de lecture",
+    "@saveToPlaylist": {},
+    "noUserFound": "utilisateur introuvable",
+    "@noUserFound": {},
+    "selectDownloadDirectory": "Sélectionnez le dossier de téléchargement",
+    "@selectDownloadDirectory": {},
+    "seeAll": "Voir\nTous",
+    "@seeAll": {},
+    "searchLanguage": "Langue de recherche",
+    "@searchLanguage": {},
+    "selectPlaybackSpeed": "Sélectionner la vitesse de lecture",
+    "@selectPlaybackSpeed": {},
+    "sepiaTheCuttlefish": "Sepia la seiche",
+    "@sepiaTheCuttlefish": {},
+    "show": "Afficher",
+    "@show": {},
+    "setAsFavoriteAccount": "Définir comme compte favori",
+    "@setAsFavoriteAccount": {},
+    "showLess": "Montrer moins",
+    "@showLess": {},
+    "showMeThisAgain": "Montrer à nouveau",
+    "@showMeThisAgain": {},
+    "startDownload": "Commencer le téléchargement",
+    "@startDownload": {},
+    "totalReplies": "{count} réponses",
+    "@totalReplies": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "startsAt": "Commence à {duration}",
+    "@startsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "stopsAt": "S'arrête à {duration}",
+    "@stopsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "unsupportedVersion": "Version non supportée",
+    "@unsupportedVersion": {},
+    "totalPlaylists": "{count} listes de lecture",
+    "@totalPlaylists": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "videoAddedInPlaylist": "Vidéo ajoutée dans {displayname}",
+    "@videoAddedInPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "unsubscribe": "Se désabonner",
+    "@unsubscribe": {},
+    "startsAtAndStopsAt": "Commence à {startDuration} et s'arrête à {stopTime}",
+    "@startsAtAndStopsAt": {
+        "placeholders": {
+            "startDuration": {
+                "type": "String"
+            },
+            "stopTime": {
+                "type": "String"
+            }
+        }
+    },
+    "unauthorizedAction": "Action non autorisée",
+    "@unauthorizedAction": {},
+    "switchToThisAccount": "Passer à ce compte",
+    "@switchToThisAccount": {},
+    "takeAPhoto": "Prendre une photo",
+    "@takeAPhoto": {},
+    "twoFactorAuthenticationDescription": "L'authentification à deux facteurs ajoute une couche de sécurité supplémentaire à votre compte en exigeant un code numérique d'un autre appareil (le plus souvent un téléphone portable) lorsque vous vous connectez.",
+    "@twoFactorAuthenticationDescription": {},
+    "twoFactorAuthentication": "Authentification à deux facteurs",
+    "@twoFactorAuthentication": {},
+    "showMore": "Voir plus",
+    "@showMore": {},
+    "success": "Réussite",
+    "@success": {},
+    "speed": "Vitesse",
+    "@speed": {},
+    "unlisted": "Non répertoriée",
+    "@unlisted": {},
+    "thisCommentHasBeenDeleted": "Ce commentaire a été supprimé",
+    "@thisCommentHasBeenDeleted": {},
+    "thisChannelDoesNotHavePlaylists": "Cette chaîne n’a aucune liste de lecture.",
+    "@thisChannelDoesNotHavePlaylists": {},
+    "showPassword": "Afficher le mot de passe",
+    "@showPassword": {},
+    "updatePlaylist": "Mettre à jour la liste de lecture",
+    "@updatePlaylist": {},
+    "subtitlesCc": "Sous-titres/CC",
+    "@subtitlesCc": {},
+    "videoChannel": "Chaîne vidéo",
+    "@videoChannel": {},
+    "videoDeletedFromDownloads": "Vidéo supprimée des téléchargements",
+    "@videoDeletedFromDownloads": {},
+    "videoProgressIndicator": "Indicateur de progression vidéo",
+    "@videoProgressIndicator": {},
+    "volume": "Volume",
+    "@volume": {},
+    "videoRemovedFromPlaylist": "Vidéo supprimée de {displayname}",
+    "@videoRemovedFromPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "youHaveBeenDisconnectedFromYourAccountPleaseLogInAgain": "Vous avez été déconnecté de votre compte. Veuillez vous reconnecter.",
+    "@youHaveBeenDisconnectedFromYourAccountPleaseLogInAgain": {},
+    "weRecommendUsingAndroidMinVersion": "Votre appareil utilise une version plus ancienne d'Android. Nous recommandons d'utiliser Android {androidMinVersion} ou une version plus récente pour une meilleure expérience.",
+    "@weRecommendUsingAndroidMinVersion": {
+        "placeholders": {
+            "androidMinVersion": {
+                "type": "String"
+            }
+        }
+    },
+    "weRecommendUsingiOSMinVersion": "Votre appareil utilise une ancienne version d'iOS. Nous recommandons d'utiliser iOS {iosMinVersion} ou une version plus récente pour une meilleure expérience.",
+    "@weRecommendUsingiOSMinVersion": {
+        "placeholders": {
+            "iosMinVersion": {
+                "type": "String"
+            }
+        }
+    },
+    "youAreAboutToDeleteThisAccount": "Vous êtes sur le point de supprimer ce compte. Cette opération mettra fin à la session de ce compte.",
+    "@youAreAboutToDeleteThisAccount": {},
+    "youAreCurrentlyOnThePlatform": "Vous êtes actuellement sur la plateforme :",
+    "@youAreCurrentlyOnThePlatform": {},
+    "youAreAboutToLogOut": "Vous êtes sur le point de vous déconnecter. Cela mettra fin à la session pour ce compte.",
+    "@youAreAboutToLogOut": {},
+    "youCanTSelectMoreThan20Items": "Vous ne pouvez pas sélectionner plus de 20 éléments si vous ne sélectionnez pas tous les éléments.",
+    "@youCanTSelectMoreThan20Items": {},
+    "yourCurrentEmailIs": "Votre adresse électronique actuelle est {userEmail}. Elle ne sera jamais rendue publique.",
+    "@yourCurrentEmailIs": {
+        "placeholders": {
+            "userEmail": {
+                "type": "String"
+            }
+        }
+    },
+    "videoChannelFederatedFromThisPlatform": "Canal vidéo fédéré à partir de cette plateforme :",
+    "@videoChannelFederatedFromThisPlatform": {},
+    "advancedSettings": "Paramètres avancés",
+    "@advancedSettings": {},
+    "backToExplore": "Retour à l'explorateur",
+    "@backToExplore": {},
+    "changeEmail": "Changer l'email",
+    "@changeEmail": {},
+    "youWillNoLongerBeAbleToWatchThisVideoOffline": "Vous ne pourrez plus regarder cette vidéo hors ligne.",
+    "@youWillNoLongerBeAbleToWatchThisVideoOffline": {},
+    "yourDeviceIsNotOfficiallySupported": "Votre appareil n'est pas officiellement pris en charge.",
+    "@yourDeviceIsNotOfficiallySupported": {},
+    "yourOtherAccounts": "Vos autres comptes",
+    "@yourOtherAccounts": {},
+    "theVerificationCodeIsNotValid": "Le code de vérification est erronné.",
+    "@theVerificationCodeIsNotValid": {},
+    "orSignInWith": "Ou se connecter avec",
+    "@orSignInWith": {},
+    "downloadHasCompletedSuccessfully": "Le téléchargement de «{videoName} » s'est terminé avec succès.",
+    "@downloadHasCompletedSuccessfully": {
+        "placeholders": {
+            "videoName": {
+                "type": "String"
+            }
+        }
+    },
+    "loginInProgress": "Connexion en cours...",
+    "@loginInProgress": {},
+    "keepControlOverYourVideos": "Gardez le contrôle sur vos vidéos",
+    "@keepControlOverYourVideos": {},
+    "connectedAccountDescriptionAppbarDialog": "Vous souhaitez vous abonner à une chaîne ? Accéder à votre historique depuis votre ordinateur ? Créez un compte sur la plateforme PeerTube de votre choix !",
+    "@connectedAccountDescriptionAppbarDialog": {},
+    "thisDataIsOnlyStoredOnYourPhone": "Ces données sont stockées uniquement sur votre téléphone.",
+    "@thisDataIsOnlyStoredOnYourPhone": {},
+    "whatIsALocalAccount": "Un compte local, c’est quoi ?",
+    "@whatIsALocalAccount": {},
+    "yourLocalAccountAllowsYouTo": "Votre compte local vous permet :",
+    "@yourLocalAccountAllowsYouTo": {},
+    "yourLocalAccountAllowsYouTo1": "de découvrir des nouvelles vidéos",
+    "@yourLocalAccountAllowsYouTo1": {},
+    "yourLocalAccountAllowsYouTo2": "de consulter votre historique",
+    "@yourLocalAccountAllowsYouTo2": {},
+    "yourLocalAccountAllowsYouTo3": "ajouter des vidéos à regarder plus tard",
+    "@yourLocalAccountAllowsYouTo3": {},
+    "discoverPlatforms": "découvrir les plateformes",
+    "@discoverPlatforms": {},
+    "avatarDeleted": "Avatar supprimé",
+    "@avatarDeleted": {},
+    "allowedExtensions": "Extensions autorisées : {authorizedExtensions}",
+    "@allowedExtensions": {
+        "placeholders": {
+            "authorizedExtensions": {
+                "type": "String"
+            }
+        }
+    },
+    "banner": "Bannière",
+    "@banner": {},
+    "bannerUploadedSuccessfully": "Bannière téléchargée avec succès",
+    "@bannerUploadedSuccessfully": {},
+    "cancelUploadDescription": "Cela interrompra l'envoi et supprimera toute la progression.",
+    "@cancelUploadDescription": {},
+    "captionsCount": "{captionsLength} sous-titres",
+    "@captionsCount": {
+        "placeholders": {
+            "captionsLength": {
+                "type": "int"
+            }
+        }
+    },
+    "changeOwnership": "Modifier le propriétaire",
+    "@changeOwnership": {},
+    "channelCreatedSuccessfully": "Chaîne créée avec succès",
+    "@channelCreatedSuccessfully": {},
+    "channelDeletionDescription": "Cela supprimera les vidéos publiées sur cette chaîne, et vous ne pourrez plus créer une autre chaîne ou un autre compte avec le même nom ({videochannelName}) !",
+    "@channelDeletionDescription": {
+        "placeholders": {
+            "videochannelName": {
+                "type": "String"
+            }
+        }
+    },
+    "channelDeletionHint": "Veuillez saisir le nom de la chaîne vidéo ({channelName}) pour confirmer",
+    "@channelDeletionHint": {
+        "placeholders": {
+            "channelName": {
+                "type": "String"
+            }
+        }
+    },
+    "channelNameAlreadyExistsOnThisPlatform": "Le nom de chaîne «{name} » existe déjà sur cette plateforme.",
+    "@channelNameAlreadyExistsOnThisPlatform": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "chapterDeletionDescription": "Voulez-vous vraiment supprimer le chapitre «{chapterTitle} » ?",
+    "@chapterDeletionDescription": {
+        "placeholders": {
+            "chapterTitle": {
+                "type": "String"
+            }
+        }
+    },
+    "chapters": "Chapitres",
+    "@chapters": {},
+    "chaptersCount": "{chaptersLength} chapitres",
+    "@chaptersCount": {
+        "placeholders": {
+            "chaptersLength": {
+                "type": "int"
+            }
+        }
+    },
+    "chooseAFile": "Choisissez un fichier",
+    "@chooseAFile": {},
+    "confirmDeleteCaption": "Êtes-vous sûr de vouloir supprimer le sous-titre « {languagename} »",
+    "@confirmDeleteCaption": {
+        "placeholders": {
+            "languagename": {
+                "type": "String"
+            }
+        }
+    },
+    "createChannel": "Créer une chaîne",
+    "@createChannel": {},
+    "createVideosLocalAccountMessage": "Pour publier des vidéos sur PeerTube, vous devez vous connecter à une plateforme.",
+    "@createVideosLocalAccountMessage": {},
+    "currentEditors": "Éditeurs actuels",
+    "@currentEditors": {},
+    "exampleMyChannel": "Exemple : ma_chaine",
+    "@exampleMyChannel": {},
+    "currentFile": "Fichier actuel",
+    "@currentFile": {},
+    "deleteTheChannel": "Supprimer la chaîne",
+    "@deleteTheChannel": {},
+    "deleteTheVideo": "Supprimer la vidéo",
+    "@deleteTheVideo": {},
+    "deleteVideoConfirmation": "Êtes-vous sûr de vouloir supprimer cette vidéo ? Cette action ne peut pas être annulée.",
+    "@deleteVideoConfirmation": {},
+    "editChapter": "Modifier le chapitre",
+    "@editChapter": {},
+    "editorsCan": "Les éditeurs peuvent :",
+    "@editorsCan": {},
+    "editTitle": "Modifier {title}",
+    "@editTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "exceededDailyQuotaMessage": "Ce fichier mesure {filesize}, mais il ne vous reste plus que {storageRemaining} aujourd'hui.",
+    "@exceededDailyQuotaMessage": {
+        "placeholders": {
+            "filesize": {
+                "type": "String"
+            },
+            "storageRemaining": {
+                "type": "String"
+            }
+        }
+    },
+    "exceededQuotaMessage": "Ce fichier est de {filesize}, mais il ne vous reste plus que {storageRemaining}.",
+    "@exceededQuotaMessage": {
+        "placeholders": {
+            "filesize": {
+                "type": "String"
+            },
+            "storageRemaining": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToUploadBanner": "Échec du téléchargement de la bannière : {error}",
+    "@failedToUploadBanner": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "featureUnavailable": "Fonctionnalité indisponible",
+    "@featureUnavailable": {},
+    "fileTooLarge": "Fichier trop volumineux : {fileSize}.",
+    "@fileTooLarge": {
+        "placeholders": {
+            "fileSize": {
+                "type": "String"
+            }
+        }
+    },
+    "imageDeletedSuccessfully": "Image supprimée avec succès",
+    "@imageDeletedSuccessfully": {},
+    "imageDeletionFailed": "Échec de la suppression de l'image",
+    "@imageDeletionFailed": {},
+    "images": "Images",
+    "@images": {},
+    "importFromUrl": "Importer depuis une URL",
+    "@importFromUrl": {},
+    "invalidFormatVideoChannelName": "Le nom doit être composé de caractères alphanumériques minuscules ; les points et les traits de soulignement sont autorisés.",
+    "@invalidFormatVideoChannelName": {},
+    "lastChannelDeletionError": "Il n'est pas possible de supprimer votre dernière chaîne.",
+    "@lastChannelDeletionError": {},
+    "loginRequired": "Connexion requise",
+    "@loginRequired": {},
+    "logInToAPlatform": "Se connecter à une plateforme",
+    "@logInToAPlatform": {},
+    "manage": "Gérer",
+    "@manage": {},
+    "manageChannel": "Gérer la chaîne",
+    "@manageChannel": {},
+    "manageTheChannel": "Gérer la chaîne",
+    "@manageTheChannel": {},
+    "maximumAllowedSize": "Taille maximale autorisée : {maxSize}",
+    "@maximumAllowedSize": {
+        "placeholders": {
+            "maxSize": {
+                "type": "String"
+            }
+        }
+    },
+    "nameDoesNotMatch": "Le nom ne correspond pas.",
+    "@nameDoesNotMatch": {},
+    "newVideo": "Nouvelle vidéo",
+    "@newVideo": {},
+    "newVideoChannel": "Nouvelle chaîne vidéo",
+    "@newVideoChannel": {},
+    "noBannerSet": "Aucune bannière définie",
+    "@noBannerSet": {},
+    "noCaptionAdded": "Aucun sous-titre ajouté",
+    "@noCaptionAdded": {},
+    "noChaptersAdded": "Aucun chapitre ajouté",
+    "@noChaptersAdded": {},
+    "noEditorsAtTheMoment": "Aucun éditeur pour le moment",
+    "@noEditorsAtTheMoment": {},
+    "noPlatformSelected": "Aucune plateforme sélectionnée",
+    "@noPlatformSelected": {},
+    "noUploadLimits": "Aucune limite de téléchargement.",
+    "@noUploadLimits": {},
+    "noVideosHaveBeenUploadedYet": "Aucune vidéo n'a encore été mise en ligne.",
+    "@noVideosHaveBeenUploadedYet": {},
+    "owner": "Propriétaire",
+    "@owner": {},
+    "pauseUpload": "Suspendre le téléchargement",
+    "@pauseUpload": {},
+    "publishVideosInThisChannel": "• Publier des vidéos sur cette chaîne",
+    "@publishVideosInThisChannel": {},
+    "quotaExceeded": "Quota dépassé",
+    "@quotaExceeded": {},
+    "recordAVideo": "Enregistrer une vidéo",
+    "@recordAVideo": {},
+    "removeBanner": "Supprimer la bannière",
+    "@removeBanner": {},
+    "replace": "Remplacer",
+    "@replace": {},
+    "thisFeatureIsNotAvailableYet": "Cette fonctionnalité n'est pas encore disponible.",
+    "@thisFeatureIsNotAvailableYet": {},
+    "thisFileTypeIsNotAllowed": "Ce type de fichier n'est pas autorisé.",
+    "@thisFileTypeIsNotAllowed": {},
+    "thisTimecodeAlreadyExists": "Ce code temporel existe déjà",
+    "@thisTimecodeAlreadyExists": {},
+    "timecodeExceedsVideoDuration": "Le code temporel dépasse la durée de la vidéo",
+    "@timecodeExceedsVideoDuration": {},
+    "toUseThisFeatureGoToThePeertubeWebApplication": "Pour utiliser cette fonctionnalité, rendez-vous sur l'application web Peertube.",
+    "@toUseThisFeatureGoToThePeertubeWebApplication": {},
+    "updateAvatar": "Mettre à jour l'avatar",
+    "@updateAvatar": {},
+    "updateBanner": "Mettre à jour la bannière",
+    "@updateBanner": {},
+    "uplaodANewBanner": "Télécharger une nouvelle bannière",
+    "@uplaodANewBanner": {},
+    "uploadInProgress": "Envoi en cours ⋅ {progress}%",
+    "@uploadInProgress": {
+        "placeholders": {
+            "progress": {
+                "type": "String"
+            }
+        }
+    },
+    "uploadInProgressError": "Au moins un envoi est en cours sur le compte actuel. Vous ne pouvez pas changer de compte tant que tous les envois n'ont pas été terminés, mis en pause ou annulés.",
+    "@uploadInProgressError": {},
+    "videoDeletedSuccessfully": "Vidéo supprimée avec succès",
+    "@videoDeletedSuccessfully": {},
+    "viewAllMyChannels": "Voir toutes mes chaînes",
+    "@viewAllMyChannels": {},
+    "viewChannelActivity": "Afficher l'activité de la chaîne",
+    "@viewChannelActivity": {},
+    "viewVideoActivity": "Voir l'activité de la vidéo",
+    "@viewVideoActivity": {},
+    "youHaveRemainingToday": "Il vous reste aujourd'hui {storageInBytes}.",
+    "@youHaveRemainingToday": {
+        "placeholders": {
+            "storageInBytes": {
+                "type": "String"
+            }
+        }
+    },
+    "youHaveStorageRemaining": "Il vous reste {storageInBytes}.",
+    "@youHaveStorageRemaining": {
+        "placeholders": {
+            "storageInBytes": {
+                "type": "String"
+            }
+        }
+    },
+    "youHaveTotalRemainingIncludingDailyToday": "Il vous reste {totalStorageInBytes}, dont {dailyStorageInBytes} aujourd'hui.",
+    "@youHaveTotalRemainingIncludingDailyToday": {
+        "placeholders": {
+            "totalStorageInBytes": {
+                "type": "String"
+            },
+            "dailyStorageInBytes": {
+                "type": "String"
+            }
+        }
+    },
+    "yourQuotaIsExhausted": "Votre quota est épuisé.",
+    "@yourQuotaIsExhausted": {},
+    "manageUpdateOrDeleteVideosCommentsPlaylistsOfThisChannel": "• Gérer, mettre à jour ou supprimer les vidéos, commentaires et listes de lecture de cette chaîne",
+    "@manageUpdateOrDeleteVideosCommentsPlaylistsOfThisChannel": {},
+    "addOrDeleteChannelSynchronization": "• Ajouter ou supprimer la synchronisation des chaînes",
+    "@addOrDeleteChannelSynchronization": {},
+    "updateInformationOfThisChannelTitleDescriptionBanner": "• Mettre à jour les informations relatives à cette chaîne (titre, description, bannière...)",
+    "@updateInformationOfThisChannelTitleDescriptionBanner": {},
+    "butEditorsCannot": "Mais les éditeurs ne peuvent pas :",
+    "@butEditorsCannot": {},
+    "deleteTheChannelEditor": "• Supprimer la chaîne",
+    "@deleteTheChannelEditor": {},
+    "addOrRemoveOtherEditors": "• Ajouter ou supprimer d'autres éditeurs",
+    "@addOrRemoveOtherEditors": {},
+    "selectAVideoChannel": "Sélectionnez une chaîne vidéo",
+    "@selectAVideoChannel": {},
+    "channelSelection": "Sélection des chaînes",
+    "@channelSelection": {},
+    "publishMyVideo": "Publier ma vidéo",
+    "@publishMyVideo": {},
+    "deleteImage": "Supprimer l'image",
+    "@deleteImage": {},
+    "changeImage": "Changer l'image",
+    "@changeImage": {},
+    "willBeCreatedOnSave": "Sera créé lors de l'enregistrement",
+    "@willBeCreatedOnSave": {},
+    "willBeDeletedOnSave": "Sera supprimé lors de l'enregistrement",
+    "@willBeDeletedOnSave": {},
+    "willBeUpdatedOnSave": "Sera mis à jour lors de la sauvegarde",
+    "@willBeUpdatedOnSave": {},
+    "timecodeMmSsOrHhMmSs": "Code temporel (MM:SS ou HH:MM:SS)",
+    "@timecodeMmSsOrHhMmSs": {},
+    "updateVideo": "Mettre à jour la vidéo",
+    "@updateVideo": {},
+    "twoTo30Characters": "2 à 30 caractères",
+    "@twoTo30Characters": {},
+    "maximumOf5TagsReached": "Limite maximale de 5 étiquettes atteinte",
+    "@maximumOf5TagsReached": {},
+    "tagMustBeBetween2And30CharactersLong": "L'étiquette doit comporter entre 2 et 30 caractères",
+    "@tagMustBeBetween2And30CharactersLong": {},
+    "thisTagHasAlreadyBeenAdded": "Cette étiquette a déjà été ajoutée",
+    "@thisTagHasAlreadyBeenAdded": {},
+    "addedTags": "Étiquettes ajoutées ({totalTags}/5) :",
+    "@addedTags": {
+        "placeholders": {
+            "totalTags": {
+                "type": "int"
+            }
+        }
+    },
+    "videoPassword": "Mot de passe de la vidéo",
+    "@videoPassword": {},
+    "enterAPasswordToProtectYourVideo": "Entrez un mot de passe pour protéger votre vidéo",
+    "@enterAPasswordToProtectYourVideo": {},
+    "thePasswordMustContainAtLeast2Characters": "Le mot de passe doit contenir au moins 2 caractères.",
+    "@thePasswordMustContainAtLeast2Characters": {},
+    "enterTheVideoTitle": "Entrez le titre de la vidéo",
+    "@enterTheVideoTitle": {},
+    "theTitleMustBeBetween3And120CharactersLong": "Le titre doit comporter entre 3 et 120 caractères.",
+    "@theTitleMustBeBetween3And120CharactersLong": {},
+    "enterADescription": "Entrez une description",
+    "@enterADescription": {},
+    "noLicence": "Pas de licence",
+    "@noLicence": {},
+    "noPrivacy": "Pas de visibilité",
+    "@noPrivacy": {},
+    "noCategory": "Aucune catégorie",
+    "@noCategory": {},
+    "noLanguage": "Aucune langue",
+    "@noLanguage": {},
+    "theVideoFileNoLongerExists": "Le fichier vidéo n'existe plus",
+    "@theVideoFileNoLongerExists": {},
+    "add": "Ajouter",
+    "@add": {},
+    "addACaption": "Ajouter un sous-titre",
+    "@addACaption": {},
+    "addAChapter": "Ajouter un chapitre",
+    "@addAChapter": {},
+    "addEditor": "Ajouter un éditeur",
+    "@addEditor": {},
+    "cancelUpload": "Annuler l'envoi",
+    "@cancelUpload": {},
+    "editors": "Éditeurs",
+    "@editors": {},
+    "goLive": "Lancer un direct",
+    "@goLive": {},
+    "resumeUpload": "Reprendre l'envoi",
+    "@resumeUpload": {},
+    "uploadCanceled": "Envoi annulé",
+    "@uploadCanceled": {},
+    "uploadFailed": "Échec de l'envoi",
+    "@uploadFailed": {},
+    "uploadFile": "Envoyer le fichier",
+    "@uploadFile": {},
+    "uploadPaused": "Envoi en pause",
+    "@uploadPaused": {},
+    "startUpload": "Commencer l'envoi",
+    "@startUpload": {},
+    "noThumbnailSet": "Aucune vignette définie",
+    "@noThumbnailSet": {},
+    "uploadImage": "Envoyer une image",
+    "@uploadImage": {},
+    "noTags": "Pas d'étiquettes",
+    "@noTags": {},
+    "manageTags": "Gérer les étiquettes",
+    "@manageTags": {},
+    "avatar": "Avatar",
+    "@avatar": {},
+    "create": "Créer",
+    "@create": {},
+    "creator": "Créateur⋅ice",
+    "@creator": {},
+    "informations": "Informations",
+    "@informations": {},
+    "notSet": "Non défini",
+    "@notSet": {},
+    "preview": "Prévisualiser",
+    "@preview": {},
+    "save": "Enregistrer",
+    "@save": {},
+    "title": "Titre",
+    "@title": {},
+    "licence": "Licence",
+    "@licence": {},
+    "category": "Catégorie",
+    "@category": {},
+    "myChannels": "Mes chaînes",
+    "@myChannels": {},
+    "myVideos": "Mes vidéos",
+    "@myVideos": {},
+    "publish": "Publier",
+    "@publish": {},
+    "removeAvatar": "Enlever l’avatar",
+    "@removeAvatar": {},
+    "retry": "Réessayer",
+    "@retry": {},
+    "update": "Mise à jour",
+    "@update": {},
+    "uploadANewAvatar": "Téléverser un nouvel avatar",
+    "@uploadANewAvatar": {},
+    "loadingVideo": "Chargement de la vidéo...",
+    "@loadingVideo": {},
+    "unvailableStudioDescription": "Vous souhaitez raccourcir cette vidéo ? Ajouter une intro ? Utilisez PeerTube dans votre navigateur en attendant que ces fonctionnalités soient disponibles dans l'application.",
+    "@unvailableStudioDescription": {},
+    "newEditor": "Nouvel éditeur",
+    "@newEditor": {},
+    "removeCollaborator": "Enlever le collaborateur",
+    "@removeCollaborator": {},
+    "confirmColabDeletionPending": "Êtes-vous sûr de vouloir enlever {collaboratorName} en tant que collaborateur ?",
+    "@confirmColabDeletionPending": {
+        "placeholders": {
+            "collaboratorName": {
+                "type": "String"
+            }
+        }
+    },
+    "invitationSent": "Invitation envoyée",
+    "@invitationSent": {},
+    "editor": "Éditeur",
+    "@editor": {},
+    "languageWord": "Langue",
+    "@languageWord": {}
+}

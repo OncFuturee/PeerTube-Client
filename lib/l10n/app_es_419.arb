@@ -1,0 +1,48 @@
+{
+    "about": "Acerca de",
+    "@about": {},
+    "aboutPeertube": "Sobre Peertube",
+    "@aboutPeertube": {},
+    "accountAlreadyLoggedIn": "Esta cuenta ya esta logueada en este dispositivo.",
+    "@accountAlreadyLoggedIn": {},
+    "accountFederatedFromThisPlatform": "Cuenta federada a partir de esta plataforma:",
+    "@accountFederatedFromThisPlatform": {},
+    "aboutInstanceName": "Acerca de {instanceName}",
+    "@aboutInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "accessAccountSettings": "Acceder a la configuración de la cuenta",
+    "@accessAccountSettings": {},
+    "accountManagement": "Gestión de cuentas",
+    "@accountManagement": {},
+    "accountsDescription": "También puedes conectarte a tu plataforma. Las cuentas conectadas te permiten sincronizar con otros dispositivos y la web, lo que garantiza un acceso constante a tu contenido. Además, puedes conectarte a una plataforma y beneficiarte de otras funciones, como la gestión de suscripciones y la posibilidad de dejar comentarios.",
+    "@accountsDescription": {},
+    "activeAccount": "Cuenta activa",
+    "@activeAccount": {},
+    "activePlatform": "Plataforma activa",
+    "@activePlatform": {},
+    "activism": "Activismo",
+    "@activism": {},
+    "addAnAccount": "Añadir una cuenta",
+    "@addAnAccount": {},
+    "addAnotherPlatform": "Añadir otra plataforma",
+    "@addAnotherPlatform": {},
+    "addAPlatform": "Añadir una plataforma",
+    "@addAPlatform": {},
+    "addAPlatformWithItsUrl": "Añadir una plataforma con su URL",
+    "@addAPlatformWithItsUrl": {},
+    "addComment": "Añadir comentario...",
+    "@addComment": {},
+    "advancedSettings": "Configuración avanzada",
+    "@advancedSettings": {},
+    "afar": "Lejos",
+    "@afar": {},
+    "afrikaans": "Afrikáans",
+    "@afrikaans": {},
+    "akan": "Akan",
+    "@akan": {}
+}

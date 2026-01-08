@@ -1,0 +1,11 @@
+Fonctionnalités
+- Section pour les vidéastes
+  - Gérer les vidéos
+    - Publier un fichier vidéo
+    - Publier une vidéo enregistrée
+    - Mettre à jour une vidéo
+  - Gérer les chaînes
+    - Créer, modifier et supprimer ses chaînes
+
+Corrections
+- Problème de chargement infini sur l'écran vidéo

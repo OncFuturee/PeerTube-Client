@@ -1,0 +1,1732 @@
+{
+    "albanian": "Албанский",
+    "@albanian": {},
+    "apply": "Применить",
+    "@apply": {},
+    "arabic": "Арабский",
+    "@arabic": {},
+    "armenian": "Армянский",
+    "@armenian": {},
+    "assamese": "Ассамский",
+    "@assamese": {},
+    "avaric": "Аварский",
+    "@avaric": {},
+    "aymara": "Аймара",
+    "@aymara": {},
+    "back": "Назад",
+    "@back": {},
+    "bambara": "Бамана",
+    "@bambara": {},
+    "bashkir": "Башкирский",
+    "@bashkir": {},
+    "bengali": "Бенгальский",
+    "@bengali": {},
+    "bislama": "Бислама",
+    "@bislama": {},
+    "bosnian": "Боснийский",
+    "@bosnian": {},
+    "brazilianSignLanguage": "Бразильский жестовый язык",
+    "@brazilianSignLanguage": {},
+    "bulgarian": "Болгарский",
+    "@bulgarian": {},
+    "burmese": "Бирманский",
+    "@burmese": {},
+    "cancel": "Отменить",
+    "@cancel": {},
+    "captions": "Субтитры",
+    "@captions": {},
+    "catalan": "Каталанский",
+    "@catalan": {},
+    "categories": "Категории",
+    "@categories": {},
+    "chamorro": "Чаморро",
+    "@chamorro": {},
+    "channels": "Каналы",
+    "@channels": {},
+    "chechen": "Чеченский",
+    "@chechen": {},
+    "chinese": "Китайский",
+    "@chinese": {},
+    "chuvash": "Чувашский",
+    "@chuvash": {},
+    "closeVideo": "Закрыть видео",
+    "@closeVideo": {},
+    "comments": "Комментарии",
+    "@comments": {},
+    "confirm": "Подтвердить",
+    "@confirm": {},
+    "confirmation": "Подтверждение",
+    "@confirmation": {},
+    "content": "Содержимое",
+    "@content": {},
+    "copyright": "Авторское право",
+    "@copyright": {},
+    "corsican": "Корсиканский",
+    "@corsican": {},
+    "cree": "Кри",
+    "@cree": {},
+    "czech": "Чешский",
+    "@czech": {},
+    "czechSignLanguage": "Чешский жестовый язык",
+    "@czechSignLanguage": {},
+    "danish": "Датский",
+    "@danish": {},
+    "delete": "Удалить",
+    "@delete": {},
+    "deleteElement": "Удалить {elementName}?",
+    "@deleteElement": {
+        "placeholders": {
+            "elementName": {
+                "type": "String"
+            }
+        }
+    },
+    "email": "Почта",
+    "@email": {},
+    "abkhazian": "Абхазский",
+    "@abkhazian": {},
+    "aragonese": "Арагонский",
+    "@aragonese": {},
+    "azerbaijani": "Азербайджанский",
+    "@azerbaijani": {},
+    "basque": "Баскский",
+    "@basque": {},
+    "belarusian": "Белорусский",
+    "@belarusian": {},
+    "breton": "Бретонский",
+    "@breton": {},
+    "cornish": "Корнский",
+    "@cornish": {},
+    "croatian": "Хорватский",
+    "@croatian": {},
+    "danishSignLanguage": "Датский жестовый язык",
+    "@danishSignLanguage": {},
+    "britishSignLanguage": "Британский жестовый",
+    "@britishSignLanguage": {},
+    "channelName": "Название канала",
+    "@channelName": {},
+    "chineseSignLanguage": "Китайский жестовый",
+    "@chineseSignLanguage": {},
+    "comedy": "Комедия",
+    "@comedy": {},
+    "dhivehi": "Мальдивский",
+    "@dhivehi": {},
+    "deleteElementConfirmation": "Вы действительно хотите удалить этот элемент?",
+    "@deleteElementConfirmation": {},
+    "descriptionIsRequired": "Описание обязательно",
+    "@descriptionIsRequired": {},
+    "deselectAll": "Отменить выбор всех",
+    "@deselectAll": {},
+    "enterAUrl": "Введите хост или URL-адрес (например, peertube.example.com или https://peertube.example.com)",
+    "@enterAUrl": {},
+    "enterFullScreen": "Войти в полноэкранный режим",
+    "@enterFullScreen": {},
+    "discoverContent": "Откройте для себя содержимое",
+    "@discoverContent": {},
+    "display": "Отобразить",
+    "@display": {},
+    "dutch": "Нидерландский",
+    "@dutch": {},
+    "education": "Образование",
+    "@education": {},
+    "english": "Английский",
+    "@english": {},
+    "dzongkha": "Дзонг-кэ",
+    "@dzongkha": {},
+    "edit": "Редактировать",
+    "@edit": {},
+    "duration": "Продолжительность",
+    "@duration": {},
+    "entertainment": "Развлечения",
+    "@entertainment": {},
+    "esperanto": "Эсперанто",
+    "@esperanto": {},
+    "ewe": "Эве",
+    "@ewe": {},
+    "faroese": "Фарерский",
+    "@faroese": {},
+    "fijian": "Фиджийский",
+    "@fijian": {},
+    "films": "Фильмы",
+    "@films": {},
+    "estonian": "Эстонский",
+    "@estonian": {},
+    "explore": "Обзор",
+    "@explore": {},
+    "explorePeertube": "Обзор PeerTube",
+    "@explorePeertube": {},
+    "exitFullScreen": "Выйти из полноэкранного режима",
+    "@exitFullScreen": {},
+    "fieldRequired": "Это поле обязательно для заполнения",
+    "@fieldRequired": {},
+    "fewestLikes": "Наименьшее количество лайков",
+    "@fewestLikes": {},
+    "fewestViews": "Наименьшее количество просмотров",
+    "@fewestViews": {},
+    "filterByMyInterests": "Фильтровать по «моим интересам»",
+    "@filterByMyInterests": {},
+    "finnish": "Финский",
+    "@finnish": {},
+    "food": "Еда",
+    "@food": {},
+    "french": "Французский",
+    "@french": {},
+    "fulah": "Фула",
+    "@fulah": {},
+    "galician": "Галисийский",
+    "@galician": {},
+    "gaming": "Игры",
+    "@gaming": {},
+    "german": "Немецкий",
+    "@german": {},
+    "greek": "Греческий",
+    "@greek": {},
+    "ganda": "Луганда",
+    "@ganda": {},
+    "georgian": "Грузинский",
+    "@georgian": {},
+    "forgotMyPassword": "Я забыл свой пароль",
+    "@forgotMyPassword": {},
+    "goToThisPlatform": "Перейти на эту платформу",
+    "@goToThisPlatform": {},
+    "guadeloupeanCreoleFrench": "Гваделупский креольский французский",
+    "@guadeloupeanCreoleFrench": {},
+    "finnishSignLanguage": "Финский жестовый язык",
+    "@finnishSignLanguage": {},
+    "germanSignLanguage": "Немецкий жестовый язык",
+    "@germanSignLanguage": {},
+    "frenchSignLanguage": "Французский жестовый язык",
+    "@frenchSignLanguage": {},
+    "giveMyOpinion": "Отправить отзыв",
+    "@giveMyOpinion": {},
+    "guarani": "Гуарани",
+    "@guarani": {},
+    "gujarati": "Гуджарати",
+    "@gujarati": {},
+    "hatefulOrAbusive": "Ненавистный или оскорбительный",
+    "@hatefulOrAbusive": {},
+    "hausa": "Хауса",
+    "@hausa": {},
+    "hebrew": "Иврит",
+    "@hebrew": {},
+    "haitian": "Гаитянский креольский",
+    "@haitian": {},
+    "hatefulOrAbusiveDescription": "Содержит оскорбительные, расистские или сексистские выражения или иконографию.",
+    "@hatefulOrAbusiveDescription": {},
+    "helperTextLogin": "Или адрес электронной почты. Пример: mail@example.ru",
+    "@helperTextLogin": {},
+    "hindi": "Хинди",
+    "@hindi": {},
+    "history": "История",
+    "@history": {},
+    "icelandic": "Исландский",
+    "@icelandic": {},
+    "hide": "Скрыть",
+    "@hide": {},
+    "hiriMotu": "Хири-моту",
+    "@hiriMotu": {},
+    "hungarian": "Венгерский",
+    "@hungarian": {},
+    "herero": "Гереро",
+    "@herero": {},
+    "igbo": "Игбо",
+    "@igbo": {},
+    "indonesian": "Индонезийский",
+    "@indonesian": {},
+    "infiniteScrollingDescription1": "Некоторые приложения используют бесконечную прокрутку, чтобы удерживать вас на экране дольше. ",
+    "@infiniteScrollingDescription1": {},
+    "infiniteScrollingTitle": "PeerTube уважает ваше внимание",
+    "@infiniteScrollingTitle": {},
+    "inuktitut": "Инуктитут",
+    "@inuktitut": {},
+    "irish": "Ирландский",
+    "@irish": {},
+    "italian": "Итальянский",
+    "@italian": {},
+    "javanese": "Яванский",
+    "@javanese": {},
+    "kalaallisut": "Гренландский",
+    "@kalaallisut": {},
+    "kannada": "Каннада",
+    "@kannada": {},
+    "kashmiri": "Кашмирский",
+    "@kashmiri": {},
+    "kazakh": "Казахский",
+    "@kazakh": {},
+    "khmer": "Кхмерский",
+    "@khmer": {},
+    "klingon": "Клингонский",
+    "@klingon": {},
+    "komi": "Коми",
+    "@komi": {},
+    "kongo": "Конго",
+    "@kongo": {},
+    "kotava": "Котава",
+    "@kotava": {},
+    "latvian": "Латышский",
+    "@latvian": {},
+    "limburgan": "Лимбургский",
+    "@limburgan": {},
+    "lingala": "Лингала",
+    "@lingala": {},
+    "lithuanian": "Литовский",
+    "@lithuanian": {},
+    "live": "Трансляция",
+    "@live": {},
+    "localVideos": "Локальные видео",
+    "@localVideos": {},
+    "login": "Войти",
+    "@login": {},
+    "lojban": "Ложбан",
+    "@lojban": {},
+    "lubaKatanga": "Луба-катанга",
+    "@lubaKatanga": {},
+    "luxembourgish": "Люксембургский",
+    "@luxembourgish": {},
+    "macedonian": "Македонский",
+    "@macedonian": {},
+    "malagasy": "Малагасийский",
+    "@malagasy": {},
+    "malaymacrolanguage": "Малайский",
+    "@malaymacrolanguage": {},
+    "maltese": "Мальтийский",
+    "@maltese": {},
+    "manx": "Мэнский",
+    "@manx": {},
+    "maori": "Маори",
+    "@maori": {},
+    "mongolian": "Монгольский",
+    "@mongolian": {},
+    "nauru": "Науруанский",
+    "@nauru": {},
+    "ndonga": "Ндонга",
+    "@ndonga": {},
+    "newsPolitics": "Новости и Политика",
+    "@newsPolitics": {},
+    "next": "Следующий",
+    "@next": {},
+    "nolinguisticcontent": "Без языка",
+    "@nolinguisticcontent": {},
+    "northernSami": "Северносаамский",
+    "@northernSami": {},
+    "northNdebele": "Северный ндебеле",
+    "@northNdebele": {},
+    "norwegian": "Норвежский",
+    "@norwegian": {},
+    "norwegianBokmal": "Букмол",
+    "@norwegianBokmal": {},
+    "norwegianNynorsk": "Новонорвежский",
+    "@norwegianNynorsk": {},
+    "nyanja": "Ньянджа",
+    "@nyanja": {},
+    "ojibwa": "Оджибве",
+    "@ojibwa": {},
+    "oriyamacrolanguage": "Ория",
+    "@oriyamacrolanguage": {},
+    "oromo": "Оромо",
+    "@oromo": {},
+    "ossetian": "Осетинский",
+    "@ossetian": {},
+    "panjabi": "Панджаби",
+    "@panjabi": {},
+    "kinyarwanda": "Руанда",
+    "@kinyarwanda": {},
+    "kirghiz": "Киргизский",
+    "@kirghiz": {},
+    "korean": "Корейский",
+    "@korean": {},
+    "kuanyama": "Кваньяма",
+    "@kuanyama": {},
+    "language": "Русский",
+    "@language": {},
+    "liveVideos": "Трансляции",
+    "@liveVideos": {},
+    "japanese": "Японский",
+    "@japanese": {},
+    "kanuri": "Канури",
+    "@kanuri": {},
+    "kikuyu": "Кикуйю",
+    "@kikuyu": {},
+    "lao": "Лаосский",
+    "@lao": {},
+    "malayalam": "Малаялам",
+    "@malayalam": {},
+    "marathi": "Маратхи",
+    "@marathi": {},
+    "marshallese": "Маршалльский",
+    "@marshallese": {},
+    "music": "Музыка",
+    "@music": {},
+    "navajo": "Навахо",
+    "@navajo": {},
+    "nepalimacrolanguage": "Непальский",
+    "@nepalimacrolanguage": {},
+    "occitan": "Окситанский",
+    "@occitan": {},
+    "japaneseSignLanguage": "Японский жестовый язык",
+    "@japaneseSignLanguage": {},
+    "justNow": "только что",
+    "@justNow": {},
+    "kabyle": "Кабильский",
+    "@kabyle": {},
+    "latin": "Латынь",
+    "@latin": {},
+    "lightTheme": "Светлая",
+    "@lightTheme": {},
+    "localAccountShortDescription": "Локальный аккаунт позволяет управлять историей и плейлистом «Смотреть позже» с телефона.",
+    "@localAccountShortDescription": {},
+    "myAccounts": "Мои аккаунты",
+    "@myAccounts": {},
+    "name": "Название",
+    "@name": {},
+    "nameAZ": "Название (А-Я)",
+    "@nameAZ": {},
+    "noVideosInWatchLaterPlaylist": "Нет видео в плейлисте «Смотреть позже»",
+    "@noVideosInWatchLaterPlaylist": {},
+    "oldest": "Самые старые",
+    "@oldest": {},
+    "oneWeekAgo": "1 неделю назад",
+    "@oneWeekAgo": {},
+    "pakistanSignLanguage": "Пакистанский жестовый язык",
+    "@pakistanSignLanguage": {},
+    "inupiaq": "Инупиак",
+    "@inupiaq": {},
+    "kurdish": "Курдский",
+    "@kurdish": {},
+    "localAccount": "Локальный аккаунт",
+    "@localAccount": {},
+    "manageAccounts": "Управление аккаунтами",
+    "@manageAccounts": {},
+    "localAccountDescription": "По умолчанию, для вас создаётся локальный аккаунт, данные которого хранятся только на вашем телефоне. Этот локальный аккаунт позволяет вам обнаруживать содержимое и даёт доступ к таким функциям, как история просмотренных видео и плейлист «Смотреть позже».",
+    "@localAccountDescription": {},
+    "myPlaylists": "Мои плейлисты",
+    "@myPlaylists": {},
+    "nameZA": "Название (Я-А)",
+    "@nameZA": {},
+    "peertubeOnBoardingDescription": "С PeerTube вы выбрали независимость от крупных технологий! Вас ждут более 1700 независимых видеоплатформ.",
+    "@peertubeOnBoardingDescription": {},
+    "languagesSettings": "Настройки языков",
+    "@languagesSettings": {},
+    "library": "Библиотека",
+    "@library": {},
+    "longestDuration": "Самая большая продолжительность",
+    "@longestDuration": {},
+    "mostRecent": "Самые последние",
+    "@mostRecent": {},
+    "mostViews": "Самые популярные",
+    "@mostViews": {},
+    "myInterests": "Мои интересы",
+    "@myInterests": {},
+    "myOtherPlatforms": "Другие мои платформы",
+    "@myOtherPlatforms": {},
+    "myPlatforms": "Мои платформы",
+    "@myPlatforms": {},
+    "newest": "Самые новые",
+    "@newest": {},
+    "noPlatformsFound": "Платформы не найдены",
+    "@noPlatformsFound": {},
+    "notNow": "Не сейчас",
+    "@notNow": {},
+    "noVideosInHistoryYet": "В истории пока нет видео",
+    "@noVideosInHistoryYet": {},
+    "oneDayAgo": "1 день назад",
+    "@oneDayAgo": {},
+    "pauseVideo": "Приостановить видео",
+    "@pauseVideo": {},
+    "peertubePlatforms": "Платформы PeerTube",
+    "@peertubePlatforms": {},
+    "mostLikes": "Самые понравившиеся",
+    "@mostLikes": {},
+    "oneHourAgo": "1 час назад",
+    "@oneHourAgo": {},
+    "onlineVideos": "Онлайн видео",
+    "@onlineVideos": {},
+    "onlyHttpsUrls": "Разрешены только URL-адреса HTTPS.",
+    "@onlyHttpsUrls": {},
+    "leastRecent": "Самые старые",
+    "@leastRecent": {},
+    "onDate": "{date}",
+    "@onDate": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
+    "oneMonthAgo": "1 месяц назад",
+    "@oneMonthAgo": {},
+    "oneYearAgo": "1 год назад",
+    "@oneYearAgo": {},
+    "people": "Люди",
+    "@people": {},
+    "pleaseDescribeTheIssue": "Пожалуйста, опишите проблему...",
+    "@pleaseDescribeTheIssue": {},
+    "polish": "Польский",
+    "@polish": {},
+    "pushto": "Пушту",
+    "@pushto": {},
+    "recentlyAdded": "Недавно добавленные",
+    "@recentlyAdded": {},
+    "romanian": "Румынский",
+    "@romanian": {},
+    "romansh": "Романшский",
+    "@romansh": {},
+    "rundi": "Рунди",
+    "@rundi": {},
+    "russian": "Русский",
+    "@russian": {},
+    "sango": "Санго",
+    "@sango": {},
+    "sardinian": "Сардинский",
+    "@sardinian": {},
+    "scottishGaelic": "Шотландский",
+    "@scottishGaelic": {},
+    "privacyBreachOrDoxxingDescription": "Содержит личную информацию, которая может быть использована для отслеживания, идентификации, связи или выдачи себя за другое лицо (например, имя, адрес, номер телефона, адрес электронной почты или данные кредитной карты).",
+    "@privacyBreachOrDoxxingDescription": {},
+    "quechua": "Ке́чуа",
+    "@quechua": {},
+    "samoan": "Самоанский",
+    "@samoan": {},
+    "persian": "Иранский",
+    "@persian": {},
+    "pin": "Закрепить",
+    "@pin": {},
+    "platformKeepItInMyList": "Нет, сохранить её в моём списке",
+    "@platformKeepItInMyList": {},
+    "platformRemove": "Да, удалить платформу",
+    "@platformRemove": {},
+    "reset": "Сброс",
+    "@reset": {},
+    "russianSignLanguage": "Русский жестовый язык",
+    "@russianSignLanguage": {},
+    "saudiArabianSignLanguage": "Арабский жестовый язык",
+    "@saudiArabianSignLanguage": {},
+    "platformDeletionConfirmation": "Вы уверены, что хотите удалить {instanceName} из списка платформ? Чтобы снова получить к ней доступ, вам придется искать её вручную через приложение.",
+    "@platformDeletionConfirmation": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "privacyBreachOrDoxxing": "Нарушение конфиденциальности или разглашение личных данных",
+    "@privacyBreachOrDoxxing": {},
+    "portuguesePortugal": "Португальский (Португалия)",
+    "@portuguesePortugal": {},
+    "redirectionPlatform": "Вы перейдете на страницу платформы {platformName} и выйдете из Обзора.",
+    "@redirectionPlatform": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "reportBug": "Сообщить об ошибке",
+    "@reportBug": {},
+    "removeInstanceDialogConfirm": "Да, снимите платформу",
+    "@removeInstanceDialogConfirm": {},
+    "report": "Пожаловаться",
+    "@report": {},
+    "scienceTechnology": "Наука и Технологии",
+    "@scienceTechnology": {},
+    "phoneSettings": "Настройки телефона",
+    "@phoneSettings": {},
+    "platforms": "Платформы",
+    "@platforms": {},
+    "platformUrl": "Хост или URL платформы",
+    "@platformUrl": {},
+    "playbackSettings": "Настройки воспроизведения",
+    "@playbackSettings": {},
+    "playVideo": "Воспроизвести видео",
+    "@playVideo": {},
+    "portugueseBrazilian": "Португальский (бразильский)",
+    "@portugueseBrazilian": {},
+    "refreshList": "Обновить список",
+    "@refreshList": {},
+    "removeInstanceDialogHeader": "Подтверждение",
+    "@removeInstanceDialogHeader": {},
+    "searchPeertubePlatforms": "Поиск платформ PeerTube",
+    "@searchPeertubePlatforms": {},
+    "selectAll": "Выбрать все",
+    "@selectAll": {},
+    "selectLanguage": "Выбрать язык",
+    "@selectLanguage": {},
+    "plateformsHistory": "История платформ",
+    "@plateformsHistory": {},
+    "pleaseEnterAUrl": "Пожалуйста, введите URL или хост",
+    "@pleaseEnterAUrl": {},
+    "platformInstanceName": "Платформа {platformName}",
+    "@platformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "removeInstanceDialog": "Вы уверены, что хотите удалить {instanceName} из списка платформ? Она по-прежнему будет отображаться в вашей истории.",
+    "@removeInstanceDialog": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "redirection": "Доступ к платформе {platformName}",
+    "@redirection": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "returnToHome": "Вернуться на главную",
+    "@returnToHome": {},
+    "removeInstanceDialogCancel": "Отменить и вернуться к моему списку",
+    "@removeInstanceDialogCancel": {},
+    "resetFilters": "Сбросить фильтры",
+    "@resetFilters": {},
+    "searchPeertubeContent": "Поиск по содержимому PeerTube",
+    "@searchPeertubeContent": {},
+    "selectContentLanguages": "Выбрать языки содержания",
+    "@selectContentLanguages": {},
+    "selectionOfPopularContent": "Вот подборка популярного содержимого.",
+    "@selectionOfPopularContent": {},
+    "presentation": "презентация",
+    "@presentation": {},
+    "selectTheme": "Выбрать тему",
+    "@selectTheme": {},
+    "sepiaPeertubeMascot": "Сепия, талисман PeerTube",
+    "@sepiaPeertubeMascot": {},
+    "shortestDuration": "Самая короткая продолжительность",
+    "@shortestDuration": {},
+    "showFullHistory": "Показать всю историю",
+    "@showFullHistory": {},
+    "showMoreVideos": "Показать больше видео",
+    "@showMoreVideos": {},
+    "showInformation": "Показать информацию",
+    "@showInformation": {},
+    "showMorePlatforms": "Показать больше платформ",
+    "@showMorePlatforms": {},
+    "showPlatformFeatures": "Показать возможности платформы",
+    "@showPlatformFeatures": {},
+    "setYourPreferences": "Настройте свои предпочтения, чтобы отображать содержимое, соответствующий вашим вкусам!",
+    "@setYourPreferences": {},
+    "serbian": "Сербский",
+    "@serbian": {},
+    "settings": "Настройки",
+    "@settings": {},
+    "share": "Поделиться",
+    "@share": {},
+    "shona": "Шона",
+    "@shona": {},
+    "sichuanYi": "Носу",
+    "@sichuanYi": {},
+    "serboCroatian": "Сербохорватский",
+    "@serboCroatian": {},
+    "simplifiedChinese": "Упрощённый китайский",
+    "@simplifiedChinese": {},
+    "accountManagement": "Управление аккаунтом",
+    "@accountManagement": {},
+    "austrianSignLanguage": "Австрийский язык жестов",
+    "@austrianSignLanguage": {},
+    "bestMatch": "Лучший результат",
+    "@bestMatch": {},
+    "spanishSpain": "Испанский (Испания)",
+    "@spanishSpain": {},
+    "stopAt": "Конец на",
+    "@stopAt": {},
+    "swedishSignLanguage": "Шведский жестовый язык",
+    "@swedishSignLanguage": {},
+    "thankYouForYourReport": "Спасибо за вашу жалобу!",
+    "@thankYouForYourReport": {},
+    "theme": "Тема",
+    "@theme": {},
+    "themeMode": "Выбрать тему",
+    "@themeMode": {},
+    "totalFollowers": "{followerscount} подписчиков",
+    "@totalFollowers": {
+        "placeholders": {
+            "followerscount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalUsers": "{usersCount} пользователей",
+    "@totalUsers": {
+        "placeholders": {
+            "usersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalVideosDisplayed": "{totalVideos} отображаемых видео",
+    "@totalVideosDisplayed": {
+        "placeholders": {
+            "totalVideos": {
+                "type": "String"
+            }
+        }
+    },
+    "totalViews": "{viewsCount} просмотров",
+    "@totalViews": {
+        "placeholders": {
+            "viewsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "traditionalChinese": "Традиционный китайский",
+    "@traditionalChinese": {},
+    "valencian": "Валенсийский",
+    "@valencian": {},
+    "welsh": "Валлийский",
+    "@welsh": {},
+    "worstMatch": "Худший результат",
+    "@worstMatch": {},
+    "southAfricanSignLanguage": "Южноафриканский жестовый язык",
+    "@southAfricanSignLanguage": {},
+    "spanishLatinAmerica": "Испанский (Латинская Америка)",
+    "@spanishLatinAmerica": {},
+    "thumbnailsReportDescription": "Вышеуказанное можно увидеть только в виде миниатюр.",
+    "@thumbnailsReportDescription": {},
+    "totalChannels": "{channelscount} каналов",
+    "@totalChannels": {
+        "placeholders": {
+            "channelscount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalViewers": "{viewers} зрителей",
+    "@totalViewers": {
+        "placeholders": {
+            "viewers": {
+                "type": "String"
+            }
+        }
+    },
+    "videochannelFollowersCount": "{followersCount} подписчиков",
+    "@videochannelFollowersCount": {
+        "placeholders": {
+            "followersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "watchThisVideo": "Смотреть видео",
+    "@watchThisVideo": {},
+    "weeksAgo": "{number} недель назад",
+    "@weeksAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "welcomeOnPeertube": "Добро пожаловать в PeerTube!",
+    "@welcomeOnPeertube": {},
+    "yourReportWillBeSentToModeratorsOfCurrenthost": "Ваша жалоба будет отправлена модераторам {currenthost}.",
+    "@yourReportWillBeSentToModeratorsOfCurrenthost": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            }
+        }
+    },
+    "yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": "Ваша жалоба будет отправлена модераторам {currenthost} и также будет перенаправлена автору видео ({otherHost}).",
+    "@yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            },
+            "otherHost": {
+                "type": "String"
+            }
+        }
+    },
+    "aboutPeertube": "О PeerTube",
+    "@aboutPeertube": {},
+    "afar": "Афарский",
+    "@afar": {},
+    "activism": "Активизм",
+    "@activism": {},
+    "afrikaans": "Африкаанс",
+    "@afrikaans": {},
+    "animals": "Животные",
+    "@animals": {},
+    "amharic": "Амхарский",
+    "@amharic": {},
+    "akan": "Акан",
+    "@akan": {},
+    "art": "Исскуство",
+    "@art": {},
+    "sinhala": "Сингальский",
+    "@sinhala": {},
+    "slovak": "Словацкий",
+    "@slovak": {},
+    "slovenian": "Словенский",
+    "@slovenian": {},
+    "somali": "Сомалийский",
+    "@somali": {},
+    "southernSotho": "Сесото",
+    "@southernSotho": {},
+    "southNdebele": "Южный ндебеле",
+    "@southNdebele": {},
+    "startAt": "Начало в",
+    "@startAt": {},
+    "subscribe": "Подписаться",
+    "@subscribe": {},
+    "sundanese": "Сунданский",
+    "@sundanese": {},
+    "support": "Поддержка",
+    "@support": {},
+    "swati": "Свати",
+    "@swati": {},
+    "swedish": "Шведский",
+    "@swedish": {},
+    "systemTheme": "Системная",
+    "@systemTheme": {},
+    "tagalog": "Тагальский",
+    "@tagalog": {},
+    "tags": "Метки",
+    "@tags": {},
+    "tahitian": "Таитянский",
+    "@tahitian": {},
+    "tajik": "Таджикский",
+    "@tajik": {},
+    "tatar": "Татарский",
+    "@tatar": {},
+    "telugu": "Телугу",
+    "@telugu": {},
+    "thai": "Тайский",
+    "@thai": {},
+    "thumbnails": "Миниатюры",
+    "@thumbnails": {},
+    "tibetan": "Тибетский",
+    "@tibetan": {},
+    "tigrinya": "Тигринья",
+    "@tigrinya": {},
+    "tokiPona": "Toki Pona",
+    "@tokiPona": {},
+    "tongaTongaIslands": "Тонганский",
+    "@tongaTongaIslands": {},
+    "travels": "Путешествия",
+    "@travels": {},
+    "trending": "В тренде",
+    "@trending": {},
+    "tsonga": "Тсонга",
+    "@tsonga": {},
+    "tswana": "Тсвана",
+    "@tswana": {},
+    "turkish": "Турецкий",
+    "@turkish": {},
+    "turkmen": "Туркменский",
+    "@turkmen": {},
+    "twi": "Чви",
+    "@twi": {},
+    "ukrainian": "Украинский",
+    "@ukrainian": {},
+    "urdu": "Урду",
+    "@urdu": {},
+    "username": "Имя пользователя",
+    "@username": {},
+    "venda": "Венда",
+    "@venda": {},
+    "version": "Версия",
+    "@version": {},
+    "videos": "Видео",
+    "@videos": {},
+    "videoSettings": "Настройки видео",
+    "@videoSettings": {},
+    "vietnamese": "Вьетнамский",
+    "@vietnamese": {},
+    "views": "просмотры",
+    "@views": {},
+    "violentOrRepulsive": "Жестокий или отталкивающий",
+    "@violentOrRepulsive": {},
+    "walloon": "Валлонский",
+    "@walloon": {},
+    "watchLater": "Смотреть позже",
+    "@watchLater": {},
+    "wolof": "Волоф",
+    "@wolof": {},
+    "xhosa": "Коса",
+    "@xhosa": {},
+    "yiddish": "Идиш",
+    "@yiddish": {},
+    "yoruba": "Йоруба",
+    "@yoruba": {},
+    "zhuang": "Чжуанский",
+    "@zhuang": {},
+    "zulu": "Зулу",
+    "@zulu": {},
+    "sindhi": "Синдхи",
+    "@sindhi": {},
+    "spamAdOrFalseNews": "Спам, реклама или ложные новости",
+    "@spamAdOrFalseNews": {},
+    "spamAdOrFalseNewsDescription": "Содержит маркетинговые материалы, навязчивую рассылку, преднамеренно вводящие в заблуждение новости или иным образом вводящие в заблуждение значки/текст/метки. Пожалуйста, предоставьте авторитетные источники, чтобы сообщать об обманах.",
+    "@spamAdOrFalseNewsDescription": {},
+    "sports": "Спорт",
+    "@sports": {},
+    "submit": "Отправить",
+    "@submit": {},
+    "tamil": "Тамильский",
+    "@tamil": {},
+    "swahilimacrolanguage": "Суахили",
+    "@swahilimacrolanguage": {},
+    "uighur": "Уйгурский",
+    "@uighur": {},
+    "unknownLanguage": "Неизвестный язык",
+    "@unknownLanguage": {},
+    "uzbek": "Узбекский",
+    "@uzbek": {},
+    "violentOrRepulsiveDescription": "Содержит оскорбительные, агрессивные или грубые выражения или иконографию.",
+    "@violentOrRepulsiveDescription": {},
+    "vodVideos": "Видео по запросу",
+    "@vodVideos": {},
+    "westernFrisian": "Западнофризский",
+    "@westernFrisian": {},
+    "thisUrlDoesNotWork": "Этот URL-адрес не работает: {error}",
+    "@thisUrlDoesNotWork": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "videoChannelBanner": "Баннер видео канала",
+    "@videoChannelBanner": {},
+    "videoFilters": "Видеофильтры",
+    "@videoFilters": {},
+    "videoItem": "Видеоматериал",
+    "@videoItem": {},
+    "wordSeparator": " ",
+    "@wordSeparator": {},
+    "yearsAgo": "{number} лет назад",
+    "@yearsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "switchToPlatformInstanceName": "Переход на платформу {platformName}",
+    "@switchToPlatformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "toInstanceName": "на {instanceName}",
+    "@toInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "totalVideos": "{total} видео",
+    "@totalVideos": {
+        "placeholders": {
+            "total": {
+                "type": "String"
+            }
+        }
+    },
+    "unableToConnect": "Невозможно подключиться",
+    "@unableToConnect": {},
+    "updateMyInterests": "Обновить мои интересы",
+    "@updateMyInterests": {},
+    "unknownVersion": "Неизвестная версия",
+    "@unknownVersion": {},
+    "versionTooOld": "Версия этой платформы слишком старая.",
+    "@versionTooOld": {},
+    "videoList": "Список видео",
+    "@videoList": {},
+    "videoChannelManagedBy": "Видеоканал под управлением",
+    "@videoChannelManagedBy": {},
+    "addAPlatform": "Добавить платформу",
+    "@addAPlatform": {},
+    "about": "Подробнее",
+    "@about": {},
+    "aboutInstanceName": "Подробнее об {instanceName}",
+    "@aboutInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "addAnotherPlatform": "Добавить другую платформу",
+    "@addAnotherPlatform": {},
+    "americanSignLanguage": "Амслен",
+    "@americanSignLanguage": {},
+    "bookmarkedPlatforms": "Сохранённые платформы",
+    "@bookmarkedPlatforms": {},
+    "breaksServerRules": "Нарушает правила сервера",
+    "@breaksServerRules": {},
+    "currentLives": "Текущие трансляции",
+    "@currentLives": {},
+    "darkTheme": "Тёмная",
+    "@darkTheme": {},
+    "defineMyInterests": "Определить мои интересы",
+    "@defineMyInterests": {},
+    "displayOnly": "Отображать только:",
+    "@displayOnly": {},
+    "federationInformationTitle": "Информация об федерации",
+    "@federationInformationTitle": {},
+    "activeAccount": "Активный аккаунт",
+    "@activeAccount": {},
+    "activePlatform": "Активная платформа",
+    "@activePlatform": {},
+    "breaksServerRulesDescription": "Всё, что не указано выше, что нарушает условия обслуживания, кодекс поведения или общие правила, действующие на сервере.",
+    "@breaksServerRulesDescription": {},
+    "connect": "Подключиться",
+    "@connect": {},
+    "deleteAll": "Удалить всё?",
+    "@deleteAll": {},
+    "linkedToAccountAccountName": "Привязка к аккаунту : {accountName}",
+    "@linkedToAccountAccountName": {
+        "placeholders": {
+            "accountName": {
+                "type": "String"
+            }
+        }
+    },
+    "minAgo": "{number} минут назад",
+    "@minAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "navigateToAccount": "Перейти к аккаунту",
+    "@navigateToAccount": {},
+    "addAPlatformWithItsUrl": "Добавить платформу с её URL-адресом",
+    "@addAPlatformWithItsUrl": {},
+    "infiniteScrollingDescription2": "Мы заменили этот «тёмный шаблон» («замысловатый интерфейс») на понятную пагинацию. Это делает количество уже отображаемых видео более заметным. Это поможет вам прекратить использование приложения, если вы захотите заняться чем-то другим.",
+    "@infiniteScrollingDescription2": {},
+    "contentLanguages": "Языки контента",
+    "@contentLanguages": {},
+    "daysAgo": "{number} дней назад",
+    "@daysAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "deleteAllConfirmation": "Вы действительно хотите удалить все элементы?",
+    "@deleteAllConfirmation": {},
+    "featuresFoundOnThisPlatform": "Особенности этой платформы",
+    "@featuresFoundOnThisPlatform": {},
+    "hoursAgo": "{number} часов назад",
+    "@hoursAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "iKnowWhereToGo": "Я знаю, куда идти",
+    "@iKnowWhereToGo": {},
+    "monthsAgo": "{number} месяцев назад",
+    "@monthsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "navigateToChannel": "Перейти на канал",
+    "@navigateToChannel": {},
+    "onThePlatform": "На платформе {instanceName}",
+    "@onThePlatform": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "kids": "Дети",
+    "@kids": {},
+    "copyrightDescription": "Нарушает ваши авторские права или региональные законы, которым должен соответствовать сервер.",
+    "@copyrightDescription": {},
+    "moreFilters": "Больше фильтров",
+    "@moreFilters": {},
+    "accessAccountSettings": "Перейти к настройкам аккаунта",
+    "@accessAccountSettings": {},
+    "captionReportDescription": "Вышеупомянутое можно увидеть только в заголовках (опишите, пожалуйста, какие).",
+    "@captionReportDescription": {},
+    "howTo": "Инструкции",
+    "@howTo": {},
+    "reportVideo": "Пожаловаться на «{videoName}»",
+    "@reportVideo": {
+        "placeholders": {
+            "videoName": {
+                "type": "String"
+            }
+        }
+    },
+    "runningPlatform": "Текущая платформа",
+    "@runningPlatform": {},
+    "sentryIsNotActivatedPleaseTryAgainLater": "Функция не работает. Пожалуйста, повторите попытку позже.",
+    "@sentryIsNotActivatedPleaseTryAgainLater": {},
+    "sepiaPointing": "Талисман Peertube, Сепия",
+    "@sepiaPointing": {},
+    "unbookmarkedPlatforms": "Несохранённые платформы",
+    "@unbookmarkedPlatforms": {},
+    "vehicles": "Автомобили",
+    "@vehicles": {},
+    "accountsDescription": "Вы также можете подключиться к своей платформе. Подключенные аккаунты позволяют синхронизироваться с другими устройствами и Интернетом, обеспечивая постоянный доступ к вашему содержимому. Более того, вы можете подключиться к платформе и воспользоваться другими функциями, такими как управление подписками и возможность оставлять комментарии.",
+    "@accountsDescription": {},
+    "enableClosedCaptions": "Включить закрытые субтитры",
+    "@enableClosedCaptions": {},
+    "platformHistory": "История платформы",
+    "@platformHistory": {},
+    "sepiaDefeated": "Сепия повержена",
+    "@sepiaDefeated": {},
+    "unpin": "Развернуть",
+    "@unpin": {},
+    "federationInformationDescription": "Этот сайт {entityname} является федеративным по отношению к другой платформе ({instanceName1} ) в сети PeerTube. Его содержимое распространяется по всем объединенным платформам, делая его доступным на текущем экземпляре {instanceName2}, соблюдая при этом принципы децентрализации.",
+    "@federationInformationDescription": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            },
+            "instanceName1": {
+                "type": "String"
+            },
+            "instanceName2": {
+                "type": "String"
+            }
+        }
+    },
+    "entitynameFederatedFromThisPlatform": "{entityname} объединенных с этой платформой:",
+    "@entitynameFederatedFromThisPlatform": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            }
+        }
+    },
+    "platformIsNotResponding": "Платформа {platformName} не отвечает, пожалуйста попробуйте позже.",
+    "@platformIsNotResponding": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "thisDataIsOnlyStoredOnYourPhone": "Эти данные хранятся только на вашем телефоне.",
+    "@thisDataIsOnlyStoredOnYourPhone": {},
+    "unauthorizedAction": "Несанкционированное действие",
+    "@unauthorizedAction": {},
+    "unsubscribe": "Отписаться",
+    "@unsubscribe": {},
+    "accountAlreadyLoggedIn": "Данная учетная запись уже вошла в систему на этом устройстве.",
+    "@accountAlreadyLoggedIn": {},
+    "accountFederatedFromThisPlatform": "Учетная запись, объединенная с этой платформой:",
+    "@accountFederatedFromThisPlatform": {},
+    "addAnAccount": "Добавить аккаунт",
+    "@addAnAccount": {},
+    "addComment": "Комментировать...",
+    "@addComment": {},
+    "advancedSettings": "Расширенные настройки",
+    "@advancedSettings": {},
+    "anEmailHasBeenSent": "На адрес {email} было отправлено письмо с инструкциями по сбросу пароля.",
+    "@anEmailHasBeenSent": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "audioOnly": "Только звук",
+    "@audioOnly": {},
+    "auto": "Авто",
+    "@auto": {},
+    "automaticallyPlayVideos": "Автоматически воспроизводить видео",
+    "@automaticallyPlayVideos": {},
+    "automaticallyPlayVideosDescription": "Находясь на странице видео, сразу начнётся воспроизведение.",
+    "@automaticallyPlayVideosDescription": {},
+    "autoPlayVideoSettingUpdated": "Обновлена настройка автоматического воспроизведения видео",
+    "@autoPlayVideoSettingUpdated": {},
+    "avatarUploadedSuccessfully": "Аватар успешно загружен!",
+    "@avatarUploadedSuccessfully": {},
+    "backToExplore": "Назад к исследованию",
+    "@backToExplore": {},
+    "brightness": "Яркость",
+    "@brightness": {},
+    "cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": "Невозможно сделать плейлист \"публичным\" или \"недоступным для просмотра\" для плейлиста, который не назначен каналу.",
+    "@cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": {},
+    "changeEmail": "Сменить почту",
+    "@changeEmail": {},
+    "changePassword": "Изменить пароль",
+    "@changePassword": {},
+    "chooseFromGallery": "Выберите из галереи",
+    "@chooseFromGallery": {},
+    "close": "Закрыть",
+    "@close": {},
+    "comment": "Комментарий",
+    "@comment": {},
+    "confirmNewPassword": "Подтвердите новый пароль",
+    "@confirmNewPassword": {},
+    "connectedAccountDescriptionAppbarDialog": "Хотите подписаться на канал? Получить доступ к своей истории с компьютера? Создайте учетную запись на платформе PeerTube по своему выбору!",
+    "@connectedAccountDescriptionAppbarDialog": {},
+    "connectionSettings": "Настройки подключения",
+    "@connectionSettings": {},
+    "contentLanguagesDescription": "Отображение видео только на следующих языках / субтитрах",
+    "@contentLanguagesDescription": {},
+    "contentSettings": "Настройки содержимого",
+    "@contentSettings": {},
+    "createAPlaylist": "Создайте плейлист",
+    "@createAPlaylist": {},
+    "currentPassword": "Текущий пароль",
+    "@currentPassword": {},
+    "defaultPath": "Путь по умолчанию",
+    "@defaultPath": {},
+    "deleteAccount": "Удалить аккаунт",
+    "@deleteAccount": {},
+    "deleted": "Удалено",
+    "@deleted": {},
+    "deleteFromDownloads": "Удалить из загрузок",
+    "@deleteFromDownloads": {},
+    "deleteFromHistory": "Удалить из истории",
+    "@deleteFromHistory": {},
+    "deletePlaylist": "Удалить подборку",
+    "@deletePlaylist": {},
+    "deletePlaylistConfirmation": "Вы действительно хотите удалить этот плейлист?",
+    "@deletePlaylistConfirmation": {},
+    "deleteThisAccount": "Удалить эту учетную запись",
+    "@deleteThisAccount": {},
+    "description": "Описание",
+    "@description": {},
+    "disableClosedCaptions": "Отключить скрытые титры",
+    "@disableClosedCaptions": {},
+    "discoverPlatforms": "исследовать платформы",
+    "@discoverPlatforms": {},
+    "displayName": "Отображаемое имя",
+    "@displayName": {},
+    "done": "Готово",
+    "@done": {},
+    "downloadFailed": "Скачивание не удалось",
+    "@downloadFailed": {},
+    "downloadHasCompletedSuccessfully": "Загрузка «{videoName} » успешно завершена.",
+    "@downloadHasCompletedSuccessfully": {
+        "placeholders": {
+            "videoName": {
+                "type": "String"
+            }
+        }
+    },
+    "downloading": "Загрузка...",
+    "@downloading": {},
+    "downloadingWithProgress": "Загрузка... {progress}%",
+    "@downloadingWithProgress": {
+        "placeholders": {
+            "progress": {
+                "type": "String"
+            }
+        }
+    },
+    "downloadIsNotEnabledForThisVideo": "Загрузка этого видео недоступна.",
+    "@downloadIsNotEnabledForThisVideo": {},
+    "downloadPath": "Путь для скачивания",
+    "@downloadPath": {},
+    "downloads": "Загрузки",
+    "@downloads": {},
+    "downloadSettings": "Загрузить настройки",
+    "@downloadSettings": {},
+    "downloadTheVideo": "Скачать видео",
+    "@downloadTheVideo": {},
+    "doYouReallyWantToDeleteThisComment": "Вы действительно хотите удалить этот комментарий?",
+    "@doYouReallyWantToDeleteThisComment": {},
+    "emailIsAwaitingEmailVerification": "{email} ожидает проверки электронной почты",
+    "@emailIsAwaitingEmailVerification": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "emailUpdatedSuccessfully": "Электронная почта успешно обновлена: Пожалуйста, проверьте свою электронную почту, чтобы убедиться, что она обновлена.",
+    "@emailUpdatedSuccessfully": {},
+    "endOfPlaylist": "Конец плейлиста",
+    "@endOfPlaylist": {},
+    "enterADescriptionAboutYourself": "Введите описание о себе",
+    "@enterADescriptionAboutYourself": {},
+    "enterYourCurrentPassword": "Введите текущий пароль",
+    "@enterYourCurrentPassword": {},
+    "enterYourDisplayName": "Введите свое отображаемое имя",
+    "@enterYourDisplayName": {},
+    "enterYourNewEmail": "Введите свой новый адрес электронной почты",
+    "@enterYourNewEmail": {},
+    "enterYourNewPassword": "Введите новый пароль",
+    "@enterYourNewPassword": {},
+    "error": "Ошибка",
+    "@error": {
+        "placeholders": {
+            "errorContent": {
+                "type": "String"
+            }
+        }
+    },
+    "errorCommentNotPublished": "Ошибка. Комментарий не был опубликован: {error}",
+    "@errorCommentNotPublished": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "errorCommentNotRemoved": "Ошибка. Комментарий не был удален: {error}",
+    "@errorCommentNotRemoved": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "errorWhileLoadingPlaylist": "Ошибка при загрузке списка воспроизведения.",
+    "@errorWhileLoadingPlaylist": {},
+    "errorWord": "Ошибка",
+    "@errorWord": {},
+    "failedToCaptureImage": "Не удалось захватить изображение: {error}",
+    "@failedToCaptureImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToPickImage": "Не удалось выбрать изображение: {error}",
+    "@failedToPickImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToSubscribe": "Не удалось подписаться. Пожалуйста, попробуйте еще раз.",
+    "@failedToSubscribe": {},
+    "failedToUnsubscribe": "Не удалось отказаться от подписки. Пожалуйста, попробуйте еще раз.",
+    "@failedToUnsubscribe": {},
+    "failedToUpdateAutoPlayVideoSetting": "Не удалось обновить настройки автоматического воспроизведения видео",
+    "@failedToUpdateAutoPlayVideoSetting": {},
+    "failedToUploadAvatar": "Не удалось загрузить аватар: {error}",
+    "@failedToUploadAvatar": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "favoriteAccount": "Любимый аккаунт",
+    "@favoriteAccount": {},
+    "favoriteAccountDescription": "Избранная учетная запись - это та, которая открывается по умолчанию при запуске приложения.",
+    "@favoriteAccountDescription": {},
+    "fileIsTooLarge": "Файл слишком большой: максимальный размер - {size} КБ",
+    "@fileIsTooLarge": {
+        "placeholders": {
+            "size": {
+                "type": "double",
+                "format": "compact"
+            }
+        }
+    },
+    "filterByMyInterestsWithCount": "Фильтр по моим интересам ({count})",
+    "@filterByMyInterestsWithCount": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "findNewVideos": "Найти новые видео",
+    "@findNewVideos": {},
+    "forgotYourPassword": "Забыл пароль",
+    "@forgotYourPassword": {},
+    "forgotYourPasswordDescription": "Введите свой email и мы пришлём вам ссылку для сброса пароля.",
+    "@forgotYourPasswordDescription": {},
+    "h1080p": "1080p",
+    "@h1080p": {},
+    "h1440p": "1440p",
+    "@h1440p": {},
+    "h144p": "144p",
+    "@h144p": {},
+    "h240p": "240p",
+    "@h240p": {},
+    "h360p": "360p",
+    "@h360p": {},
+    "h480p": "480p",
+    "@h480p": {},
+    "h4k": "4k",
+    "@h4k": {},
+    "h720p": "720p",
+    "@h720p": {},
+    "hidePassword": "Скрыть пароль",
+    "@hidePassword": {},
+    "hottest": "Самые горячие",
+    "@hottest": {},
+    "illustrationOfDifferentPeertubePlatforms": "Иллюстрация различных платформ peertube",
+    "@illustrationOfDifferentPeertubePlatforms": {},
+    "incorrectUsernameOrPassword": "Неверное имя пользователя или пароль.",
+    "@incorrectUsernameOrPassword": {},
+    "indexUsedToDisplayTheListOfPeertubePlatforms": "Индекс, используемый для отображения списка платформ PeerTube.",
+    "@indexUsedToDisplayTheListOfPeertubePlatforms": {},
+    "keepControlOverYourVideos": "Контролируйте свои видео",
+    "@keepControlOverYourVideos": {},
+    "languageOfTheApp": "Язык приложения",
+    "@languageOfTheApp": {},
+    "leastRelevant": "Наименее релевантно",
+    "@leastRelevant": {},
+    "linkedToThePlatform": "Связано с платформой {platformHost}",
+    "@linkedToThePlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "linkedToThisDevice": "Связано с этим устройством",
+    "@linkedToThisDevice": {},
+    "loginFailedPleaseCheckYourCredentialsAndTryAgain": "Вход в систему не удался. Пожалуйста, проверьте свои учетные данные и повторите попытку.",
+    "@loginFailedPleaseCheckYourCredentialsAndTryAgain": {},
+    "loginInProgress": "Вход в систему...",
+    "@loginInProgress": {},
+    "loginToPlatformName": "Вход в систему {platformName}",
+    "@loginToPlatformName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "logOut": "Выйти",
+    "@logOut": {},
+    "manageTwoFactorAuthentication": "Управление двухфакторной аутентификацией",
+    "@manageTwoFactorAuthentication": {},
+    "mfaToken": "Токен двухфакторной аутентификации",
+    "@mfaToken": {},
+    "mfaTokenDescription": "Введите код, сгенерированный на вашем телефоне",
+    "@mfaTokenDescription": {},
+    "myAccount": "Мой аккаунт",
+    "@myAccount": {},
+    "mySubscriptions": "Мои подписки",
+    "@mySubscriptions": {},
+    "newEmail": "Новая электронная почта",
+    "@newEmail": {},
+    "newPassword": "Новый пароль",
+    "@newPassword": {},
+    "newPasswordsDoNotCorrespond": "Новый пароль и подтверждение пароля не совпадают.",
+    "@newPasswordsDoNotCorrespond": {},
+    "newPlaylist": "Новый плейлист",
+    "@newPlaylist": {},
+    "nextInPlaylist": "Следующий: {element}",
+    "@nextInPlaylist": {
+        "placeholders": {
+            "element": {
+                "type": "String"
+            }
+        }
+    },
+    "noComments": "Нет комментариев.",
+    "@noComments": {},
+    "noDataAvailable": "Данные отсутствуют.",
+    "@noDataAvailable": {},
+    "noFileFound": "Файл не найден",
+    "@noFileFound": {},
+    "noInterestsDescription": "Пожалуйста, выберите хотя бы один интерес в настройках.",
+    "@noInterestsDescription": {},
+    "noInterestsTitle": "Интересы пока не установлены",
+    "@noInterestsTitle": {},
+    "noInternetConnection": "Нет подключения к Интернету",
+    "@noInternetConnection": {},
+    "noneChannel": "Отсутствует",
+    "@noneChannel": {},
+    "noResult": "Безрезультатно.",
+    "@noResult": {},
+    "normal": "Нормальный",
+    "@normal": {},
+    "noUserFound": "не найдено пользователей",
+    "@noUserFound": {},
+    "noVideoSelected": "Видео не выбрано",
+    "@noVideoSelected": {},
+    "onePlaylist": "1 плейлист",
+    "@onePlaylist": {},
+    "oneReply": "1 ответ",
+    "@oneReply": {},
+    "onHostPlatform": "На платформе {platformHost}",
+    "@onHostPlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "orSignInWith": "Или войдите с помощью",
+    "@orSignInWith": {},
+    "password": "Пароль",
+    "@password": {},
+    "passwordUpdatedSuccessfully": "Пароль успешно обновлен",
+    "@passwordUpdatedSuccessfully": {},
+    "peopleCanFindYouUsingUsername": "Люди могут найти вас, используя @{username}@{host}",
+    "@peopleCanFindYouUsingUsername": {
+        "placeholders": {
+            "username": {
+                "type": "String"
+            },
+            "host": {
+                "type": "String"
+            }
+        }
+    },
+    "platformBanner": "Баннер на платформе",
+    "@platformBanner": {},
+    "platformDoesNotAllowRemoteContent": "Ваша платформа не позволяет просматривать контент с других платформ.",
+    "@platformDoesNotAllowRemoteContent": {},
+    "platformIndex": "Индекс платформы",
+    "@platformIndex": {},
+    "platformIndexHost": "Индексный узел платформы",
+    "@platformIndexHost": {},
+    "playAll": "Воспроизвести все",
+    "@playAll": {},
+    "playlists": "Плейлисты",
+    "@playlists": {},
+    "playlistThumbnail": "Заставка подборки",
+    "@playlistThumbnail": {},
+    "pleaseChooseAPlatform": "Выберите платформу, чтобы перейти на ее главную страницу.",
+    "@pleaseChooseAPlatform": {},
+    "pleaseContactYourPlatformAdministrator": "Для получения более подробной информации о доступных вариантах обратитесь к администратору вашей платформы.",
+    "@pleaseContactYourPlatformAdministrator": {},
+    "pleaseEnterYourPassword": "Пожалуйста, введите ваш пароль.",
+    "@pleaseEnterYourPassword": {},
+    "pleaseEnterYourUsername": "Пожалуйста, введите ваше имя пользователя.",
+    "@pleaseEnterYourUsername": {},
+    "privacy": "Конфиденциальность",
+    "@privacy": {},
+    "private": "Ограниченный доступ",
+    "@private": {},
+    "profileSettings": "Настройки профиля",
+    "@profileSettings": {},
+    "public": "Общедоступное",
+    "@public": {},
+    "reEnterYourNewPassword": "Повторно введите новый пароль",
+    "@reEnterYourNewPassword": {},
+    "relevance": "Актуальности",
+    "@relevance": {},
+    "reportAComment": "Сообщить о комментарии",
+    "@reportAComment": {},
+    "reportAnAccount": "Пожаловаться на аккаунт",
+    "@reportAnAccount": {},
+    "reportAVideo": "Пожаловаться на видео",
+    "@reportAVideo": {},
+    "saveProfile": "Сохранить профиль",
+    "@saveProfile": {},
+    "saveToPlaylist": "Сохранить в плейлист",
+    "@saveToPlaylist": {},
+    "saveVideoTo": "Сохранить видео в...",
+    "@saveVideoTo": {},
+    "saveVideoToPlaylistDisplayname": "Сохранить видео в {playlistDisplayname}",
+    "@saveVideoToPlaylistDisplayname": {
+        "placeholders": {
+            "playlistDisplayname": {
+                "type": "String"
+            }
+        }
+    },
+    "search": "Поиск",
+    "@search": {},
+    "searchForAnotherPlatform": "Поиск другой платформы",
+    "@searchForAnotherPlatform": {},
+    "searchIndex": "Поисковый индекс",
+    "@searchIndex": {},
+    "searchIndexHost": "Хост поискового индекса",
+    "@searchIndexHost": {},
+    "searchIndexUsedToDisplayVideosInTheExploreSectionOfTheLocalAccount": "Поисковый индекс, используемый для отображения видео в разделе Explore локальной учетной записи.",
+    "@searchIndexUsedToDisplayVideosInTheExploreSectionOfTheLocalAccount": {},
+    "searchLanguage": "Язык поиска",
+    "@searchLanguage": {},
+    "seeAll": "Смотрите\nВсе",
+    "@seeAll": {},
+    "selectDownloadDirectory": "Выберите каталог для загрузки",
+    "@selectDownloadDirectory": {},
+    "selectPlaybackSpeed": "Выберите скорость воспроизведения",
+    "@selectPlaybackSpeed": {},
+    "sepiaTheCuttlefish": "Каракатица Сепия",
+    "@sepiaTheCuttlefish": {},
+    "setAsFavoriteAccount": "Установите любимую учетную запись",
+    "@setAsFavoriteAccount": {},
+    "show": "Показать",
+    "@show": {},
+    "showLess": "Показать меньше",
+    "@showLess": {},
+    "showMeThisAgain": "Покажите мне это еще раз",
+    "@showMeThisAgain": {},
+    "showMore": "Показать больше",
+    "@showMore": {},
+    "showPassword": "Показать пароль",
+    "@showPassword": {},
+    "similarVideos": "Похожие видео",
+    "@similarVideos": {},
+    "speed": "Скорость",
+    "@speed": {},
+    "startDownload": "Начать загрузку",
+    "@startDownload": {},
+    "startsAt": "Начинается с {duration}",
+    "@startsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "startsAtAndStopsAt": "Начинается с {startDuration} и заканчивается на {stopTime}",
+    "@startsAtAndStopsAt": {
+        "placeholders": {
+            "startDuration": {
+                "type": "String"
+            },
+            "stopTime": {
+                "type": "String"
+            }
+        }
+    },
+    "stopsAt": "Остановка на {duration}",
+    "@stopsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "subtitlesCc": "Субтитры",
+    "@subtitlesCc": {},
+    "success": "Успешно",
+    "@success": {},
+    "switchToThisAccount": "Переключитесь на эту учетную запись",
+    "@switchToThisAccount": {},
+    "takeAPhoto": "Сделайте фото",
+    "@takeAPhoto": {},
+    "theVerificationCodeIsNotValid": "Код подтверждения недействителен.",
+    "@theVerificationCodeIsNotValid": {},
+    "thisChannelDoesNotHavePlaylists": "Этот канал не имеет подборок.",
+    "@thisChannelDoesNotHavePlaylists": {},
+    "totalComments": "{commentsCount} комментариев",
+    "@totalComments": {
+        "placeholders": {
+            "commentsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalPlaylists": "{count} плейлистов",
+    "@totalPlaylists": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "totalReplies": "{count} ответов",
+    "@totalReplies": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "updatePlaylist": "Изменить плейлист",
+    "@updatePlaylist": {},
+    "videoChannelFederatedFromThisPlatform": "Видеоканал, объединенный с этой платформой:",
+    "@videoChannelFederatedFromThisPlatform": {},
+    "yourOtherAccounts": "Другие ваши аккаунты",
+    "@yourOtherAccounts": {},
+    "off": "Выкл.",
+    "@off": {},
+    "thisCommentHasBeenDeleted": "Этот комментарий был удален",
+    "@thisCommentHasBeenDeleted": {},
+    "twoFactorAuthentication": "Двухфакторная аутентификация",
+    "@twoFactorAuthentication": {},
+    "twoFactorAuthenticationDescription": "Двухфакторная аутентификация добавляет дополнительный уровень безопасности вашей учетной записи, требуя числовой код с другого устройства (чаще всего с мобильных телефонов) при входе в систему.",
+    "@twoFactorAuthenticationDescription": {},
+    "unlisted": "Скрытое",
+    "@unlisted": {},
+    "videoChannel": "Видео канал",
+    "@videoChannel": {},
+    "volume": "Громкость",
+    "@volume": {},
+    "unsupportedVersion": "Неподдерживаемая версия",
+    "@unsupportedVersion": {},
+    "videoAddedInPlaylist": "Видео добавлено в {displayname}",
+    "@videoAddedInPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "videoDeletedFromDownloads": "Видео удалено из загрузок",
+    "@videoDeletedFromDownloads": {},
+    "videoProgressIndicator": "Индикатор прогресса видео",
+    "@videoProgressIndicator": {},
+    "videoRemovedFromPlaylist": "Видео удалено из {displayname}",
+    "@videoRemovedFromPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "weRecommendUsingAndroidMinVersion": "На вашем устройстве установлена старая версия Android. Мы рекомендуем использовать Android {androidMinVersion} или более позднюю версию для получения наилучших впечатлений.",
+    "@weRecommendUsingAndroidMinVersion": {
+        "placeholders": {
+            "androidMinVersion": {
+                "type": "String"
+            }
+        }
+    },
+    "weRecommendUsingiOSMinVersion": "На вашем устройстве установлена старая версия iOS. Мы рекомендуем использовать iOS {iosMinVersion} или более позднюю версию для получения наилучших впечатлений.",
+    "@weRecommendUsingiOSMinVersion": {
+        "placeholders": {
+            "iosMinVersion": {
+                "type": "String"
+            }
+        }
+    },
+    "whatIsALocalAccount": "Что такое локальная учетная запись?",
+    "@whatIsALocalAccount": {},
+    "youAreAboutToDeleteThisAccount": "Вы собираетесь удалить эту учетную запись. Это приведет к завершению сеанса для этой учетной записи.",
+    "@youAreAboutToDeleteThisAccount": {},
+    "youAreAboutToLogOut": "Вы собираетесь выйти из системы. Это приведет к завершению сеанса для этой учетной записи.",
+    "@youAreAboutToLogOut": {},
+    "youAreCurrentlyOnThePlatform": "Вы сейчас находитесь на платформе:",
+    "@youAreCurrentlyOnThePlatform": {},
+    "youCanTSelectMoreThan20Items": "Вы не сможете выбрать более 20 элементов, если не выберете все.",
+    "@youCanTSelectMoreThan20Items": {},
+    "youHaveBeenDisconnectedFromYourAccountPleaseLogInAgain": "Вы были отключены от своей учетной записи. Пожалуйста, войдите в систему снова.",
+    "@youHaveBeenDisconnectedFromYourAccountPleaseLogInAgain": {},
+    "yourCurrentEmailIs": "Ваш текущий адрес электронной почты - {userEmail}. Он никогда не показывается публике.",
+    "@yourCurrentEmailIs": {
+        "placeholders": {
+            "userEmail": {
+                "type": "String"
+            }
+        }
+    },
+    "yourDeviceIsNotOfficiallySupported": "Ваше устройство официально не поддерживается.",
+    "@yourDeviceIsNotOfficiallySupported": {},
+    "yourLocalAccountAllowsYouTo": "Ваша локальная учетная запись позволяет вам:",
+    "@yourLocalAccountAllowsYouTo": {},
+    "yourLocalAccountAllowsYouTo1": "открывайте для себя новые видео",
+    "@yourLocalAccountAllowsYouTo1": {},
+    "yourLocalAccountAllowsYouTo2": "просмотреть историю",
+    "@yourLocalAccountAllowsYouTo2": {},
+    "yourLocalAccountAllowsYouTo3": "добавить видео для просмотра позже",
+    "@yourLocalAccountAllowsYouTo3": {},
+    "youWillNoLongerBeAbleToWatchThisVideoOffline": "Вы больше не сможете смотреть это видео в автономном режиме.",
+    "@youWillNoLongerBeAbleToWatchThisVideoOffline": {}
+}

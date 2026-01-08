@@ -1,0 +1,1706 @@
+{
+    "connectionSettings": "Verbindingsinstellingen",
+    "@connectionSettings": {},
+    "contentLanguages": "Talen van de inhoud",
+    "@contentLanguages": {},
+    "contentSettings": "Instellingen voor inhoud",
+    "@contentSettings": {},
+    "createAPlaylist": "Een playlist samenstellen",
+    "@createAPlaylist": {},
+    "afar": "Ver",
+    "@afar": {},
+    "comment": "Reageren",
+    "@comment": {},
+    "comments": "Opmerkingen",
+    "@comments": {},
+    "confirm": "Bevestigen",
+    "@confirm": {},
+    "confirmation": "Bevestiging",
+    "@confirmation": {},
+    "confirmNewPassword": "Bevestig nieuw wachtwoord",
+    "@confirmNewPassword": {},
+    "connect": "Verbinden",
+    "@connect": {},
+    "content": "Inhoud",
+    "@content": {},
+    "contentLanguagesDescription": "Enkel video's weergeven in de volgende talen/ondertitels",
+    "@contentLanguagesDescription": {},
+    "copyright": "Copyright",
+    "@copyright": {},
+    "copyrightDescription": "Vormt een inbreuk op je copyright, gebaseerd op de wetten die de server moet naleven.",
+    "@copyrightDescription": {},
+    "cornish": "Cornisch",
+    "@cornish": {},
+    "corsican": "Corsicaans",
+    "@corsican": {},
+    "cree": "Cree",
+    "@cree": {},
+    "croatian": "Kroatisch",
+    "@croatian": {},
+    "currentPassword": "Huidige wachtwoord",
+    "@currentPassword": {},
+    "czech": "Tsjechisch",
+    "@czech": {},
+    "czechSignLanguage": "Tsjechische gebarentaal",
+    "@czechSignLanguage": {},
+    "danish": "Deens",
+    "@danish": {},
+    "danishSignLanguage": "Deense gebarentaal",
+    "@danishSignLanguage": {},
+    "darkTheme": "Donker",
+    "@darkTheme": {},
+    "delete": "Verwijderen",
+    "@delete": {},
+    "deleteAccount": "Verwijder account",
+    "@deleteAccount": {},
+    "deleted": "Verwijderd",
+    "@deleted": {},
+    "deleteFromHistory": "Uit de kijkgeschiedenis verwijderen",
+    "@deleteFromHistory": {},
+    "deletePlaylist": "Afspeellijst verwijderen",
+    "@deletePlaylist": {},
+    "description": "Beschrijving",
+    "@description": {},
+    "dhivehi": "Divehi",
+    "@dhivehi": {},
+    "display": "Tonen",
+    "@display": {},
+    "displayName": "Getoonde naam",
+    "@displayName": {},
+    "displayOnly": "Enkel tonen",
+    "@displayOnly": {},
+    "done": "Klaar",
+    "@done": {},
+    "downloads": "Downloads",
+    "@downloads": {},
+    "doYouReallyWantToDeleteThisComment": "Wil je deze reactie echt verwijderen?",
+    "@doYouReallyWantToDeleteThisComment": {},
+    "duration": "Tijdsduur",
+    "@duration": {},
+    "dutch": "Nederlands",
+    "@dutch": {},
+    "dzongkha": "Dzongkha",
+    "@dzongkha": {},
+    "edit": "Bewerken",
+    "@edit": {},
+    "education": "Onderwijs",
+    "@education": {},
+    "email": "E-mail",
+    "@email": {},
+    "channelName": "Kanaal-naam",
+    "@channelName": {},
+    "channels": "Kanalen",
+    "@channels": {},
+    "chechen": "Tsjetsjeens",
+    "@chechen": {},
+    "chinese": "Chinees",
+    "@chinese": {},
+    "chineseSignLanguage": "Chinese gebarentaal",
+    "@chineseSignLanguage": {},
+    "chuvash": "Tsjoevasjisch",
+    "@chuvash": {},
+    "close": "Sluiten",
+    "@close": {},
+    "comedy": "Komedie",
+    "@comedy": {},
+    "entertainment": "Entertainment",
+    "@entertainment": {},
+    "error": "Fout",
+    "@error": {
+        "placeholders": {
+            "errorContent": {
+                "type": "String"
+            }
+        }
+    },
+    "errorWord": "Fout",
+    "@errorWord": {},
+    "esperanto": "Esperanto",
+    "@esperanto": {},
+    "estonian": "Ests",
+    "@estonian": {},
+    "ewe": "Ewe",
+    "@ewe": {},
+    "explore": "Verkennen",
+    "@explore": {},
+    "faroese": "Faeröers",
+    "@faroese": {},
+    "fijian": "Fijisch",
+    "@fijian": {},
+    "films": "Films",
+    "@films": {},
+    "finnish": "Fins",
+    "@finnish": {},
+    "food": "Eten",
+    "@food": {},
+    "forgotYourPassword": "Jouw wachtwoord vergeten",
+    "@forgotYourPassword": {},
+    "forgotYourPasswordDescription": "Je email-adres invoeren en je krijgt van ons instructies om je wachtwoord opnieuw in te stellen.",
+    "@forgotYourPasswordDescription": {},
+    "french": "Frans",
+    "@french": {},
+    "frenchSignLanguage": "Franse gebarentaal",
+    "@frenchSignLanguage": {},
+    "fulah": "Fula",
+    "@fulah": {},
+    "galician": "Galicisch",
+    "@galician": {},
+    "gaming": "Gamen",
+    "@gaming": {},
+    "ganda": "Luganda",
+    "@ganda": {},
+    "georgian": "Georgisch",
+    "@georgian": {},
+    "german": "Duits",
+    "@german": {},
+    "germanSignLanguage": "Duitse gebarentaal",
+    "@germanSignLanguage": {},
+    "greek": "Grieks",
+    "@greek": {},
+    "guarani": "Guaraní",
+    "@guarani": {},
+    "gujarati": "Gujarati",
+    "@gujarati": {},
+    "h1080p": "1080p",
+    "@h1080p": {},
+    "h1440p": "1440p",
+    "@h1440p": {},
+    "h144p": "144p",
+    "@h144p": {},
+    "h240p": "240p",
+    "@h240p": {},
+    "h360p": "360p",
+    "@h360p": {},
+    "h480p": "480p",
+    "@h480p": {},
+    "h720p": "720p",
+    "@h720p": {},
+    "haitian": "Haïtiaans",
+    "@haitian": {},
+    "hatefulOrAbusive": "Haatdragend or beledigend",
+    "@hatefulOrAbusive": {},
+    "hatefulOrAbusiveDescription": "Bevat beledigende, racistische of seksistische taal of beelden.",
+    "@hatefulOrAbusiveDescription": {},
+    "hausa": "Hausa",
+    "@hausa": {},
+    "hebrew": "Hebreeuws",
+    "@hebrew": {},
+    "herero": "Herero",
+    "@herero": {},
+    "hide": "Verbergen",
+    "@hide": {},
+    "hindi": "Hindi",
+    "@hindi": {},
+    "hiriMotu": "Hiri Motu",
+    "@hiriMotu": {},
+    "history": "Geschiedenis",
+    "@history": {},
+    "howTo": "Tutorials",
+    "@howTo": {},
+    "hungarian": "Hongaars",
+    "@hungarian": {},
+    "icelandic": "IJslands",
+    "@icelandic": {},
+    "igbo": "Igbo",
+    "@igbo": {},
+    "incorrectUsernameOrPassword": "Incorrecte gebruikersnaam of wachtwoord.",
+    "@incorrectUsernameOrPassword": {},
+    "indonesian": "Indonesisch",
+    "@indonesian": {},
+    "inuktitut": "Inuktitut",
+    "@inuktitut": {},
+    "inupiaq": "Inupiak",
+    "@inupiaq": {},
+    "irish": "Iers",
+    "@irish": {},
+    "italian": "Italiaans",
+    "@italian": {},
+    "japanese": "Japans",
+    "@japanese": {},
+    "japaneseSignLanguage": "Japanse gebarentaal",
+    "@japaneseSignLanguage": {},
+    "javanese": "Javaans",
+    "@javanese": {},
+    "justNow": "zonet",
+    "@justNow": {},
+    "kabyle": "Kabyle",
+    "@kabyle": {},
+    "kalaallisut": "Groenlands",
+    "@kalaallisut": {},
+    "kannada": "Kannada",
+    "@kannada": {},
+    "kanuri": "Kanuri",
+    "@kanuri": {},
+    "kashmiri": "Kasjmiri",
+    "@kashmiri": {},
+    "kazakh": "Kazachs",
+    "@kazakh": {},
+    "khmer": "Khmer",
+    "@khmer": {},
+    "kids": "Kinderen",
+    "@kids": {},
+    "kikuyu": "Gikuyu",
+    "@kikuyu": {},
+    "kinyarwanda": "Kinyarwanda",
+    "@kinyarwanda": {},
+    "kirghiz": "Kirgizisch",
+    "@kirghiz": {},
+    "klingon": "Klingon",
+    "@klingon": {},
+    "komi": "Zurjeens",
+    "@komi": {},
+    "kongo": "Kongo",
+    "@kongo": {},
+    "korean": "Koreaans",
+    "@korean": {},
+    "kotava": "Kotava",
+    "@kotava": {},
+    "kuanyama": "Kwanyama",
+    "@kuanyama": {},
+    "kurdish": "Koerdisch",
+    "@kurdish": {},
+    "language": "English",
+    "@language": {},
+    "lao": "Laotiaans",
+    "@lao": {},
+    "latin": "Latijns",
+    "@latin": {},
+    "daysAgo": "{number} dagen geleden",
+    "@daysAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "defaultPath": "Standaardpad",
+    "@defaultPath": {},
+    "defineMyInterests": "Mijn interesses definiëren",
+    "@defineMyInterests": {},
+    "deleteAll": "Alles verwijderen?",
+    "@deleteAll": {},
+    "deleteAllConfirmation": "Wilt u echt alle elementen verwijderen?",
+    "@deleteAllConfirmation": {},
+    "deleteElement": "{elementName} verwijderen?",
+    "@deleteElement": {
+        "placeholders": {
+            "elementName": {
+                "type": "String"
+            }
+        }
+    },
+    "deleteElementConfirmation": "Wilt u dit element echt verwijderen?",
+    "@deleteElementConfirmation": {},
+    "deleteFromDownloads": "Verwijderen uit downloads",
+    "@deleteFromDownloads": {},
+    "deletePlaylistConfirmation": "Wilt u deze afspeellijst echt verwijderen?",
+    "@deletePlaylistConfirmation": {},
+    "deleteThisAccount": "Dit account verwijderen",
+    "@deleteThisAccount": {},
+    "descriptionIsRequired": "Beschrijving is vereist",
+    "@descriptionIsRequired": {},
+    "deselectAll": "Alles deselecteren",
+    "@deselectAll": {},
+    "disableClosedCaptions": "Ondertiteling uitschakelen",
+    "@disableClosedCaptions": {},
+    "discoverContent": "Ontdek content",
+    "@discoverContent": {},
+    "downloadFailed": "Download mislukt",
+    "@downloadFailed": {},
+    "downloading": "Bezig met downloaden...",
+    "@downloading": {},
+    "downloadingWithProgress": "Bezig met downloaden... {progress}%",
+    "@downloadingWithProgress": {
+        "placeholders": {
+            "progress": {
+                "type": "String"
+            }
+        }
+    },
+    "downloadIsNotEnabledForThisVideo": "Downloaden is niet mogelijk voor deze video.",
+    "@downloadIsNotEnabledForThisVideo": {},
+    "downloadPath": "Downloadpad",
+    "@downloadPath": {},
+    "downloadSettings": "Instellingen downloaden",
+    "@downloadSettings": {},
+    "downloadTheVideo": "Download de video",
+    "@downloadTheVideo": {},
+    "emailIsAwaitingEmailVerification": "{email} wacht op e-mailverificatie",
+    "@emailIsAwaitingEmailVerification": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "emailUpdatedSuccessfully": "E-mail succesvol bijgewerkt: Controleer uw e-mails om uw nieuwe e-mailadres te verifiëren.",
+    "@emailUpdatedSuccessfully": {},
+    "enableClosedCaptions": "Ondertiteling inschakelen",
+    "@enableClosedCaptions": {},
+    "endOfPlaylist": "Einde van de afspeellijst",
+    "@endOfPlaylist": {},
+    "chooseFromGallery": "Kies uit galerij",
+    "@chooseFromGallery": {},
+    "closeVideo": "Video sluiten",
+    "@closeVideo": {},
+    "enterADescriptionAboutYourself": "Voer een beschrijving van jezelf in",
+    "@enterADescriptionAboutYourself": {},
+    "enterAUrl": "Voer een host of een URL in (bijvoorbeeld peertube.example.com of https://peertube.example.com)",
+    "@enterAUrl": {},
+    "enterFullScreen": "Volledig scherm openen",
+    "@enterFullScreen": {},
+    "enterYourCurrentPassword": "Voer uw huidige wachtwoord in",
+    "@enterYourCurrentPassword": {},
+    "enterYourDisplayName": "Voer uw weergavenaam in",
+    "@enterYourDisplayName": {},
+    "enterYourNewEmail": "Voer uw nieuwe e-mailadres in",
+    "@enterYourNewEmail": {},
+    "enterYourNewPassword": "Voer uw nieuwe wachtwoord in",
+    "@enterYourNewPassword": {},
+    "entitynameFederatedFromThisPlatform": "{entityname} gefedereerd vanaf dit platform:",
+    "@entitynameFederatedFromThisPlatform": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            }
+        }
+    },
+    "errorCommentNotPublished": "Fout. De opmerking is niet gepubliceerd: {error}",
+    "@errorCommentNotPublished": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "errorCommentNotRemoved": "Fout. De opmerking is niet verwijderd: {error}",
+    "@errorCommentNotRemoved": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "errorWhileLoadingPlaylist": "Fout bij het laden van de afspeellijst.",
+    "@errorWhileLoadingPlaylist": {},
+    "exitFullScreen": "Volledig scherm afsluiten",
+    "@exitFullScreen": {},
+    "explorePeertube": "Ontdek PeerTube",
+    "@explorePeertube": {},
+    "failedToCaptureImage": "Kan geen afbeelding vastleggen: {error}",
+    "@failedToCaptureImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToPickImage": "Kan geen afbeelding selecteren: {error}",
+    "@failedToPickImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToSubscribe": "Abonneren is mislukt. Probeer het opnieuw.",
+    "@failedToSubscribe": {},
+    "failedToUnsubscribe": "Afmelden is mislukt. Probeer het opnieuw.",
+    "@failedToUnsubscribe": {},
+    "failedToUpdateAutoPlayVideoSetting": "Kan instelling voor automatisch afspelen van video niet bijwerken",
+    "@failedToUpdateAutoPlayVideoSetting": {},
+    "failedToUploadAvatar": "Het uploaden van de avatar is mislukt: {error}",
+    "@failedToUploadAvatar": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "favoriteAccount": "Favoriete account",
+    "@favoriteAccount": {},
+    "favoriteAccountDescription": "Het favoriete account is het account dat standaard wordt geopend wanneer u de applicatie start.",
+    "@favoriteAccountDescription": {},
+    "featuresFoundOnThisPlatform": "Functies op dit platform",
+    "@featuresFoundOnThisPlatform": {},
+    "federationInformationDescription": "Deze {entityname} is gefedereerd vanaf een ander platform ({instanceName1} binnen het PeerTube-netwerk. De inhoud ervan wordt gedeeld tussen de gefedereerde platforms, waardoor deze toegankelijk is op de huidige instantie, {instanceName2}, met inachtneming van de principes van decentralisatie.",
+    "@federationInformationDescription": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            },
+            "instanceName1": {
+                "type": "String"
+            },
+            "instanceName2": {
+                "type": "String"
+            }
+        }
+    },
+    "federationInformationTitle": "Informatie over de federatie",
+    "@federationInformationTitle": {},
+    "fewestLikes": "Minste likes",
+    "@fewestLikes": {},
+    "fewestViews": "Minste weergaven",
+    "@fewestViews": {},
+    "fieldRequired": "Dit veld is verplicht",
+    "@fieldRequired": {},
+    "fileIsTooLarge": "Bestand is te groot: maximale grootte is {size} KB",
+    "@fileIsTooLarge": {
+        "placeholders": {
+            "size": {
+                "type": "double",
+                "format": "compact"
+            }
+        }
+    },
+    "filterByMyInterests": "Filteren op 'mijn interesses'",
+    "@filterByMyInterests": {},
+    "filterByMyInterestsWithCount": "Filteren op mijn interesses ({count})",
+    "@filterByMyInterestsWithCount": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "findNewVideos": "Nieuwe video's zoeken",
+    "@findNewVideos": {},
+    "finnishSignLanguage": "Finse gebarentaal",
+    "@finnishSignLanguage": {},
+    "forgotMyPassword": "Ik ben mijn wachtwoord vergeten",
+    "@forgotMyPassword": {},
+    "giveMyOpinion": "Ik geef mijn mening over de aanvraag",
+    "@giveMyOpinion": {},
+    "goToThisPlatform": "Ga naar dit platform",
+    "@goToThisPlatform": {},
+    "guadeloupeanCreoleFrench": "Guadeloupees Creools Frans",
+    "@guadeloupeanCreoleFrench": {},
+    "h4k": "4k",
+    "@h4k": {},
+    "helperTextLogin": "Of e-mailadres. Voorbeeld: mail@exemple.fr",
+    "@helperTextLogin": {},
+    "hidePassword": "Wachtwoord verbergen",
+    "@hidePassword": {},
+    "hottest": "Hottest",
+    "@hottest": {},
+    "hoursAgo": "{number} uren geleden",
+    "@hoursAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "iKnowWhereToGo": "Ik weet waar ik heen moet.",
+    "@iKnowWhereToGo": {},
+    "illustrationOfDifferentPeertubePlatforms": "Illustratie van verschillende peertube-platforms",
+    "@illustrationOfDifferentPeertubePlatforms": {},
+    "indexUsedToDisplayTheListOfPeertubePlatforms": "Index die wordt gebruikt om de lijst met PeerTube-platforms weer te geven.",
+    "@indexUsedToDisplayTheListOfPeertubePlatforms": {},
+    "infiniteScrollingDescription1": "We hebben ervoor gekozen om geen oneindig scrollen te gebruiken in onze app, omdat we geloven in het bieden van een transparante en respectvolle gebruikerservaring. Oneindig scrollen wordt beschouwd als een 'dark pattern' - een ontwerptechniek die gebruikers manipuleert om meer content te consumeren dan de bedoeling is.",
+    "@infiniteScrollingDescription1": {},
+    "infiniteScrollingDescription2": "Duidelijke paginering geeft u controle over uw browse-ervaring, zodat u de inhoud in uw eigen tempo kunt verkennen. Deze aanpak stimuleert bewust gebruik en helpt u uw tijd beter te beheren.",
+    "@infiniteScrollingDescription2": {},
+    "infiniteScrollingTitle": "Waarom onze app geen oneindig scrollen gebruikt",
+    "@infiniteScrollingTitle": {},
+    "languageOfTheApp": "Taal van de app",
+    "@languageOfTheApp": {},
+    "languagesSettings": "Taalinstellingen",
+    "@languagesSettings": {},
+    "leastRelevant": "Minst relevant",
+    "@leastRelevant": {},
+    "library": "Bibliotheek",
+    "@library": {},
+    "linkedToAccountAccountName": "Gekoppeld aan account: {accountName}",
+    "@linkedToAccountAccountName": {
+        "placeholders": {
+            "accountName": {
+                "type": "String"
+            }
+        }
+    },
+    "linkedToThePlatform": "Gekoppeld aan het platform {platformHost}",
+    "@linkedToThePlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "linkedToThisDevice": "Gekoppeld aan dit apparaat",
+    "@linkedToThisDevice": {},
+    "localAccount": "Lokaal account",
+    "@localAccount": {},
+    "localAccountDescription": "Standaard wordt er een lokaal account voor u aangemaakt, waarin alleen gegevens op uw telefoon worden opgeslagen. Met dit lokale account kunt u content ontdekken en krijgt u toegang tot functies zoals de kijkgeschiedenis en de afspeellijst 'Later bekijken'.",
+    "@localAccountDescription": {},
+    "localAccountShortDescription": "Met je lokale account kun je je geschiedenis en je afspeellijst 'later bekijken' beheren vanaf je telefoon.",
+    "@localAccountShortDescription": {},
+    "loginFailedPleaseCheckYourCredentialsAndTryAgain": "Inloggen is mislukt. Controleer uw inloggegevens en probeer het opnieuw.",
+    "@loginFailedPleaseCheckYourCredentialsAndTryAgain": {},
+    "loginToPlatformName": "Log in op {platformName}",
+    "@loginToPlatformName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "longestDuration": "Langste duur",
+    "@longestDuration": {},
+    "worstMatch": "Slechtste wedstrijd",
+    "@worstMatch": {},
+    "yearsAgo": "{number} jaren geleden",
+    "@yearsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "youAreAboutToDeleteThisAccount": "Je staat op het punt dit account te verwijderen. Hierdoor wordt de sessie voor dit account beëindigd.",
+    "@youAreAboutToDeleteThisAccount": {},
+    "youAreAboutToLogOut": "Je staat op het punt om uit te loggen. Hierdoor wordt de sessie voor dit account beëindigd.",
+    "@youAreAboutToLogOut": {},
+    "latvian": "Lets",
+    "@latvian": {},
+    "leastRecent": "Minst recente",
+    "@leastRecent": {},
+    "lightTheme": "Licht",
+    "@lightTheme": {},
+    "limburgan": "Limburgs",
+    "@limburgan": {},
+    "lingala": "Lingala",
+    "@lingala": {},
+    "lithuanian": "Litouws",
+    "@lithuanian": {},
+    "live": "Rechtstreekse uitzending",
+    "@live": {},
+    "liveVideos": "Live video's",
+    "@liveVideos": {},
+    "localVideos": "Lokale video's",
+    "@localVideos": {},
+    "login": "Aanmelden",
+    "@login": {},
+    "logOut": "Afmelden",
+    "@logOut": {},
+    "lojban": "Lojban",
+    "@lojban": {},
+    "lubaKatanga": "Luba-Katanga",
+    "@lubaKatanga": {},
+    "luxembourgish": "Luxemburgs",
+    "@luxembourgish": {},
+    "xhosa": "Xhosa",
+    "@xhosa": {},
+    "yiddish": "Jiddisch",
+    "@yiddish": {},
+    "yoruba": "Yoruba",
+    "@yoruba": {},
+    "zhuang": "Zhuang",
+    "@zhuang": {},
+    "zulu": "Zoeloe",
+    "@zulu": {},
+    "macedonian": "Macedonisch",
+    "@macedonian": {},
+    "malagasy": "Malagasi",
+    "@malagasy": {},
+    "malayalam": "Malayalam",
+    "@malayalam": {},
+    "malaymacrolanguage": "Maleis (macrotaal)",
+    "@malaymacrolanguage": {},
+    "maltese": "Maltees",
+    "@maltese": {},
+    "manx": "Manx-Gaelisch",
+    "@manx": {},
+    "maori": "Maori",
+    "@maori": {},
+    "marathi": "Marathi",
+    "@marathi": {},
+    "marshallese": "Marshallees",
+    "@marshallese": {},
+    "mfaToken": "Twee-factor-authenticatie code",
+    "@mfaToken": {},
+    "mfaTokenDescription": "Voer de twee-factor-authenticatiecode in die door je telefoonapp is gegenereerd:",
+    "@mfaTokenDescription": {},
+    "youAreCurrentlyOnThePlatform": "U bevindt zich momenteel op het platform:",
+    "@youAreCurrentlyOnThePlatform": {},
+    "youCanTSelectMoreThan20Items": "Je kunt niet meer dan 20 items selecteren, tenzij je alles selecteert.",
+    "@youCanTSelectMoreThan20Items": {},
+    "youHaveBeenDisconnectedFromYourAccountPleaseLogInAgain": "Je bent losgekoppeld van je account. Log opnieuw in.",
+    "@youHaveBeenDisconnectedFromYourAccountPleaseLogInAgain": {},
+    "yourCurrentEmailIs": "Je huidige e-mailadres is {userEmail}. Dit wordt nooit aan het publiek getoond.",
+    "@yourCurrentEmailIs": {
+        "placeholders": {
+            "userEmail": {
+                "type": "String"
+            }
+        }
+    },
+    "yourDeviceIsNotOfficiallySupported": "Uw apparaat wordt niet officieel ondersteund.",
+    "@yourDeviceIsNotOfficiallySupported": {},
+    "yourOtherAccounts": "Uw andere accounts",
+    "@yourOtherAccounts": {},
+    "yourReportWillBeSentToModeratorsOfCurrenthost": "Uw rapport wordt verzonden naar de moderators van {currenthost}.",
+    "@yourReportWillBeSentToModeratorsOfCurrenthost": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            }
+        }
+    },
+    "yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": "Je melding wordt naar de moderators van {currenthost} gestuurd en ook doorgestuurd naar de bron van de video ({otherHost}).",
+    "@yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            },
+            "otherHost": {
+                "type": "String"
+            }
+        }
+    },
+    "youWillNoLongerBeAbleToWatchThisVideoOffline": "Je kunt deze video niet langer offline bekijken.",
+    "@youWillNoLongerBeAbleToWatchThisVideoOffline": {},
+    "manageAccounts": "Accounts beheren",
+    "@manageAccounts": {},
+    "manageTwoFactorAuthentication": "Beheer tweefactorauthenticatie",
+    "@manageTwoFactorAuthentication": {},
+    "minAgo": "{number} min geleden",
+    "@minAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "monthsAgo": "{number} maanden geleden",
+    "@monthsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "mostLikes": "Meeste likes",
+    "@mostLikes": {},
+    "mostRecent": "Meest recent",
+    "@mostRecent": {},
+    "mostViews": "Meest bekeken",
+    "@mostViews": {},
+    "myAccounts": "Mijn accounts",
+    "@myAccounts": {},
+    "myInterests": "Mijn interesses",
+    "@myInterests": {},
+    "myOtherPlatforms": "Mijn andere platforms",
+    "@myOtherPlatforms": {},
+    "myPlatforms": "Mijn platforms",
+    "@myPlatforms": {},
+    "nameAZ": "Naam (A-Z)",
+    "@nameAZ": {},
+    "nameZA": "Naam (Z-A)",
+    "@nameZA": {},
+    "navigateToAccount": "Ga naar account",
+    "@navigateToAccount": {},
+    "navigateToChannel": "Ga naar kanaal",
+    "@navigateToChannel": {},
+    "mongolian": "Mongools",
+    "@mongolian": {},
+    "moreFilters": "Meer filters",
+    "@moreFilters": {},
+    "music": "Muziek",
+    "@music": {},
+    "myAccount": "Mijn account",
+    "@myAccount": {},
+    "myPlaylists": "Mijn afspeellijsten",
+    "@myPlaylists": {},
+    "mySubscriptions": "Mijn abonnementen",
+    "@mySubscriptions": {},
+    "name": "Naam",
+    "@name": {},
+    "nauru": "Nauruaans",
+    "@nauru": {},
+    "navajo": "Navajo",
+    "@navajo": {},
+    "ndonga": "Ndonga",
+    "@ndonga": {},
+    "nepalimacrolanguage": "Nepalees",
+    "@nepalimacrolanguage": {},
+    "newEmail": "Nieuwe e-mail",
+    "@newEmail": {},
+    "newPassword": "Nieuw wachtwoord",
+    "@newPassword": {},
+    "newPasswordsDoNotCorrespond": "Het nieuwe wachtwoord en het bevestigde wachtwoord zijn niet hetzelfde.",
+    "@newPasswordsDoNotCorrespond": {},
+    "newsPolitics": "Nieuws & Politiek",
+    "@newsPolitics": {},
+    "next": "Volgende",
+    "@next": {},
+    "noComments": "Geen opmerkingen.",
+    "@noComments": {},
+    "newest": "Nieuwste",
+    "@newest": {},
+    "newPlaylist": "Nieuwe afspeellijst",
+    "@newPlaylist": {},
+    "nextInPlaylist": "Volgende: {element}",
+    "@nextInPlaylist": {
+        "placeholders": {
+            "element": {
+                "type": "String"
+            }
+        }
+    },
+    "noDataAvailable": "Geen gegevens beschikbaar.",
+    "@noDataAvailable": {},
+    "noFileFound": "Geen bestand gevonden",
+    "@noFileFound": {},
+    "noInterestsDescription": "Selecteer ten minste één interesse in de instellingen.",
+    "@noInterestsDescription": {},
+    "noInterestsTitle": "Er zijn nog geen interesses vastgelegd.",
+    "@noInterestsTitle": {},
+    "noneChannel": "Geen",
+    "@noneChannel": {},
+    "northernSami": "Noord-Samisch",
+    "@northernSami": {},
+    "northNdebele": "Noord-Ndebele",
+    "@northNdebele": {},
+    "norwegian": "Noors",
+    "@norwegian": {},
+    "norwegianBokmal": "Noors Bokmål",
+    "@norwegianBokmal": {},
+    "norwegianNynorsk": "Noors Nynorsk",
+    "@norwegianNynorsk": {},
+    "nyanja": "Nyanja",
+    "@nyanja": {},
+    "occitan": "Occitan",
+    "@occitan": {},
+    "ojibwa": "Ojibwe",
+    "@ojibwa": {},
+    "onDate": "Op {date}",
+    "@onDate": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
+    "oneMonthAgo": "1 maand geleden",
+    "@oneMonthAgo": {},
+    "oneYearAgo": "1 jaar geleden",
+    "@oneYearAgo": {},
+    "oriyamacrolanguage": "Odia",
+    "@oriyamacrolanguage": {},
+    "oromo": "Afaan Oromo",
+    "@oromo": {},
+    "ossetian": "Ossetisch",
+    "@ossetian": {},
+    "pakistanSignLanguage": "Pakistaanse gebarentaal",
+    "@pakistanSignLanguage": {},
+    "panjabi": "Punjabi",
+    "@panjabi": {},
+    "password": "Wachtwoord",
+    "@password": {},
+    "people": "Mensen",
+    "@people": {},
+    "persian": "Perzisch",
+    "@persian": {},
+    "playlists": "Afspeellijsten",
+    "@playlists": {},
+    "playlistThumbnail": "Afspeellijst thumbnail",
+    "@playlistThumbnail": {},
+    "pleaseDescribeTheIssue": "Beschrijf het probleem...",
+    "@pleaseDescribeTheIssue": {},
+    "polish": "Pools",
+    "@polish": {},
+    "privacy": "Privacy",
+    "@privacy": {},
+    "privacyBreachOrDoxxing": "Privacy-inbreuk of doxing",
+    "@privacyBreachOrDoxxing": {},
+    "privacyBreachOrDoxxingDescription": "Bevat persoonlijke informatie die zou kunnen gebruikt worden om iemand te kunnen schaduwen, identificeren, contacteren of je als die persoon voor te doen (bijvoorbeeld naam, adres, telefoonnummer, email of kredietkaartgegevens).",
+    "@privacyBreachOrDoxxingDescription": {},
+    "private": "Privé",
+    "@private": {},
+    "public": "Openbaar",
+    "@public": {},
+    "pushto": "Pasjtoe",
+    "@pushto": {},
+    "quechua": "Quechua",
+    "@quechua": {},
+    "recentlyAdded": "Recent toegevoegd",
+    "@recentlyAdded": {},
+    "relevance": "Relevantie",
+    "@relevance": {},
+    "removeInstanceDialogHeader": "Bevestiging",
+    "@removeInstanceDialogHeader": {},
+    "report": "Rapporteer",
+    "@report": {},
+    "reset": "Herinstellen",
+    "@reset": {},
+    "resetFilters": "Filters resetten",
+    "@resetFilters": {},
+    "romanian": "Roemeens",
+    "@romanian": {},
+    "romansh": "Reto-Romaans",
+    "@romansh": {},
+    "rundi": "Kirundi",
+    "@rundi": {},
+    "russian": "Russisch",
+    "@russian": {},
+    "russianSignLanguage": "Russische gebarentaal",
+    "@russianSignLanguage": {},
+    "samoan": "Samoaans",
+    "@samoan": {},
+    "sango": "Sango",
+    "@sango": {},
+    "sardinian": "Sardijns",
+    "@sardinian": {},
+    "saudiArabianSignLanguage": "Saoedi-Arabische gebarentaal",
+    "@saudiArabianSignLanguage": {},
+    "saveProfile": "Bewaar profiel",
+    "@saveProfile": {},
+    "saveToPlaylist": "Opslaan in afspeellijst",
+    "@saveToPlaylist": {},
+    "scienceTechnology": "Wetenschap & Techniek",
+    "@scienceTechnology": {},
+    "scottishGaelic": "Schots Gaelic",
+    "@scottishGaelic": {},
+    "search": "Zoeken",
+    "@search": {},
+    "selectLanguage": "Selecteer taal",
+    "@selectLanguage": {},
+    "serbian": "Servisch",
+    "@serbian": {},
+    "serboCroatian": "Servo-Kroatisch",
+    "@serboCroatian": {},
+    "settings": "Instellingen",
+    "@settings": {},
+    "share": "Delen",
+    "@share": {},
+    "shona": "Shona",
+    "@shona": {},
+    "show": "Tonen",
+    "@show": {},
+    "showMore": "Meer laten zien",
+    "@showMore": {},
+    "sichuanYi": "Nuoso",
+    "@sichuanYi": {},
+    "sindhi": "Sindhi",
+    "@sindhi": {},
+    "sinhala": "Sinhalees",
+    "@sinhala": {},
+    "slovak": "Slovaaks",
+    "@slovak": {},
+    "slovenian": "Sloveens",
+    "@slovenian": {},
+    "somali": "Somalisch",
+    "@somali": {},
+    "southAfricanSignLanguage": "Zuid-Afrikaanse gebarentaal",
+    "@southAfricanSignLanguage": {},
+    "southernSotho": "Zuid-Sotho",
+    "@southernSotho": {},
+    "southNdebele": "Zuid-Ndebele",
+    "@southNdebele": {},
+    "spamAdOrFalseNews": "Spam, advertenties of fake news",
+    "@spamAdOrFalseNews": {},
+    "spamAdOrFalseNewsDescription": "Bevat marketing, spam, opzettelijk misleidend nieuws of andere misleidende voorproefjes/tekst/labels. Alsjeblieft gerenommeerde bronnen voorzien voor het melden van hoaxes.",
+    "@spamAdOrFalseNewsDescription": {},
+    "noInternetConnection": "Geen internetverbinding",
+    "@noInternetConnection": {},
+    "noPlatformsFound": "Geen platforms gevonden",
+    "@noPlatformsFound": {},
+    "normal": "Normaal",
+    "@normal": {},
+    "notNow": "Nu niet",
+    "@notNow": {},
+    "noUserFound": "Geen gebruiker gevonden",
+    "@noUserFound": {},
+    "noVideoSelected": "Geen video geselecteerd",
+    "@noVideoSelected": {},
+    "noVideosInHistoryYet": "Er zijn nog geen video's in de geschiedenis",
+    "@noVideosInHistoryYet": {},
+    "noVideosInWatchLaterPlaylist": "Geen video's in de afspeellijst 'Later bekijken'",
+    "@noVideosInWatchLaterPlaylist": {},
+    "off": "Uit",
+    "@off": {},
+    "oldest": "Oudste",
+    "@oldest": {},
+    "oneDayAgo": "1 dag geleden",
+    "@oneDayAgo": {},
+    "oneHourAgo": "1 uur geleden",
+    "@oneHourAgo": {},
+    "onePlaylist": "1 afspeellijst",
+    "@onePlaylist": {},
+    "oneReply": "1 antwoord",
+    "@oneReply": {},
+    "oneWeekAgo": "1 week geleden",
+    "@oneWeekAgo": {},
+    "onHostPlatform": "Op het platform ' {platformHost} '",
+    "@onHostPlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "onlineVideos": "Online video's",
+    "@onlineVideos": {},
+    "onlyHttpsUrls": "Alleen HTTPS-URL's zijn toegestaan.",
+    "@onlyHttpsUrls": {},
+    "onThePlatform": "Op het platform {instanceName}",
+    "@onThePlatform": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "passwordUpdatedSuccessfully": "Wachtwoord succesvol bijgewerkt",
+    "@passwordUpdatedSuccessfully": {},
+    "pauseVideo": "Video pauzeren",
+    "@pauseVideo": {},
+    "peertubeOnBoardingDescription": "PeerTube is een gedecentraliseerd netwerk voor het delen van video's, waar onafhankelijke platforms verbinding maken en content delen. Met dit open source-systeem behoud je de controle over je video's en bied je een alternatief voor de grote gecentraliseerde platforms!",
+    "@peertubeOnBoardingDescription": {},
+    "peertubePlatforms": "PeerTube-platforms",
+    "@peertubePlatforms": {},
+    "peopleCanFindYouUsingUsername": "Mensen kunnen je vinden via @{username}@{host}",
+    "@peopleCanFindYouUsingUsername": {
+        "placeholders": {
+            "username": {
+                "type": "String"
+            },
+            "host": {
+                "type": "String"
+            }
+        }
+    },
+    "phoneSettings": "Telefooninstellingen",
+    "@phoneSettings": {},
+    "pin": "Pin",
+    "@pin": {},
+    "plateformsHistory": "Geschiedenis van platforms",
+    "@plateformsHistory": {},
+    "platformBanner": "Platformbanner",
+    "@platformBanner": {},
+    "platformDeletionConfirmation": "Weet u zeker dat u {instanceName} uit uw lijst met platforms wilt verwijderen? Om er weer toegang toe te krijgen, moet u het handmatig zoeken via de applicatie.",
+    "@platformDeletionConfirmation": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformDoesNotAllowRemoteContent": "Op uw platform kunt u geen content van andere platforms bekijken.",
+    "@platformDoesNotAllowRemoteContent": {},
+    "platformHistory": "Platformgeschiedenis",
+    "@platformHistory": {},
+    "platformIndex": "Platformindex",
+    "@platformIndex": {},
+    "platformIndexHost": "Platformindexhost",
+    "@platformIndexHost": {},
+    "platformInstanceName": "Platform {platformName}",
+    "@platformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformIsNotResponding": "Het platform {platformName} reageert niet, probeer het later opnieuw.",
+    "@platformIsNotResponding": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformKeepItInMyList": "Nee, houd het in mijn lijst",
+    "@platformKeepItInMyList": {},
+    "platformRemove": "Ja, verwijder het platform.",
+    "@platformRemove": {},
+    "platforms": "Platforms",
+    "@platforms": {},
+    "platformUrl": "Platformhost of URL",
+    "@platformUrl": {},
+    "playAll": "Alles afspelen",
+    "@playAll": {},
+    "playbackSettings": "Afspeelinstellingen",
+    "@playbackSettings": {},
+    "playVideo": "Video afspelen",
+    "@playVideo": {},
+    "pleaseChooseAPlatform": "Kies een platform om naar de startpagina te gaan.",
+    "@pleaseChooseAPlatform": {},
+    "pleaseContactYourPlatformAdministrator": "Neem contact op met uw platformbeheerder voor meer informatie over de beschikbare opties.",
+    "@pleaseContactYourPlatformAdministrator": {},
+    "pleaseEnterAUrl": "Voer een URL of een host in",
+    "@pleaseEnterAUrl": {},
+    "pleaseEnterYourPassword": "Voer uw wachtwoord in.",
+    "@pleaseEnterYourPassword": {},
+    "pleaseEnterYourUsername": "Voer uw gebruikersnaam in.",
+    "@pleaseEnterYourUsername": {},
+    "portugueseBrazilian": "Portugees (Braziliaans)",
+    "@portugueseBrazilian": {},
+    "portuguesePortugal": "Portugees (Portugal)",
+    "@portuguesePortugal": {},
+    "presentation": "Presentatie",
+    "@presentation": {},
+    "profileSettings": "Profielinstellingen",
+    "@profileSettings": {},
+    "redirection": "Toegang tot het platform ' {platformName} '",
+    "@redirection": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "redirectionPlatform": "U krijgt toegang tot de pagina van het platform {platformName} en verlaat Explore.",
+    "@redirectionPlatform": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "reEnterYourNewPassword": "Voer uw nieuwe wachtwoord opnieuw in",
+    "@reEnterYourNewPassword": {},
+    "refreshList": "Lijst vernieuwen",
+    "@refreshList": {},
+    "removeInstanceDialog": "Weet je zeker dat je {instanceName} uit je lijst met platforms wilt verwijderen? Het blijft wel in je geschiedenis staan.",
+    "@removeInstanceDialog": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "removeInstanceDialogCancel": "Annuleren en terugkeren naar mijn lijst",
+    "@removeInstanceDialogCancel": {},
+    "removeInstanceDialogConfirm": "Ja, verwijder het platform.",
+    "@removeInstanceDialogConfirm": {},
+    "reportAComment": "Een opmerking melden",
+    "@reportAComment": {},
+    "reportAnAccount": "Een account melden",
+    "@reportAnAccount": {},
+    "reportAVideo": "Een video melden",
+    "@reportAVideo": {},
+    "reportBug": "Een bug melden",
+    "@reportBug": {},
+    "reportVideo": "Video rapporteren \"{videoName}\"",
+    "@reportVideo": {
+        "placeholders": {
+            "videoName": {
+                "type": "String"
+            }
+        }
+    },
+    "returnToHome": "Terug naar Home",
+    "@returnToHome": {},
+    "saveVideoTo": "Video opslaan in...",
+    "@saveVideoTo": {},
+    "saveVideoToPlaylistDisplayname": "Video opslaan naar {playlistDisplayname}",
+    "@saveVideoToPlaylistDisplayname": {
+        "placeholders": {
+            "playlistDisplayname": {
+                "type": "String"
+            }
+        }
+    },
+    "searchForAnotherPlatform": "Zoek naar een ander platform",
+    "@searchForAnotherPlatform": {},
+    "searchIndex": "Zoekindex",
+    "@searchIndex": {},
+    "searchIndexHost": "Zoekindexhost",
+    "@searchIndexHost": {},
+    "searchIndexUsedToDisplayVideosInTheExploreSectionOfTheLocalAccount": "Zoekindex die wordt gebruikt om video's weer te geven in het gedeelte Verkennen van het lokale account.",
+    "@searchIndexUsedToDisplayVideosInTheExploreSectionOfTheLocalAccount": {},
+    "searchLanguage": "Zoektaal",
+    "@searchLanguage": {},
+    "searchPeertubeContent": "Zoek PeerTube-inhoud",
+    "@searchPeertubeContent": {},
+    "searchPeertubePlatforms": "Zoek PeerTube-platforms",
+    "@searchPeertubePlatforms": {},
+    "seeAll": "Zie\nAlles",
+    "@seeAll": {},
+    "selectAll": "Alles selecteren",
+    "@selectAll": {},
+    "selectContentLanguages": "Selecteer inhoudstalen",
+    "@selectContentLanguages": {},
+    "selectDownloadDirectory": "Selecteer downloadmap",
+    "@selectDownloadDirectory": {},
+    "selectionOfPopularContent": "Hier is een selectie van populaire content.",
+    "@selectionOfPopularContent": {},
+    "selectPlaybackSpeed": "Selecteer afspeelsnelheid",
+    "@selectPlaybackSpeed": {},
+    "selectTheme": "Thema selecteren",
+    "@selectTheme": {},
+    "sentryIsNotActivatedPleaseTryAgainLater": "Sentry is niet geactiveerd. Probeer het later nog eens.",
+    "@sentryIsNotActivatedPleaseTryAgainLater": {},
+    "sepiaDefeated": "Sepia verslagen",
+    "@sepiaDefeated": {},
+    "sepiaPeertubeMascot": "Sepia, de mascotte van PeerTube",
+    "@sepiaPeertubeMascot": {},
+    "sepiaPointing": "Peertube's mascotte, Sepia, wijzend",
+    "@sepiaPointing": {},
+    "sepiaTheCuttlefish": "Sepia de inktvis",
+    "@sepiaTheCuttlefish": {},
+    "setAsFavoriteAccount": "Als favoriete account instellen",
+    "@setAsFavoriteAccount": {},
+    "setYourPreferences": "Stel uw voorkeuren in om inhoud weer te geven die bij uw smaak past!",
+    "@setYourPreferences": {},
+    "shortestDuration": "Kortste duur",
+    "@shortestDuration": {},
+    "showFullHistory": "Volledige geschiedenis weergeven",
+    "@showFullHistory": {},
+    "showInformation": "Informatie weergeven",
+    "@showInformation": {},
+    "showLess": "Minder weergeven",
+    "@showLess": {},
+    "showMeThisAgain": "Laat me dit nog eens zien",
+    "@showMeThisAgain": {},
+    "showMorePlatforms": "Meer platforms weergeven",
+    "@showMorePlatforms": {},
+    "showMoreVideos": "Meer video's weergeven",
+    "@showMoreVideos": {},
+    "showPlatformFeatures": "Platformfuncties weergeven",
+    "@showPlatformFeatures": {},
+    "similarVideos": "Soortgelijke video's",
+    "@similarVideos": {},
+    "spanishLatinAmerica": "Spaans (Latijns-Amerika)",
+    "@spanishLatinAmerica": {},
+    "spanishSpain": "Spaans (Spanje)",
+    "@spanishSpain": {},
+    "startDownload": "Start download",
+    "@startDownload": {},
+    "startsAt": "Begint bij {duration}",
+    "@startsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "startsAtAndStopsAt": "Begint bij {startDuration} en eindigt bij {stopTime}",
+    "@startsAtAndStopsAt": {
+        "placeholders": {
+            "startDuration": {
+                "type": "String"
+            },
+            "stopTime": {
+                "type": "String"
+            }
+        }
+    },
+    "stopsAt": "Stopt bij {duration}",
+    "@stopsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "watchThisVideo": "Bekijk deze video",
+    "@watchThisVideo": {},
+    "weeksAgo": "{number} weken geleden",
+    "@weeksAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "welcomeOnPeertube": "Welkom op PeerTube!",
+    "@welcomeOnPeertube": {},
+    "weRecommendUsingAndroidMinVersion": "Je apparaat draait op een oudere versie van Android. Voor de beste ervaring raden we aan om Android {androidMinVersion} of hoger te gebruiken.",
+    "@weRecommendUsingAndroidMinVersion": {
+        "placeholders": {
+            "androidMinVersion": {
+                "type": "String"
+            }
+        }
+    },
+    "weRecommendUsingiOSMinVersion": "Je apparaat draait op een oudere versie van iOS. Voor de beste ervaring raden we aan iOS {iosMinVersion} of hoger te gebruiken.",
+    "@weRecommendUsingiOSMinVersion": {
+        "placeholders": {
+            "iosMinVersion": {
+                "type": "String"
+            }
+        }
+    },
+    "noResult": "Geen resultaten.",
+    "@noResult": {},
+    "switchToPlatformInstanceName": "Overschakelen naar platform {platformName}",
+    "@switchToPlatformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "switchToThisAccount": "Overschakelen naar dit account",
+    "@switchToThisAccount": {},
+    "takeAPhoto": "Maak een foto",
+    "@takeAPhoto": {},
+    "thankYouForYourReport": "Bedankt voor je verslag!",
+    "@thankYouForYourReport": {},
+    "themeMode": "Kies je thema",
+    "@themeMode": {},
+    "theVerificationCodeIsNotValid": "De verificatiecode is ongeldig.",
+    "@theVerificationCodeIsNotValid": {},
+    "thisUrlDoesNotWork": "Deze URL werkt niet: {error}",
+    "@thisUrlDoesNotWork": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "toInstanceName": "naar {instanceName}",
+    "@toInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "totalChannels": "{channelscount} kanalen",
+    "@totalChannels": {
+        "placeholders": {
+            "channelscount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalComments": "{commentsCount} Opmerkingen",
+    "@totalComments": {
+        "placeholders": {
+            "commentsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalFollowers": "{followerscount} volgers",
+    "@totalFollowers": {
+        "placeholders": {
+            "followerscount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalPlaylists": "{count} afspeellijsten",
+    "@totalPlaylists": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "totalReplies": "{count} opmerkingen",
+    "@totalReplies": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "speed": "Snelheid",
+    "@speed": {},
+    "sports": "Sport",
+    "@sports": {},
+    "startAt": "Beginnen bij",
+    "@startAt": {},
+    "stopAt": "Stoppen bij",
+    "@stopAt": {},
+    "submit": "Verstuur",
+    "@submit": {},
+    "subscribe": "Abonneren",
+    "@subscribe": {},
+    "subtitlesCc": "Ondertiteling/CC",
+    "@subtitlesCc": {},
+    "success": "Succes",
+    "@success": {},
+    "sundanese": "Soendanees",
+    "@sundanese": {},
+    "swahilimacrolanguage": "Swahili (macrotaal)",
+    "@swahilimacrolanguage": {},
+    "swati": "Swazi",
+    "@swati": {},
+    "swedish": "Zweeds",
+    "@swedish": {},
+    "swedishSignLanguage": "Zweedse gebarentaal",
+    "@swedishSignLanguage": {},
+    "wolof": "Wolof",
+    "@wolof": {},
+    "vietnamese": "Vietnamees",
+    "@vietnamese": {},
+    "views": "keer bekeken",
+    "@views": {},
+    "violentOrRepulsive": "Gewelddadig of weerzinwekkend",
+    "@violentOrRepulsive": {},
+    "violentOrRepulsiveDescription": "Bevat beledigende, gewelddadige of grove taal of beelden.",
+    "@violentOrRepulsiveDescription": {},
+    "vodVideos": "VOD-video's",
+    "@vodVideos": {},
+    "volume": "Volume",
+    "@volume": {},
+    "walloon": "Waals",
+    "@walloon": {},
+    "watchLater": "Later bekijken",
+    "@watchLater": {},
+    "welsh": "Welsh",
+    "@welsh": {},
+    "westernFrisian": "West-Fries",
+    "@westernFrisian": {},
+    "support": "Ondersteun",
+    "@support": {},
+    "systemTheme": "Systeem",
+    "@systemTheme": {},
+    "tagalog": "Tagalog",
+    "@tagalog": {},
+    "tags": "Labels",
+    "@tags": {},
+    "tahitian": "Tahitiaans",
+    "@tahitian": {},
+    "tajik": "Tadzjieks",
+    "@tajik": {},
+    "tamil": "Tamil",
+    "@tamil": {},
+    "tatar": "Tataars",
+    "@tatar": {},
+    "telugu": "Telugu",
+    "@telugu": {},
+    "thai": "Thais",
+    "@thai": {},
+    "theme": "Thema",
+    "@theme": {},
+    "thisChannelDoesNotHavePlaylists": "Dit kanaal heeft geen afspeellijsten.",
+    "@thisChannelDoesNotHavePlaylists": {},
+    "thisCommentHasBeenDeleted": "Deze reactie is verwijderd",
+    "@thisCommentHasBeenDeleted": {},
+    "thumbnails": "Miniatuurweergaven",
+    "@thumbnails": {},
+    "thumbnailsReportDescription": "Het bovenstaande is enkel te zien in voorproefjes.",
+    "@thumbnailsReportDescription": {},
+    "tibetan": "Tibetaans",
+    "@tibetan": {},
+    "tigrinya": "Tigrinya",
+    "@tigrinya": {},
+    "tokiPona": "Toki Pona",
+    "@tokiPona": {},
+    "tongaTongaIslands": "Tongaans",
+    "@tongaTongaIslands": {},
+    "traditionalChinese": "Traditioneel Chinees",
+    "@traditionalChinese": {},
+    "accountAlreadyLoggedIn": "Dit account is al aangemeld op dit apparaat.",
+    "@accountAlreadyLoggedIn": {},
+    "accountFederatedFromThisPlatform": "Account gefedereerd vanaf dit platform:",
+    "@accountFederatedFromThisPlatform": {},
+    "accountManagement": "Accountbeheer",
+    "@accountManagement": {},
+    "accountsDescription": "Je kunt ook verbinding maken met je platform. Met gekoppelde accounts kun je synchroniseren met andere apparaten en het internet, zodat je altijd toegang hebt tot je content. Bovendien kun je verbinding maken met een platform en profiteren van andere functies, zoals abonnementsbeheer en de mogelijkheid om reacties achter te laten.",
+    "@accountsDescription": {},
+    "activeAccount": "Actief account",
+    "@activeAccount": {},
+    "activePlatform": "Actief platform",
+    "@activePlatform": {},
+    "activism": "Activisme",
+    "@activism": {},
+    "addAnAccount": "Een account toevoegen",
+    "@addAnAccount": {},
+    "addAnotherPlatform": "Voeg nog een platform toe",
+    "@addAnotherPlatform": {},
+    "addAPlatform": "Voeg een platform toe",
+    "@addAPlatform": {},
+    "addAPlatformWithItsUrl": "Een platform toevoegen met bijbehorende URL",
+    "@addAPlatformWithItsUrl": {},
+    "addComment": "Reactie toevoegen...",
+    "@addComment": {},
+    "advancedSettings": "Geavanceerde instellingen",
+    "@advancedSettings": {},
+    "afrikaans": "Afrikaans",
+    "@afrikaans": {},
+    "albanian": "Albanees",
+    "@albanian": {},
+    "americanSignLanguage": "Amerikaanse gebarentaal",
+    "@americanSignLanguage": {},
+    "amharic": "Amhaars",
+    "@amharic": {},
+    "anEmailHasBeenSent": "Er is een e-mail verzonden naar {email} met instructies om uw wachtwoord opnieuw in te stellen.",
+    "@anEmailHasBeenSent": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "animals": "Dieren",
+    "@animals": {},
+    "apply": "Toepassen",
+    "@apply": {},
+    "arabic": "Arabisch",
+    "@arabic": {},
+    "aragonese": "Aragonees",
+    "@aragonese": {},
+    "armenian": "Armeens",
+    "@armenian": {},
+    "art": "Kunst",
+    "@art": {},
+    "assamese": "Assamees",
+    "@assamese": {},
+    "audioOnly": "Alleen geluid",
+    "@audioOnly": {},
+    "austrianSignLanguage": "Oostenrijkse gebarentaal",
+    "@austrianSignLanguage": {},
+    "auto": "Automatisch",
+    "@auto": {},
+    "automaticallyPlayVideos": "Video's automatisch afspelen",
+    "@automaticallyPlayVideos": {},
+    "automaticallyPlayVideosDescription": "Wanneer u zich op een videopagina bevindt, start u direct het afspelen van de video.",
+    "@automaticallyPlayVideosDescription": {},
+    "autoPlayVideoSettingUpdated": "Instelling voor automatisch afspelen van video bijgewerkt",
+    "@autoPlayVideoSettingUpdated": {},
+    "avatarUploadedSuccessfully": "Avatar succesvol geüpload!",
+    "@avatarUploadedSuccessfully": {},
+    "aymara": "Aymara",
+    "@aymara": {},
+    "azerbaijani": "Azerbeidzjaans",
+    "@azerbaijani": {},
+    "back": "Terug",
+    "@back": {},
+    "backToExplore": "Terug naar Verkennen",
+    "@backToExplore": {},
+    "bambara": "Bambara",
+    "@bambara": {},
+    "bashkir": "Basjkiers",
+    "@bashkir": {},
+    "basque": "Baskisch",
+    "@basque": {},
+    "belarusian": "Wit-Russisch",
+    "@belarusian": {},
+    "bengali": "Bengaals",
+    "@bengali": {},
+    "bestMatch": "Beste Match",
+    "@bestMatch": {},
+    "bislama": "Bislama",
+    "@bislama": {},
+    "bookmarkedPlatforms": "Platforms met bladwijzers",
+    "@bookmarkedPlatforms": {},
+    "bosnian": "Bosnisch",
+    "@bosnian": {},
+    "brazilianSignLanguage": "Braziliaanse gebarentaal",
+    "@brazilianSignLanguage": {},
+    "breaksServerRules": "Overtreedt de serverregels",
+    "@breaksServerRules": {},
+    "breaksServerRulesDescription": "Alles wat niet in het bovenstaande is opgenomen en in strijd is met de servicevoorwaarden, gedragscode of algemene regels die op de server gelden.",
+    "@breaksServerRulesDescription": {},
+    "breton": "Bretons",
+    "@breton": {},
+    "brightness": "Helderheid",
+    "@brightness": {},
+    "britishSignLanguage": "Britse gebarentaal",
+    "@britishSignLanguage": {},
+    "bulgarian": "Bulgaars",
+    "@bulgarian": {},
+    "burmese": "Birmees",
+    "@burmese": {},
+    "cancel": "Annuleren",
+    "@cancel": {},
+    "cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": "Een afspeellijst die niet aan een kanaal is toegewezen, kan niet worden ingesteld op 'openbaar' of 'niet-vermeld'.",
+    "@cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": {},
+    "captionReportDescription": "Het bovenstaande is alleen te zien in bijschriften (gelieve te beschrijven welke).",
+    "@captionReportDescription": {},
+    "captions": "Ondertitels",
+    "@captions": {},
+    "catalan": "Catalaans",
+    "@catalan": {},
+    "categories": "Categorieën",
+    "@categories": {},
+    "chamorro": "Chamorro",
+    "@chamorro": {},
+    "changeEmail": "­E-mail wijzigen",
+    "@changeEmail": {},
+    "changePassword": "Wachtwoord wijzigen",
+    "@changePassword": {},
+    "aboutInstanceName": "Over {instanceName}",
+    "@aboutInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "aboutPeertube": "Over PeerTube",
+    "@aboutPeertube": {},
+    "accessAccountSettings": "Toegang tot accountinstellingen",
+    "@accessAccountSettings": {},
+    "abkhazian": "Abchazisch",
+    "@abkhazian": {},
+    "about": "Over",
+    "@about": {},
+    "english": "Engels",
+    "@english": {},
+    "avaric": "Avaars",
+    "@avaric": {},
+    "nolinguisticcontent": "Geen taalkundige inhoud",
+    "@nolinguisticcontent": {},
+    "showPassword": "Wachtwoord weergeven",
+    "@showPassword": {},
+    "simplifiedChinese": "Vereenvoudigd Chinees",
+    "@simplifiedChinese": {},
+    "akan": "Akan",
+    "@akan": {},
+    "valencian": "Valenciaans",
+    "@valencian": {},
+    "currentLives": "Huidige live-uitzendingen",
+    "@currentLives": {},
+    "videoSettings": "Video-instellingen",
+    "@videoSettings": {},
+    "totalUsers": "{usersCount} gebruikers",
+    "@totalUsers": {
+        "placeholders": {
+            "usersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalVideos": "{total} video's",
+    "@totalVideos": {
+        "placeholders": {
+            "total": {
+                "type": "String"
+            }
+        }
+    },
+    "totalVideosDisplayed": "{totalVideos} weergegeven video's",
+    "@totalVideosDisplayed": {
+        "placeholders": {
+            "totalVideos": {
+                "type": "String"
+            }
+        }
+    },
+    "totalViewers": "{viewers} kijkers",
+    "@totalViewers": {
+        "placeholders": {
+            "viewers": {
+                "type": "String"
+            }
+        }
+    },
+    "totalViews": "{viewsCount} weergaven",
+    "@totalViews": {
+        "placeholders": {
+            "viewsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "unableToConnect": "Kan geen verbinding maken",
+    "@unableToConnect": {},
+    "unauthorizedAction": "Ongeoorloofde handeling",
+    "@unauthorizedAction": {},
+    "unbookmarkedPlatforms": "Platforms zonder bladwijzers",
+    "@unbookmarkedPlatforms": {},
+    "unknownVersion": "Onbekende versie",
+    "@unknownVersion": {},
+    "unpin": "Losmaken",
+    "@unpin": {},
+    "unsupportedVersion": "Niet-ondersteunde versie",
+    "@unsupportedVersion": {},
+    "updateMyInterests": "Mijn interesses bijwerken",
+    "@updateMyInterests": {},
+    "version": "Versie",
+    "@version": {},
+    "versionTooOld": "De versie van dit platform is te oud.",
+    "@versionTooOld": {},
+    "videoAddedInPlaylist": "Video toegevoegd in {displayname}",
+    "@videoAddedInPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "videoChannelBanner": "Banner voor videokanaal",
+    "@videoChannelBanner": {},
+    "videoChannelFederatedFromThisPlatform": "Videokanaal gefedereerd vanaf dit platform:",
+    "@videoChannelFederatedFromThisPlatform": {},
+    "videochannelFollowersCount": "{followersCount} volgers",
+    "@videochannelFollowersCount": {
+        "placeholders": {
+            "followersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "videoChannelManagedBy": "Videokanaal beheerd door",
+    "@videoChannelManagedBy": {},
+    "videoDeletedFromDownloads": "Video verwijderd uit downloads",
+    "@videoDeletedFromDownloads": {},
+    "videoFilters": "Videofilters",
+    "@videoFilters": {},
+    "videoItem": "Video-item",
+    "@videoItem": {},
+    "videoList": "Videolijst",
+    "@videoList": {},
+    "videoProgressIndicator": "Voortgangsindicator voor video",
+    "@videoProgressIndicator": {},
+    "videoRemovedFromPlaylist": "Video verwijderd van {displayname}",
+    "@videoRemovedFromPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "wordSeparator": " ",
+    "@wordSeparator": {},
+    "travels": "Reizen",
+    "@travels": {},
+    "trending": "Populair",
+    "@trending": {},
+    "tsonga": "Tsonga",
+    "@tsonga": {},
+    "tswana": "Tswana",
+    "@tswana": {},
+    "turkish": "Turks",
+    "@turkish": {},
+    "turkmen": "Turkmeens",
+    "@turkmen": {},
+    "twi": "Twi",
+    "@twi": {},
+    "twoFactorAuthentication": "Twee-factor-authenticatie",
+    "@twoFactorAuthentication": {},
+    "twoFactorAuthenticationDescription": "Twee-factor-authenticatie voegt een extra beveiligingslaag toe aan uw account door een numerieke code van een ander apparaat (meestal mobiele telefoons) te vereisen wanneer je inlogt.",
+    "@twoFactorAuthenticationDescription": {},
+    "uighur": "Oeigoers",
+    "@uighur": {},
+    "ukrainian": "Oekraïens",
+    "@ukrainian": {},
+    "unknownLanguage": "Onbekende taal",
+    "@unknownLanguage": {},
+    "unlisted": "Onvermeld",
+    "@unlisted": {},
+    "unsubscribe": "Uitschrijven",
+    "@unsubscribe": {},
+    "updatePlaylist": "Afspeellijst bijwerken",
+    "@updatePlaylist": {},
+    "urdu": "Urdu",
+    "@urdu": {},
+    "username": "Gebruikersnaam",
+    "@username": {},
+    "uzbek": "Oezbeeks",
+    "@uzbek": {},
+    "vehicles": "Voertuigen",
+    "@vehicles": {},
+    "venda": "Venda",
+    "@venda": {},
+    "videoChannel": "Videokanaal",
+    "@videoChannel": {},
+    "videos": "Video's",
+    "@videos": {},
+    "add": "Toevoegen",
+    "@add": {},
+    "addACaption": "Voeg een ondertitel toe",
+    "@addACaption": {},
+    "addEditor": "Bewerker toevoegen",
+    "@addEditor": {}
+}

@@ -1,0 +1,32 @@
+Découvrez l’application mobile PeerTube, une alternative libre aux géants du streaming vidéo comme YouTube. Grâce à à son réseau décentralisé, PeerTube vous permet de regarder, partager et publier des vidéos en toute liberté, tout en restant maître de vos données.
+
+L'application officielle PeerTube est votre porte d'entrée vers des centaines de milliers de vidéos, disponibles à travers plus d'un millier de plateformes différentes, et maintenant visionnables sur votre appareil mobile où que vous soyez.
+
+Fonctionnalités principales de l'application
+
+🎬 Regardez des vidéos et abonnez-vous à vos chaînes préférées : Suivez vos créateurs favoris, quelle que soit l’instance sur laquelle ils sont hébergés, et découvrez leurs nouveautés sur l'écran d'accueil. Retrouvez les vidéos que vous avez regardées et enregistrées pour plus tard dans « Bibliothèque ».
+
+🌐 Explorez la fédération PeerTube : Parcourez facilement les vidéos et les créateurs sur les différentes instances PeerTube hébergées à travers le monde. Découvrez du contenu diversifié provenant d'une multitude de serveurs interconnectés. Aucun compte n'est nécessaire !
+
+🔎 Recherchez et découvrez des vidéos : Utilisez notre moteur de recherche pour trouver des vidéos, chaînes ou thématiques spécifiques sur l’ensemble du réseau PeerTube. Choisissez des thématiques qui vous intéressent pour trouver le contenu qui vous correspond.
+
+👤 Connectez-vous à votre plateforme pour une expérience personnalisée : Accédez à vos listes de lecture, à l'historique de vos vidéos, à vos abonnements et à vos paramètres.
+
+🗨️ Commentaires et interactions : Commentez, discutez et échangez autour des vidéos avec la communauté PeerTube.
+
+Et pour les prochaines versions
+
+⬇️ Téléchargement hors ligne : Téléchargez des vidéos directement sur votre appareil et regardez-les sans connexion Internet, où et quand vous voulez.
+
+🔊 Envoyez des vidéos depuis votre appareil mobile : Importez facilement vos propres vidéos depuis votre appareil, et contribuez à l’écosystème décentralisé de PeerTube.
+
+Pourquoi choisir PeerTube ?
+
+PeerTube est plus qu’une simple plateforme de vidéos. C’est un réseau décentralisé qui respecte votre vie privée et vous offre une alternative éthique aux plateformes du capitalisme de surveillance. Contrairement aux services centralisés, PeerTube ne collecte pas vos données personnelles ni ne vous suit à des fins publicitaires. Avec PeerTube, vous avez un contrôle total sur votre expérience vidéo.
+
+Téléchargez l’application PeerTube dès maintenant et rejoignez une communauté qui soutient un Internet libre, décentralisé et respectueux de ses utilisateurs.
+
+Qui est derrière PeerTube ?
+
+PeerTube est un projet développé par Framasoft, une association française à but non lucratif engagée dans l'éducation populaire aux communs numériques. Framasoft est connue pour ses nombreuses initiatives visant à sensibiliser le public aux alternatives aux grandes plateformes centralisées et à encourager des pratiques numériques plus respectueuses de la vie privée et des libertés individuelles. Cela se fait notamment à travers la campagne Dégooglisons Internet, qui propose une quinzaine de services en alternative à ceux des géants du net.
+Il est possible de soutenir Framasoft en se rendant sur https://soutenir.framasoft.org

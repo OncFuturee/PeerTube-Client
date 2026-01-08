@@ -1,0 +1,2167 @@
+{
+    "abkhazian": "Abkhazian",
+    "@abkhazian": {},
+    "about": "Giới thiệu",
+    "@about": {},
+    "aboutInstanceName": "Về {instanceName}",
+    "@aboutInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "aboutPeertube": "Về PeerTube",
+    "@aboutPeertube": {},
+    "accessAccountSettings": "Truy cập cài đặt tài khoản",
+    "@accessAccountSettings": {},
+    "accountAlreadyLoggedIn": "Tài khoản đã đăng nhập trên thiết bị này.",
+    "@accountAlreadyLoggedIn": {},
+    "accountFederatedFromThisPlatform": "Tài khoản đã liên hợp từ máy chủ này:",
+    "@accountFederatedFromThisPlatform": {},
+    "accountManagement": "Quản lý tài khoản",
+    "@accountManagement": {},
+    "accountsDescription": "Bạn cũng có thể kết nối với máy chủ của mình. Kết nối tài khoản cho phép bạn đồng bộ hóa với các thiết bị khác và web, đảm bảo quyền truy cập nhất quán vào nội dung của bạn. Hơn nữa, bạn có thể kết nối với máy chủ và tận hưởng các tính năng khác, chẳng hạn như quản lý theo dõi và khả năng bình luận.",
+    "@accountsDescription": {},
+    "activeAccount": "Tài khoản hiện tại",
+    "@activeAccount": {},
+    "activePlatform": "Máy chủ đang hoạt động",
+    "@activePlatform": {},
+    "activism": "Hoạt động xã hội",
+    "@activism": {},
+    "addAnAccount": "Thêm tài khoản",
+    "@addAnAccount": {},
+    "addAnotherPlatform": "Thêm máy chủ khác",
+    "@addAnotherPlatform": {},
+    "addAPlatform": "Thêm máy chủ",
+    "@addAPlatform": {},
+    "addAPlatformWithItsUrl": "Thêm máy chủ bằng URL",
+    "@addAPlatformWithItsUrl": {},
+    "addComment": "Thêm bình luận...",
+    "@addComment": {},
+    "advancedSettings": "Cài đặt nâng cao",
+    "@advancedSettings": {},
+    "afar": "Afar",
+    "@afar": {},
+    "afrikaans": "Afrikaan",
+    "@afrikaans": {},
+    "akan": "Akan",
+    "@akan": {},
+    "albanian": "Albanian",
+    "@albanian": {},
+    "americanSignLanguage": "Ngôn ngữ ký hiệu Mỹ",
+    "@americanSignLanguage": {},
+    "amharic": "Amharic",
+    "@amharic": {},
+    "anEmailHasBeenSent": "Một email đã được gửi đến {email} kèm theo hướng dẫn đặt lại mật khẩu cho bạn.",
+    "@anEmailHasBeenSent": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "animals": "Động vật",
+    "@animals": {},
+    "apply": "Áp dụng",
+    "@apply": {},
+    "arabic": "Ả Rập",
+    "@arabic": {},
+    "aragonese": "Aragon",
+    "@aragonese": {},
+    "armenian": "Armenia",
+    "@armenian": {},
+    "art": "Nghệ thuật",
+    "@art": {},
+    "assamese": "Assam",
+    "@assamese": {},
+    "audioOnly": "Chỉ phát tiếng",
+    "@audioOnly": {},
+    "austrianSignLanguage": "Ngôn ngữ ký hiệu Áo",
+    "@austrianSignLanguage": {},
+    "auto": "Tự động",
+    "@auto": {},
+    "automaticallyPlayVideos": "Tự động phát video",
+    "@automaticallyPlayVideos": {},
+    "automaticallyPlayVideosDescription": "Tự động phát khi mở một trang video.",
+    "@automaticallyPlayVideosDescription": {},
+    "autoPlayVideoSettingUpdated": "Đã cập nhật cài đặt tự động phát video",
+    "@autoPlayVideoSettingUpdated": {},
+    "avaric": "Avaric",
+    "@avaric": {},
+    "avatarUploadedSuccessfully": "Đã tải lên ảnh đại diện thành công!",
+    "@avatarUploadedSuccessfully": {},
+    "aymara": "Aymara",
+    "@aymara": {},
+    "azerbaijani": "Azerbaijani",
+    "@azerbaijani": {},
+    "back": "Quay lại",
+    "@back": {},
+    "backToExplore": "Quay lại Khám phá",
+    "@backToExplore": {},
+    "bambara": "Bambara",
+    "@bambara": {},
+    "bashkir": "Bashkir",
+    "@bashkir": {},
+    "basque": "Basque",
+    "@basque": {},
+    "belarusian": "Belarus",
+    "@belarusian": {},
+    "bengali": "Bengal",
+    "@bengali": {},
+    "bestMatch": "Khớp Nhất",
+    "@bestMatch": {},
+    "bislama": "Bislama",
+    "@bislama": {},
+    "bookmarkedPlatforms": "Những máy chủ đã ghim",
+    "@bookmarkedPlatforms": {},
+    "bosnian": "Bosnia",
+    "@bosnian": {},
+    "brazilianSignLanguage": "Ngôn ngữ ký hiệu Brazil",
+    "@brazilianSignLanguage": {},
+    "breaksServerRules": "Vi phạm nội quy máy chủ",
+    "@breaksServerRules": {},
+    "breaksServerRulesDescription": "Bất kỳ điều gì không có trong phần trên vi phạm các điều khoản dịch vụ, quy tắc ứng xử hoặc các nội quy được áp dụng trên máy chủ.",
+    "@breaksServerRulesDescription": {},
+    "breton": "Breton",
+    "@breton": {},
+    "brightness": "Độ sáng",
+    "@brightness": {},
+    "britishSignLanguage": "Ngôn ngữ ký hiệu Anh",
+    "@britishSignLanguage": {},
+    "bulgarian": "Bulgari",
+    "@bulgarian": {},
+    "burmese": "Burmese",
+    "@burmese": {},
+    "cancel": "Hủy",
+    "@cancel": {},
+    "cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": "Không thể đặt \"công khai\" hoặc \"hạn chế\" một danh sách phát không được gán cho kênh nào.",
+    "@cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": {},
+    "captionReportDescription": "Những điều trên chỉ có thể thấy trong phụ đề (vui lòng mô tả cái nào).",
+    "@captionReportDescription": {},
+    "captions": "Phụ đề",
+    "@captions": {},
+    "catalan": "Catala",
+    "@catalan": {},
+    "categories": "Danh mục",
+    "@categories": {},
+    "chamorro": "Chamorro",
+    "@chamorro": {},
+    "changeEmail": "Đổi email",
+    "@changeEmail": {},
+    "changePassword": "Đổi mật khẩu",
+    "@changePassword": {},
+    "channelName": "Tên kênh",
+    "@channelName": {},
+    "channels": "Các kênh",
+    "@channels": {},
+    "chechen": "Chechen",
+    "@chechen": {},
+    "chinese": "Trung Quốc",
+    "@chinese": {},
+    "chineseSignLanguage": "Ngôn ngữ ký hiệu Trung Quốc",
+    "@chineseSignLanguage": {},
+    "chooseFromGallery": "Chọn từ bộ sưu tập",
+    "@chooseFromGallery": {},
+    "chuvash": "Chuvash",
+    "@chuvash": {},
+    "close": "Đóng",
+    "@close": {},
+    "closeVideo": "Đóng video",
+    "@closeVideo": {},
+    "comedy": "Hài hước",
+    "@comedy": {},
+    "comment": "Bình luận",
+    "@comment": {},
+    "comments": "Bình luận",
+    "@comments": {},
+    "confirm": "Xác nhận",
+    "@confirm": {},
+    "confirmation": "Xác nhận",
+    "@confirmation": {},
+    "confirmNewPassword": "Nhập lại mật khẩu mới",
+    "@confirmNewPassword": {},
+    "connect": "Kết nối",
+    "@connect": {},
+    "connectedAccountDescriptionAppbarDialog": "Bạn muốn đăng ký kênh? Truy cập lịch sử xem từ máy tính? Hãy tạo tài khoản trên máy chủ PeerTube mà bạn thích!",
+    "@connectedAccountDescriptionAppbarDialog": {},
+    "connectionSettings": "Cài đặt kết nối",
+    "@connectionSettings": {},
+    "content": "Nội dung",
+    "@content": {},
+    "contentLanguages": "Ngôn ngữ nội dung",
+    "@contentLanguages": {},
+    "contentLanguagesDescription": "Chỉ hiện những video với ngôn ngữ/phụ đề sau",
+    "@contentLanguagesDescription": {},
+    "contentSettings": "Cài đặt nội dung",
+    "@contentSettings": {},
+    "copyright": "Bản quyền",
+    "@copyright": {},
+    "copyrightDescription": "Vi phạm bản quyền hoặc luật pháp ở khu vực mà máy chủ phải tuân thủ.",
+    "@copyrightDescription": {},
+    "cornish": "Cornish",
+    "@cornish": {},
+    "corsican": "Corsica",
+    "@corsican": {},
+    "createAPlaylist": "Tạo một danh sách phát",
+    "@createAPlaylist": {},
+    "cree": "Cree",
+    "@cree": {},
+    "croatian": "Croatia",
+    "@croatian": {},
+    "currentLives": "Phát trực tiếp gần đây",
+    "@currentLives": {},
+    "currentPassword": "Mật khẩu hiện tại",
+    "@currentPassword": {},
+    "czech": "Czech",
+    "@czech": {},
+    "czechSignLanguage": "Ngôn ngữ ký hiệu Czech",
+    "@czechSignLanguage": {},
+    "danish": "Đan Mạch",
+    "@danish": {},
+    "danishSignLanguage": "Ngôn ngữ ký hiệu Đan Mạch",
+    "@danishSignLanguage": {},
+    "darkTheme": "Tối",
+    "@darkTheme": {},
+    "daysAgo": "{number} ngày trước",
+    "@daysAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "defaultPath": "Đường dẫn mặc định",
+    "@defaultPath": {},
+    "defineMyInterests": "Xác định sở thích của bạn",
+    "@defineMyInterests": {},
+    "delete": "Xóa",
+    "@delete": {},
+    "deleteAccount": "Xóa tài khoản",
+    "@deleteAccount": {},
+    "deleteAll": "Xóa tất cả?",
+    "@deleteAll": {},
+    "deleteAllConfirmation": "Bạn có chắc muốn xóa tất cả phần tử không?",
+    "@deleteAllConfirmation": {},
+    "deleted": "Đã xóa",
+    "@deleted": {},
+    "deleteElement": "Xóa {elementName}?",
+    "@deleteElement": {
+        "placeholders": {
+            "elementName": {
+                "type": "String"
+            }
+        }
+    },
+    "deleteElementConfirmation": "Bạn có chắc muốn xóa phần tử này không?",
+    "@deleteElementConfirmation": {},
+    "deleteFromDownloads": "Xóa khỏi nội dung tải xuống",
+    "@deleteFromDownloads": {},
+    "deleteFromHistory": "Xóa khỏi lịch sử xem",
+    "@deleteFromHistory": {},
+    "deletePlaylist": "Xóa danh sách phát",
+    "@deletePlaylist": {},
+    "deletePlaylistConfirmation": "Bạn có chắc muốn xóa danh sách phát này không?",
+    "@deletePlaylistConfirmation": {},
+    "deleteThisAccount": "Xóa tài khoản này",
+    "@deleteThisAccount": {},
+    "description": "Mô tả",
+    "@description": {},
+    "descriptionIsRequired": "Bắt buộc có mô tả",
+    "@descriptionIsRequired": {},
+    "deselectAll": "Bỏ chọn tất cả",
+    "@deselectAll": {},
+    "dhivehi": "Dhivehi",
+    "@dhivehi": {},
+    "disableClosedCaptions": "Tắt phụ đề ẩn",
+    "@disableClosedCaptions": {},
+    "discoverContent": "Khám phá nội dung",
+    "@discoverContent": {},
+    "discoverPlatforms": "khám phá các máy chủ",
+    "@discoverPlatforms": {},
+    "display": "Hiển thị",
+    "@display": {},
+    "displayName": "Tên hiển thị",
+    "@displayName": {},
+    "displayOnly": "Chỉ hiện:",
+    "@displayOnly": {},
+    "done": "Xong",
+    "@done": {},
+    "downloadFailed": "Tải xuống không thành công",
+    "@downloadFailed": {},
+    "downloadHasCompletedSuccessfully": "Tải xuống \"{videoName}\" hoàn tất.",
+    "@downloadHasCompletedSuccessfully": {
+        "placeholders": {
+            "videoName": {
+                "type": "String"
+            }
+        }
+    },
+    "downloading": "Đang tải...",
+    "@downloading": {},
+    "downloadingWithProgress": "Đang tải... {progress}%",
+    "@downloadingWithProgress": {
+        "placeholders": {
+            "progress": {
+                "type": "String"
+            }
+        }
+    },
+    "downloadIsNotEnabledForThisVideo": "Video này không cho phép tải xuống.",
+    "@downloadIsNotEnabledForThisVideo": {},
+    "downloadPath": "Đường dẫn tải xuống",
+    "@downloadPath": {},
+    "downloads": "Tải xuống",
+    "@downloads": {},
+    "downloadSettings": "Cài đặt tải xuống",
+    "@downloadSettings": {},
+    "downloadTheVideo": "Tải xuống video",
+    "@downloadTheVideo": {},
+    "doYouReallyWantToDeleteThisComment": "Bạn có chắc muốn xóa bình luận này không?",
+    "@doYouReallyWantToDeleteThisComment": {},
+    "duration": "Thời lượng",
+    "@duration": {},
+    "dutch": "Hà Lan",
+    "@dutch": {},
+    "dzongkha": "Dzongkha",
+    "@dzongkha": {},
+    "edit": "Sửa",
+    "@edit": {},
+    "education": "Giáo dục",
+    "@education": {},
+    "email": "Email",
+    "@email": {},
+    "emailIsAwaitingEmailVerification": "{email} đang chờ được xác minh",
+    "@emailIsAwaitingEmailVerification": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "emailUpdatedSuccessfully": "Email đã được cập nhật thành công: Vui lòng kiểm tra email của bạn để xác minh email mới.",
+    "@emailUpdatedSuccessfully": {},
+    "enableClosedCaptions": "Bật phụ đề ẩn",
+    "@enableClosedCaptions": {},
+    "endOfPlaylist": "Hết danh sách phát",
+    "@endOfPlaylist": {},
+    "english": "Tiếng Anh",
+    "@english": {},
+    "enterADescriptionAboutYourself": "Mô tả về bản thân bạn",
+    "@enterADescriptionAboutYourself": {},
+    "enterAUrl": "Nhập host hoặc URL (vd: peertube.example.com hoặc https://peertube.example.com)",
+    "@enterAUrl": {},
+    "enterFullScreen": "Vào toàn màn hình",
+    "@enterFullScreen": {},
+    "entertainment": "Giải trí",
+    "@entertainment": {},
+    "enterYourCurrentPassword": "Nhập mật khẩu hiện tại",
+    "@enterYourCurrentPassword": {},
+    "enterYourDisplayName": "Nhập tên hiển thị của bạn",
+    "@enterYourDisplayName": {},
+    "enterYourNewEmail": "Nhập email của bạn",
+    "@enterYourNewEmail": {},
+    "enterYourNewPassword": "Nhập mật khẩu mới",
+    "@enterYourNewPassword": {},
+    "entitynameFederatedFromThisPlatform": "{entityname} được liên hợp từ máy chủ này:",
+    "@entitynameFederatedFromThisPlatform": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            }
+        }
+    },
+    "error": "Lỗi",
+    "@error": {
+        "placeholders": {
+            "errorContent": {
+                "type": "String"
+            }
+        }
+    },
+    "errorCommentNotPublished": "Lỗi. Bình luận chưa được đăng: {error}",
+    "@errorCommentNotPublished": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "errorCommentNotRemoved": "Lỗi. Bình luận chưa được gỡ: {error}",
+    "@errorCommentNotRemoved": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "errorWhileLoadingPlaylist": "Lỗi khi tải danh sách phát.",
+    "@errorWhileLoadingPlaylist": {},
+    "errorWord": "Lỗi",
+    "@errorWord": {},
+    "esperanto": "Quốc tế ngữ",
+    "@esperanto": {},
+    "estonian": "Estonia",
+    "@estonian": {},
+    "ewe": "Ewe",
+    "@ewe": {},
+    "exitFullScreen": "Thoát khỏi toàn màn hình",
+    "@exitFullScreen": {},
+    "explore": "Khám phá",
+    "@explore": {},
+    "explorePeertube": "Khám phá PeerTube",
+    "@explorePeertube": {},
+    "failedToCaptureImage": "Không chụp được ảnh: {error}",
+    "@failedToCaptureImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToPickImage": "Không chọn được ảnh: {error}",
+    "@failedToPickImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToSubscribe": "Không đăng ký được. Vui lòng thử lại.",
+    "@failedToSubscribe": {},
+    "failedToUnsubscribe": "Không thể hủy đăng ký. Vui lòng thử lại.",
+    "@failedToUnsubscribe": {},
+    "failedToUpdateAutoPlayVideoSetting": "Không cập nhật được cài đặt phát video tự động",
+    "@failedToUpdateAutoPlayVideoSetting": {},
+    "failedToUploadAvatar": "Không thể tải lên ảnh đại diện: {error}",
+    "@failedToUploadAvatar": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "faroese": "Faroese",
+    "@faroese": {},
+    "favoriteAccount": "Tài khoản ưa thích",
+    "@favoriteAccount": {},
+    "favoriteAccountDescription": "Tài khoản ưa thích là tài khoản được mở theo mặc định khi bạn mở ứng dụng.",
+    "@favoriteAccountDescription": {},
+    "featuresFoundOnThisPlatform": "Những tính năng trên máy chủ này",
+    "@featuresFoundOnThisPlatform": {},
+    "federationInformationDescription": "{entityname} này được liên hợp từ máy chủ khác ({instanceName1} trong mạng lưới PeerTube. Nội dung của nó được chia sẻ trên các máy chủ liên hợp, làm cho nó có thể truy cập được trên máy chủ {instanceName2} hiện tại, trong khi vẫn tôn trọng các nguyên tắc phi tập trung.",
+    "@federationInformationDescription": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            },
+            "instanceName1": {
+                "type": "String"
+            },
+            "instanceName2": {
+                "type": "String"
+            }
+        }
+    },
+    "federationInformationTitle": "Thông tin liên hợp",
+    "@federationInformationTitle": {},
+    "fewestLikes": "Ít lượt thích nhất",
+    "@fewestLikes": {},
+    "fewestViews": "Ít lượt xem nhất",
+    "@fewestViews": {},
+    "fieldRequired": "Bắt buộc",
+    "@fieldRequired": {},
+    "fijian": "Fijian",
+    "@fijian": {},
+    "fileIsTooLarge": "File quá lớn: tối đa {size} KB",
+    "@fileIsTooLarge": {
+        "placeholders": {
+            "size": {
+                "type": "double",
+                "format": "compact"
+            }
+        }
+    },
+    "films": "Phim",
+    "@films": {},
+    "filterByMyInterests": "Lọc theo \"sở thích\"",
+    "@filterByMyInterests": {},
+    "filterByMyInterestsWithCount": "Lọc theo sở thích ({count})",
+    "@filterByMyInterestsWithCount": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "findNewVideos": "Tìm những video mới",
+    "@findNewVideos": {},
+    "finnish": "Phần Lan",
+    "@finnish": {},
+    "finnishSignLanguage": "Ngôn ngữ ký hiệu Phần Lan",
+    "@finnishSignLanguage": {},
+    "food": "Ẩm thực",
+    "@food": {},
+    "forgotMyPassword": "Tôi quên mật khẩu",
+    "@forgotMyPassword": {},
+    "forgotYourPassword": "Quên mật khẩu",
+    "@forgotYourPassword": {},
+    "forgotYourPasswordDescription": "Nhập email của bạn để chúng tôi gửi một liên kết đặt lại mật khẩu.",
+    "@forgotYourPasswordDescription": {},
+    "french": "Pháp",
+    "@french": {},
+    "frenchSignLanguage": "Ngôn ngữ ký hiệu Pháp",
+    "@frenchSignLanguage": {},
+    "fulah": "Fulah",
+    "@fulah": {},
+    "galician": "Galicia",
+    "@galician": {},
+    "gaming": "Game",
+    "@gaming": {},
+    "ganda": "Ganda",
+    "@ganda": {},
+    "georgian": "Georgia",
+    "@georgian": {},
+    "german": "Đức",
+    "@german": {},
+    "germanSignLanguage": "Ngôn ngữ ký hiệu Đức",
+    "@germanSignLanguage": {},
+    "giveMyOpinion": "Phản hồi về ứng dụng",
+    "@giveMyOpinion": {},
+    "goToThisPlatform": "Đến máy chủ này",
+    "@goToThisPlatform": {},
+    "greek": "Hi Lạp",
+    "@greek": {},
+    "guadeloupeanCreoleFrench": "Guadeloupe",
+    "@guadeloupeanCreoleFrench": {},
+    "guarani": "Guarani",
+    "@guarani": {},
+    "gujarati": "Gujarati",
+    "@gujarati": {},
+    "h1080p": "1080p",
+    "@h1080p": {},
+    "h1440p": "1440p",
+    "@h1440p": {},
+    "h144p": "144p",
+    "@h144p": {},
+    "h240p": "240p",
+    "@h240p": {},
+    "h360p": "360p",
+    "@h360p": {},
+    "h480p": "480p",
+    "@h480p": {},
+    "h4k": "4k",
+    "@h4k": {},
+    "h720p": "720p",
+    "@h720p": {},
+    "haitian": "Haiti",
+    "@haitian": {},
+    "hatefulOrAbusive": "Căm thù hoặc bắt nạt",
+    "@hatefulOrAbusive": {},
+    "hatefulOrAbusiveDescription": "Chứa ngôn ngữ hoặc hình ảnh bắt nạt, phân biệt chủng tộc hoặc phân biệt giới tính.",
+    "@hatefulOrAbusiveDescription": {},
+    "hausa": "Hausa",
+    "@hausa": {},
+    "hebrew": "Do Thái",
+    "@hebrew": {},
+    "helperTextLogin": "Hoặc địa chỉ email. Ví dụ: mail@exemple.fr",
+    "@helperTextLogin": {},
+    "herero": "Herero",
+    "@herero": {},
+    "hide": "Ẩn",
+    "@hide": {},
+    "hidePassword": "Ẩn mật khẩu",
+    "@hidePassword": {},
+    "hindi": "Hindi",
+    "@hindi": {},
+    "hiriMotu": "Hiri Motu",
+    "@hiriMotu": {},
+    "history": "Lịch sử xem",
+    "@history": {},
+    "hottest": "Nóng nhất",
+    "@hottest": {},
+    "hoursAgo": "{number} giờ trước",
+    "@hoursAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "howTo": "Thủ thuật",
+    "@howTo": {},
+    "hungarian": "Hungary",
+    "@hungarian": {},
+    "icelandic": "Iceland",
+    "@icelandic": {},
+    "igbo": "Igbo",
+    "@igbo": {},
+    "iKnowWhereToGo": "Tôi đã biết dùng",
+    "@iKnowWhereToGo": {},
+    "illustrationOfDifferentPeertubePlatforms": "Minh họa các máy chủ peertube khác nhau",
+    "@illustrationOfDifferentPeertubePlatforms": {},
+    "incorrectUsernameOrPassword": "Sai tên hoặc mật khẩu.",
+    "@incorrectUsernameOrPassword": {},
+    "indexUsedToDisplayTheListOfPeertubePlatforms": "Chỉ mục được sử dụng để hiện danh sách các máy chủ PeerTube.",
+    "@indexUsedToDisplayTheListOfPeertubePlatforms": {},
+    "indonesian": "Indonesia",
+    "@indonesian": {},
+    "infiniteScrollingDescription1": "Một số ứng dụng sử dụng tính năng cuộn vô hạn để giữ bạn ở trên màn hình lâu hơn. ",
+    "@infiniteScrollingDescription1": {},
+    "infiniteScrollingDescription2": "Chúng tôi đã thay thế \"khuôn mẫu tối\" (“giao diện quỷ quyệt”) này bằng phân trang rõ ràng. Điều này giúp số lượng video đã hiển thị rõ ràng hơn. Nó giúp bạn ngừng sử dụng ứng dụng nếu bạn muốn làm việc khác.",
+    "@infiniteScrollingDescription2": {},
+    "infiniteScrollingTitle": "PeerTube tôn trọng sự chú ý của bạn",
+    "@infiniteScrollingTitle": {},
+    "inuktitut": "Inuktitut",
+    "@inuktitut": {},
+    "inupiaq": "Inupiaq",
+    "@inupiaq": {},
+    "irish": "Irish",
+    "@irish": {},
+    "italian": "Ý",
+    "@italian": {},
+    "japanese": "Nhật Bản",
+    "@japanese": {},
+    "japaneseSignLanguage": "Ngôn ngữ ký hiệu Nhật Bản",
+    "@japaneseSignLanguage": {},
+    "javanese": "Javanese",
+    "@javanese": {},
+    "justNow": "vừa xong",
+    "@justNow": {},
+    "kabyle": "Kabyle",
+    "@kabyle": {},
+    "kalaallisut": "Kalaallisut",
+    "@kalaallisut": {},
+    "kannada": "Kannada",
+    "@kannada": {},
+    "kanuri": "Kanuri",
+    "@kanuri": {},
+    "kashmiri": "Kashmiri",
+    "@kashmiri": {},
+    "kazakh": "Kazakh",
+    "@kazakh": {},
+    "keepControlOverYourVideos": "Kiểm soát video của bạn",
+    "@keepControlOverYourVideos": {},
+    "khmer": "Khmer",
+    "@khmer": {},
+    "kids": "Thiếu nhi",
+    "@kids": {},
+    "kikuyu": "Kikuyu",
+    "@kikuyu": {},
+    "kinyarwanda": "Kinyarwanda",
+    "@kinyarwanda": {},
+    "kirghiz": "Kirghiz",
+    "@kirghiz": {},
+    "klingon": "Klingon",
+    "@klingon": {},
+    "komi": "Komi",
+    "@komi": {},
+    "kongo": "Kongo",
+    "@kongo": {},
+    "korean": "Hàn Quốc",
+    "@korean": {},
+    "kotava": "Kotava",
+    "@kotava": {},
+    "kuanyama": "Kuanyama",
+    "@kuanyama": {},
+    "kurdish": "Kurd",
+    "@kurdish": {},
+    "language": "Tiếng Anh",
+    "@language": {},
+    "languageOfTheApp": "Ngôn ngữ ứng dụng",
+    "@languageOfTheApp": {},
+    "languagesSettings": "Cài đặt ngôn ngữ",
+    "@languagesSettings": {},
+    "lao": "Lào",
+    "@lao": {},
+    "latin": "Latin",
+    "@latin": {},
+    "latvian": "Latvian",
+    "@latvian": {},
+    "leastRecent": "Ít gần đây nhất",
+    "@leastRecent": {},
+    "leastRelevant": "Ít liên quan nhất",
+    "@leastRelevant": {},
+    "library": "Thư viện",
+    "@library": {},
+    "lightTheme": "Sáng",
+    "@lightTheme": {},
+    "limburgan": "Limburgan",
+    "@limburgan": {},
+    "lingala": "Lingala",
+    "@lingala": {},
+    "linkedToAccountAccountName": "Đã liên kết với tài khoản: {accountName}",
+    "@linkedToAccountAccountName": {
+        "placeholders": {
+            "accountName": {
+                "type": "String"
+            }
+        }
+    },
+    "linkedToThePlatform": "Đã liên kết máy chủ {platformHost}",
+    "@linkedToThePlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "linkedToThisDevice": "Đã liên kết với thiết bị này",
+    "@linkedToThisDevice": {},
+    "lithuanian": "Lithuanian",
+    "@lithuanian": {},
+    "live": "Trực tiếp",
+    "@live": {},
+    "liveVideos": "Video trực tiếp",
+    "@liveVideos": {},
+    "localAccount": "Tài khoản thiết bị",
+    "@localAccount": {},
+    "localAccountDescription": "Theo mặc định, một tài khoản thiết bị sẽ được tạo cho bạn, chỉ lưu trữ dữ liệu trên điện thoại của bạn. Tài khoản này cho phép bạn khám phá nội dung và truy cập các tính năng như lịch sử xem và danh sách phát Xem sau.",
+    "@localAccountDescription": {},
+    "localAccountShortDescription": "Tài khoản thiết bị của bạn cho phép bạn quản lý lịch sử xem và danh sách phát \"xem sau\" trên điện thoại.",
+    "@localAccountShortDescription": {},
+    "localVideos": "Video máy chủ này",
+    "@localVideos": {},
+    "login": "Đăng nhập",
+    "@login": {},
+    "loginFailedPleaseCheckYourCredentialsAndTryAgain": "Đăng nhập không thành công. Vui lòng kiểm tra thông tin đăng nhập và thử lại.",
+    "@loginFailedPleaseCheckYourCredentialsAndTryAgain": {},
+    "loginInProgress": "Đang đăng nhập...",
+    "@loginInProgress": {},
+    "loginToPlatformName": "Đăng nhập {platformName}",
+    "@loginToPlatformName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "logOut": "Đăng xuất",
+    "@logOut": {},
+    "lojban": "Lojban",
+    "@lojban": {},
+    "longestDuration": "Thời lượng dài nhất",
+    "@longestDuration": {},
+    "lubaKatanga": "Luba-Katanga",
+    "@lubaKatanga": {},
+    "luxembourgish": "Luxembourg",
+    "@luxembourgish": {},
+    "macedonian": "Macedonian",
+    "@macedonian": {},
+    "malagasy": "Malagasy",
+    "@malagasy": {},
+    "malayalam": "Malaysia",
+    "@malayalam": {},
+    "malaymacrolanguage": "Malaysia (phổ thông)",
+    "@malaymacrolanguage": {},
+    "maltese": "Maltese",
+    "@maltese": {},
+    "manageAccounts": "Quản lý tài khoản",
+    "@manageAccounts": {},
+    "manageTwoFactorAuthentication": "Quản lý xác thực hai bước",
+    "@manageTwoFactorAuthentication": {},
+    "manx": "Manx",
+    "@manx": {},
+    "maori": "Maori",
+    "@maori": {},
+    "marathi": "Marathi",
+    "@marathi": {},
+    "marshallese": "Marshallese",
+    "@marshallese": {},
+    "mfaToken": "Token xác thực hai bước",
+    "@mfaToken": {},
+    "mfaTokenDescription": "Nhập mã xác thực hai bước được tạo bởi ứng dụng điện thoại của bạn",
+    "@mfaTokenDescription": {},
+    "minAgo": "{number} phút trước",
+    "@minAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "mongolian": "Mông Cổ",
+    "@mongolian": {},
+    "monthsAgo": "{number} tháng trước",
+    "@monthsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "moreFilters": "Lọc nhiều hơn",
+    "@moreFilters": {},
+    "mostLikes": "Được thích nhiều nhất",
+    "@mostLikes": {},
+    "mostRecent": "Gần đây nhất",
+    "@mostRecent": {},
+    "mostViews": "Được xem nhiều nhất",
+    "@mostViews": {},
+    "music": "Nhạc",
+    "@music": {},
+    "myAccount": "Tài khoản của tôi",
+    "@myAccount": {},
+    "myAccounts": "Tài khoản của tôi",
+    "@myAccounts": {},
+    "myInterests": "Sở thích của tôi",
+    "@myInterests": {},
+    "myOtherPlatforms": "Những máy chủ khác của tôi",
+    "@myOtherPlatforms": {},
+    "myPlatforms": "Những máy chủ của tôi",
+    "@myPlatforms": {},
+    "myPlaylists": "Danh sách phát của tôi",
+    "@myPlaylists": {},
+    "mySubscriptions": "Kênh đăng ký của tôi",
+    "@mySubscriptions": {},
+    "name": "Tên",
+    "@name": {},
+    "nameAZ": "Tên (A-Z)",
+    "@nameAZ": {},
+    "nameZA": "Tên (Z-A)",
+    "@nameZA": {},
+    "nauru": "Nauru",
+    "@nauru": {},
+    "navajo": "Navajo",
+    "@navajo": {},
+    "navigateToAccount": "Chuyển đến tài khoản",
+    "@navigateToAccount": {},
+    "navigateToChannel": "Chuyển đến kênh",
+    "@navigateToChannel": {},
+    "ndonga": "Ndonga",
+    "@ndonga": {},
+    "nepalimacrolanguage": "Nepal (phổ thông)",
+    "@nepalimacrolanguage": {},
+    "newEmail": "Email mới",
+    "@newEmail": {},
+    "newest": "Mới nhất",
+    "@newest": {},
+    "newPassword": "Mật khẩu mới",
+    "@newPassword": {},
+    "newPasswordsDoNotCorrespond": "Mật khẩu mới và mật khẩu lặp lại không khớp.",
+    "@newPasswordsDoNotCorrespond": {},
+    "newPlaylist": "Danh sách phát mới",
+    "@newPlaylist": {},
+    "newsPolitics": "Tin tức & Chính trị",
+    "@newsPolitics": {},
+    "next": "Tiếp",
+    "@next": {},
+    "nextInPlaylist": "Tiếp theo: {element}",
+    "@nextInPlaylist": {
+        "placeholders": {
+            "element": {
+                "type": "String"
+            }
+        }
+    },
+    "noComments": "Chưa có bình luận.",
+    "@noComments": {},
+    "noDataAvailable": "Chưa có dữ liệu.",
+    "@noDataAvailable": {},
+    "noFileFound": "Không tìm thấy file",
+    "@noFileFound": {},
+    "noInterestsDescription": "Vui lòng chọn ít nhất một sở thích trong phần cài đặt.",
+    "@noInterestsDescription": {},
+    "noInterestsTitle": "Chưa đặt sở thích nào",
+    "@noInterestsTitle": {},
+    "noInternetConnection": "Không có internet",
+    "@noInternetConnection": {},
+    "nolinguisticcontent": "Nội dung không lời",
+    "@nolinguisticcontent": {},
+    "noneChannel": "Không có",
+    "@noneChannel": {},
+    "noPlatformsFound": "Không tìm thấy máy chủ",
+    "@noPlatformsFound": {},
+    "noResult": "Không tìm thấy.",
+    "@noResult": {},
+    "normal": "Bình thường",
+    "@normal": {},
+    "northernSami": "Bắc Sami",
+    "@northernSami": {},
+    "northNdebele": "Bắc Ndebele",
+    "@northNdebele": {},
+    "norwegian": "Na Uy",
+    "@norwegian": {},
+    "norwegianBokmal": "Norwegian Bokmål",
+    "@norwegianBokmal": {},
+    "norwegianNynorsk": "Norwegian Nynorsk",
+    "@norwegianNynorsk": {},
+    "notNow": "Không phải lúc này",
+    "@notNow": {},
+    "noUserFound": "Không tìm thấy người dùng",
+    "@noUserFound": {},
+    "noVideoSelected": "Chưa chọn video nào",
+    "@noVideoSelected": {},
+    "noVideosInHistoryYet": "Chưa có video nào trong lịch sử xem",
+    "@noVideosInHistoryYet": {},
+    "noVideosInWatchLaterPlaylist": "Chưa có video nào trong danh sách phát Xem Sau",
+    "@noVideosInWatchLaterPlaylist": {},
+    "nyanja": "Nyanja",
+    "@nyanja": {},
+    "occitan": "Occitan",
+    "@occitan": {},
+    "off": "Tắt",
+    "@off": {},
+    "ojibwa": "Ojibwa",
+    "@ojibwa": {},
+    "oldest": "Cũ nhất",
+    "@oldest": {},
+    "onDate": "Vào {date}",
+    "@onDate": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
+    "oneDayAgo": "1 ngày trước",
+    "@oneDayAgo": {},
+    "oneHourAgo": "1 giờ trước",
+    "@oneHourAgo": {},
+    "oneMonthAgo": "1 tháng trước",
+    "@oneMonthAgo": {},
+    "onePlaylist": "1 danh sách phát",
+    "@onePlaylist": {},
+    "oneReply": "1 trả lời",
+    "@oneReply": {},
+    "oneWeekAgo": "1 tuần trước",
+    "@oneWeekAgo": {},
+    "oneYearAgo": "1 năm trước",
+    "@oneYearAgo": {},
+    "onHostPlatform": "Trên máy chủ {platformHost}",
+    "@onHostPlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "onlineVideos": "Video trực tuyến",
+    "@onlineVideos": {},
+    "onlyHttpsUrls": "Chỉ cho phép URL HTTPS.",
+    "@onlyHttpsUrls": {},
+    "onThePlatform": "Trên máy chủ {instanceName}",
+    "@onThePlatform": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "oriyamacrolanguage": "Oriya (phổ thông)",
+    "@oriyamacrolanguage": {},
+    "oromo": "Oromo",
+    "@oromo": {},
+    "orSignInWith": "Hoặc đăng nhập bằng",
+    "@orSignInWith": {},
+    "ossetian": "Ossetian",
+    "@ossetian": {},
+    "pakistanSignLanguage": "Ngôn ngữ ký hiệu Pakistan",
+    "@pakistanSignLanguage": {},
+    "panjabi": "Panjabi",
+    "@panjabi": {},
+    "password": "Mật khẩu",
+    "@password": {},
+    "passwordUpdatedSuccessfully": "Mật khẩu đã được cập nhật thành công",
+    "@passwordUpdatedSuccessfully": {},
+    "pauseVideo": "Dừng video",
+    "@pauseVideo": {},
+    "peertubeOnBoardingDescription": "Với PeerTube, bạn chọn sự độc lập với các tập đoàn công nghệ! Hơn 1.700 máy chủ video độc lập đang chờ bạn.",
+    "@peertubeOnBoardingDescription": {},
+    "peertubePlatforms": "Máy chủ PeerTube",
+    "@peertubePlatforms": {},
+    "people": "Con người",
+    "@people": {},
+    "peopleCanFindYouUsingUsername": "Mọi người có thể tìm bạn bằng @{username}@{host}",
+    "@peopleCanFindYouUsingUsername": {
+        "placeholders": {
+            "username": {
+                "type": "String"
+            },
+            "host": {
+                "type": "String"
+            }
+        }
+    },
+    "persian": "Ba Tư",
+    "@persian": {},
+    "phoneSettings": "Cài đặt điện thoại",
+    "@phoneSettings": {},
+    "pin": "Ghim",
+    "@pin": {},
+    "plateformsHistory": "Lịch sử máy chủ",
+    "@plateformsHistory": {},
+    "platformBanner": "Banner máy chủ",
+    "@platformBanner": {},
+    "platformDeletionConfirmation": "Bạn có chắc muốn gỡ {instanceName} khỏi danh sách các máy chủ của bạn? Để truy cập lại, bạn sẽ phải tìm thủ công thông qua ứng dụng.",
+    "@platformDeletionConfirmation": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformDoesNotAllowRemoteContent": "Máy chủ của bạn không cho phép bạn xem nội dung từ các máy chủ khác.",
+    "@platformDoesNotAllowRemoteContent": {},
+    "platformHistory": "Lịch sử máy chủ",
+    "@platformHistory": {},
+    "platformIndex": "Chỉ mục máy chủ",
+    "@platformIndex": {},
+    "platformIndexHost": "Host chỉ mục máy chủ",
+    "@platformIndexHost": {},
+    "platformInstanceName": "Máy chủ {platformName}",
+    "@platformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformIsNotResponding": "Máy chủ {platformName} không phản hồi, vui lòng thử lại sau.",
+    "@platformIsNotResponding": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformKeepItInMyList": "Không, giữ nó trong danh sách của tôi",
+    "@platformKeepItInMyList": {},
+    "platformRemove": "Có, gỡ máy chủ",
+    "@platformRemove": {},
+    "platforms": "Máy chủ",
+    "@platforms": {},
+    "platformUrl": "Host máy chủ hoặc URL",
+    "@platformUrl": {},
+    "playAll": "Phát toàn bộ",
+    "@playAll": {},
+    "playbackSettings": "Cài đặt phát",
+    "@playbackSettings": {},
+    "playlists": "Danh sách phát",
+    "@playlists": {},
+    "playlistThumbnail": "Ảnh cho danh sách phát",
+    "@playlistThumbnail": {},
+    "playVideo": "Phát video",
+    "@playVideo": {},
+    "pleaseChooseAPlatform": "Vui lòng chọn một máy chủ để truy cập trang chủ của nó.",
+    "@pleaseChooseAPlatform": {},
+    "pleaseContactYourPlatformAdministrator": "Vui lòng liên hệ với quản trị viên máy chủ của bạn để biết thêm thông tin về các tùy chọn có sẵn.",
+    "@pleaseContactYourPlatformAdministrator": {},
+    "pleaseDescribeTheIssue": "Vui lòng mô tả vấn đề...",
+    "@pleaseDescribeTheIssue": {},
+    "pleaseEnterAUrl": "Vui lòng nhập một URL hoặc host",
+    "@pleaseEnterAUrl": {},
+    "pleaseEnterYourPassword": "Vui lòng nhập mật khẩu.",
+    "@pleaseEnterYourPassword": {},
+    "pleaseEnterYourUsername": "Vui lòng nhập tên người dùng.",
+    "@pleaseEnterYourUsername": {},
+    "polish": "Ba Lan",
+    "@polish": {},
+    "portugueseBrazilian": "Bồ Đào Nha (Brazil)",
+    "@portugueseBrazilian": {},
+    "portuguesePortugal": "Bồ Đào Nha (Bồ Đào Nha)",
+    "@portuguesePortugal": {},
+    "presentation": "Tổng quan",
+    "@presentation": {},
+    "privacy": "Riêng tư",
+    "@privacy": {},
+    "privacyBreachOrDoxxing": "Xâm phạm đời tư hoặc quấy rối",
+    "@privacyBreachOrDoxxing": {},
+    "privacyBreachOrDoxxingDescription": "Chứa thông tin cá nhân có thể được sử dụng để theo dõi, xác định, liên hệ hoặc mạo danh ai đó (ví dụ: tên, địa chỉ, số điện thoại, email hoặc chi tiết thẻ tín dụng).",
+    "@privacyBreachOrDoxxingDescription": {},
+    "private": "Riêng tư",
+    "@private": {},
+    "profileSettings": "Cài đặt hồ sơ",
+    "@profileSettings": {},
+    "public": "Công khai",
+    "@public": {},
+    "pushto": "Pushto",
+    "@pushto": {},
+    "quechua": "Quechua",
+    "@quechua": {},
+    "recentlyAdded": "Đã thêm gần đây",
+    "@recentlyAdded": {},
+    "redirection": "Đang truy cập máy chủ {platformName}",
+    "@redirection": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "redirectionPlatform": "Bạn sẽ truy cập trang {platformName} và thoát khỏi Khám phá.",
+    "@redirectionPlatform": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "reEnterYourNewPassword": "Nhập lại mật khẩu mới",
+    "@reEnterYourNewPassword": {},
+    "refreshList": "Làm mới danh sách",
+    "@refreshList": {},
+    "relevance": "Liên quan",
+    "@relevance": {},
+    "removeInstanceDialog": "Bạn có chắc muốn gỡ {instanceName} khỏi danh sách máy chủ của bạn? Nó vẫn sẽ xuất hiện trong lịch sử của bạn.",
+    "@removeInstanceDialog": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "removeInstanceDialogCancel": "Hủy và quay lại danh sách của tôi",
+    "@removeInstanceDialogCancel": {},
+    "removeInstanceDialogConfirm": "Có, gỡ máy chủ",
+    "@removeInstanceDialogConfirm": {},
+    "removeInstanceDialogHeader": "Xác nhận",
+    "@removeInstanceDialogHeader": {},
+    "report": "Báo cáo",
+    "@report": {},
+    "reportAComment": "Báo cáo một bình luận",
+    "@reportAComment": {},
+    "reportAnAccount": "Báo cáo một tài khoản",
+    "@reportAnAccount": {},
+    "reportAVideo": "Báo cáo một video",
+    "@reportAVideo": {},
+    "reportBug": "Báo lỗi",
+    "@reportBug": {},
+    "reportVideo": "Báo cáo video \"{videoName}\"",
+    "@reportVideo": {
+        "placeholders": {
+            "videoName": {
+                "type": "String"
+            }
+        }
+    },
+    "reset": "Đặt lại",
+    "@reset": {},
+    "resetFilters": "Đặt lại bộ lọc",
+    "@resetFilters": {},
+    "returnToHome": "Trở về Trang chủ",
+    "@returnToHome": {},
+    "romanian": "Romanian",
+    "@romanian": {},
+    "romansh": "Romansh",
+    "@romansh": {},
+    "rundi": "Rundi",
+    "@rundi": {},
+    "runningPlatform": "Máy chủ đang chạy",
+    "@runningPlatform": {},
+    "russian": "Nga",
+    "@russian": {},
+    "russianSignLanguage": "Ngôn ngữ ký hiệu Nga",
+    "@russianSignLanguage": {},
+    "samoan": "Samoan",
+    "@samoan": {},
+    "sango": "Sango",
+    "@sango": {},
+    "sardinian": "Sardinian",
+    "@sardinian": {},
+    "saudiArabianSignLanguage": "Ngôn ngữ ký hiệu Ả Rập",
+    "@saudiArabianSignLanguage": {},
+    "saveProfile": "Lưu hồ sơ",
+    "@saveProfile": {},
+    "saveToPlaylist": "Lưu vào danh sách phát",
+    "@saveToPlaylist": {},
+    "saveVideoTo": "Lưu video thành...",
+    "@saveVideoTo": {},
+    "saveVideoToPlaylistDisplayname": "Lưu video vào {playlistDisplayname}",
+    "@saveVideoToPlaylistDisplayname": {
+        "placeholders": {
+            "playlistDisplayname": {
+                "type": "String"
+            }
+        }
+    },
+    "scienceTechnology": "Khoa học & Công nghệ",
+    "@scienceTechnology": {},
+    "scottishGaelic": "Scottish Gaelic",
+    "@scottishGaelic": {},
+    "search": "Tìm kiếm",
+    "@search": {},
+    "searchForAnotherPlatform": "Tìm một máy chủ khác",
+    "@searchForAnotherPlatform": {},
+    "searchIndex": "Chỉ mục tìm kiếm",
+    "@searchIndex": {},
+    "searchIndexHost": "Host chỉ mục tìm kiếm",
+    "@searchIndexHost": {},
+    "searchIndexUsedToDisplayVideosInTheExploreSectionOfTheLocalAccount": "Chỉ mục được sử dụng để hiện video trong mục Khám phá của tài khoản thiết bị.",
+    "@searchIndexUsedToDisplayVideosInTheExploreSectionOfTheLocalAccount": {},
+    "searchLanguage": "Tìm ngôn ngữ",
+    "@searchLanguage": {},
+    "searchPeertubeContent": "Tìm nội dung PeerTube",
+    "@searchPeertubeContent": {},
+    "searchPeertubePlatforms": "Tìm máy chủ PeerTube",
+    "@searchPeertubePlatforms": {},
+    "seeAll": "Xem\nTất cả",
+    "@seeAll": {},
+    "selectAll": "Chọn tất cả",
+    "@selectAll": {},
+    "selectContentLanguages": "Chọn ngôn ngữ nội dung",
+    "@selectContentLanguages": {},
+    "selectDownloadDirectory": "Chọn thư mục tải xuống",
+    "@selectDownloadDirectory": {},
+    "selectionOfPopularContent": "Sau đây là một số nội dung phổ biến.",
+    "@selectionOfPopularContent": {},
+    "selectLanguage": "Chọn ngôn ngữ",
+    "@selectLanguage": {},
+    "selectPlaybackSpeed": "Chọn tốc độ phát",
+    "@selectPlaybackSpeed": {},
+    "selectTheme": "Chọn chủ đề",
+    "@selectTheme": {},
+    "sentryIsNotActivatedPleaseTryAgainLater": "Sentry chưa được kích hoạt. Vui lòng thử lại sau.",
+    "@sentryIsNotActivatedPleaseTryAgainLater": {},
+    "sepiaDefeated": "Mực Sepia bị đánh bại",
+    "@sepiaDefeated": {},
+    "sepiaPeertubeMascot": "Linh vật của PeerTube, Sepia",
+    "@sepiaPeertubeMascot": {},
+    "sepiaPointing": "Linh vật của Peertube, Sepia, đang chỉ tay",
+    "@sepiaPointing": {},
+    "sepiaTheCuttlefish": "Mực Sepia",
+    "@sepiaTheCuttlefish": {},
+    "serbian": "Serbia",
+    "@serbian": {},
+    "serboCroatian": "Serbo-Croatian",
+    "@serboCroatian": {},
+    "setAsFavoriteAccount": "Đặt làm tài khoản ưa thích",
+    "@setAsFavoriteAccount": {},
+    "settings": "Cài đặt",
+    "@settings": {},
+    "setYourPreferences": "Thiết lập tùy chọn để hiển thị nội dung phù hợp với sở thích của bạn!",
+    "@setYourPreferences": {},
+    "share": "Chia sẻ",
+    "@share": {},
+    "shona": "Shona",
+    "@shona": {},
+    "shortestDuration": "Thời lượng ngắn nhất",
+    "@shortestDuration": {},
+    "show": "Hiện",
+    "@show": {},
+    "showFullHistory": "Xem tất cả lịch sử",
+    "@showFullHistory": {},
+    "showInformation": "Hiện thông tin",
+    "@showInformation": {},
+    "showLess": "Thu gọn",
+    "@showLess": {},
+    "showMeThisAgain": "Hiện lại lần sau",
+    "@showMeThisAgain": {},
+    "showMore": "Hiện thêm",
+    "@showMore": {},
+    "showMorePlatforms": "Hiện thêm các máy chủ",
+    "@showMorePlatforms": {},
+    "showMoreVideos": "Hiện thêm các video",
+    "@showMoreVideos": {},
+    "showPassword": "Hiện mật khẩu",
+    "@showPassword": {},
+    "showPlatformFeatures": "Xem tính năng máy chủ",
+    "@showPlatformFeatures": {},
+    "sichuanYi": "Lô Lô",
+    "@sichuanYi": {},
+    "similarVideos": "Những video tương tự",
+    "@similarVideos": {},
+    "simplifiedChinese": "Trung Quốc giản thể",
+    "@simplifiedChinese": {},
+    "sindhi": "Sindhi",
+    "@sindhi": {},
+    "sinhala": "Tích Lan",
+    "@sinhala": {},
+    "slovak": "Slovak",
+    "@slovak": {},
+    "slovenian": "Slovenian",
+    "@slovenian": {},
+    "somali": "Somali",
+    "@somali": {},
+    "southAfricanSignLanguage": "Ngôn ngữ ký hiệu Nam Phi",
+    "@southAfricanSignLanguage": {},
+    "southernSotho": "Nam Sotho",
+    "@southernSotho": {},
+    "southNdebele": "Nam Ndebele",
+    "@southNdebele": {},
+    "spamAdOrFalseNews": "Spam, quảng cáo hoặc tin giả",
+    "@spamAdOrFalseNews": {},
+    "spamAdOrFalseNewsDescription": "Chứa nội dung tiếp thị, thư rác, tin tức giả mạo có chủ đích hoặc hình thu nhỏ / văn bản / thẻ gây hiểu lầm. Vui lòng cung cấp các nguồn có uy tín để báo cáo các trò lừa bịp.",
+    "@spamAdOrFalseNewsDescription": {},
+    "spanishLatinAmerica": "Tây Ban Nha (Mỹ Latin)",
+    "@spanishLatinAmerica": {},
+    "spanishSpain": "Tây Ban Nha (Tây Ban Nha)",
+    "@spanishSpain": {},
+    "speed": "Tốc độ",
+    "@speed": {},
+    "sports": "Thể thao",
+    "@sports": {},
+    "startAt": "Bắt đầu từ",
+    "@startAt": {},
+    "startDownload": "Bắt đầu tải xuống",
+    "@startDownload": {},
+    "startsAt": "Bắt đầu từ {duration}",
+    "@startsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "startsAtAndStopsAt": "Bắt đầu từ {startDuration} và dừng tại {stopTime}",
+    "@startsAtAndStopsAt": {
+        "placeholders": {
+            "startDuration": {
+                "type": "String"
+            },
+            "stopTime": {
+                "type": "String"
+            }
+        }
+    },
+    "stopAt": "Dừng tại",
+    "@stopAt": {},
+    "stopsAt": "Dừng tại {duration}",
+    "@stopsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "submit": "Gửi",
+    "@submit": {},
+    "subscribe": "Đăng ký",
+    "@subscribe": {},
+    "subtitlesCc": "Phụ đề",
+    "@subtitlesCc": {},
+    "success": "Thành công",
+    "@success": {},
+    "sundanese": "Sundanese",
+    "@sundanese": {},
+    "support": "Hỗ trợ",
+    "@support": {},
+    "swahilimacrolanguage": "Swahili (phổ thông)",
+    "@swahilimacrolanguage": {},
+    "swati": "Swati",
+    "@swati": {},
+    "swedish": "Thụy Điển",
+    "@swedish": {},
+    "swedishSignLanguage": "Ngôn ngữ ký hiệu Thụy Điển",
+    "@swedishSignLanguage": {},
+    "switchToPlatformInstanceName": "Chuyển sang máy chủ {platformName}",
+    "@switchToPlatformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "switchToThisAccount": "Chuyển sang tài khoản này",
+    "@switchToThisAccount": {},
+    "systemTheme": "Hệ thống",
+    "@systemTheme": {},
+    "tagalog": "Tagalog",
+    "@tagalog": {},
+    "tags": "Thẻ",
+    "@tags": {},
+    "tahitian": "Tahitian",
+    "@tahitian": {},
+    "tajik": "Tajik",
+    "@tajik": {},
+    "takeAPhoto": "Chụp một tấm ảnh",
+    "@takeAPhoto": {},
+    "tamil": "Tamil",
+    "@tamil": {},
+    "tatar": "Tatar",
+    "@tatar": {},
+    "telugu": "Telugu",
+    "@telugu": {},
+    "thai": "Thái Lan",
+    "@thai": {},
+    "thankYouForYourReport": "Cảm ơn bạn đã báo cáo!",
+    "@thankYouForYourReport": {},
+    "theme": "Chủ đề",
+    "@theme": {},
+    "themeMode": "Chọn chủ đề của bạn",
+    "@themeMode": {},
+    "theVerificationCodeIsNotValid": "Mã xác minh không hợp lệ.",
+    "@theVerificationCodeIsNotValid": {},
+    "thisChannelDoesNotHavePlaylists": "Kênh này chưa có danh sách phát.",
+    "@thisChannelDoesNotHavePlaylists": {},
+    "thisCommentHasBeenDeleted": "Bình luận này đã bị xóa",
+    "@thisCommentHasBeenDeleted": {},
+    "thisDataIsOnlyStoredOnYourPhone": "Thông tin này chỉ được lưu trên điện thoại của bạn.",
+    "@thisDataIsOnlyStoredOnYourPhone": {},
+    "thisUrlDoesNotWork": "URL này không hoạt động: {error}",
+    "@thisUrlDoesNotWork": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "thumbnails": "Hình thu nhỏ",
+    "@thumbnails": {},
+    "thumbnailsReportDescription": "Những điều trên chỉ có thể được nhìn thấy trong hình thu nhỏ.",
+    "@thumbnailsReportDescription": {},
+    "tibetan": "Tây Tạng",
+    "@tibetan": {},
+    "tigrinya": "Tigrinya",
+    "@tigrinya": {},
+    "toInstanceName": "tới {instanceName}",
+    "@toInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "tokiPona": "Toki Pona",
+    "@tokiPona": {},
+    "tongaTongaIslands": "Tonga (Đảo Tonga)",
+    "@tongaTongaIslands": {},
+    "totalChannels": "{channelscount} kênh",
+    "@totalChannels": {
+        "placeholders": {
+            "channelscount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalComments": "{commentsCount} bình luận",
+    "@totalComments": {
+        "placeholders": {
+            "commentsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalFollowers": "{followerscount} người theo dõi",
+    "@totalFollowers": {
+        "placeholders": {
+            "followerscount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalPlaylists": "{count} danh sách phát",
+    "@totalPlaylists": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "totalReplies": "{count} trả lời",
+    "@totalReplies": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "totalUsers": "{usersCount} người dùng",
+    "@totalUsers": {
+        "placeholders": {
+            "usersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalVideos": "{total} video",
+    "@totalVideos": {
+        "placeholders": {
+            "total": {
+                "type": "String"
+            }
+        }
+    },
+    "totalVideosDisplayed": "Đang hiện {totalVideos}",
+    "@totalVideosDisplayed": {
+        "placeholders": {
+            "totalVideos": {
+                "type": "String"
+            }
+        }
+    },
+    "totalViewers": "{viewers} người xem",
+    "@totalViewers": {
+        "placeholders": {
+            "viewers": {
+                "type": "String"
+            }
+        }
+    },
+    "totalViews": "{viewsCount} lượt xem",
+    "@totalViews": {
+        "placeholders": {
+            "viewsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "traditionalChinese": "Trung Quốc phồn thể",
+    "@traditionalChinese": {},
+    "travels": "Du lịch",
+    "@travels": {},
+    "trending": "Thịnh hành",
+    "@trending": {},
+    "tsonga": "Tsonga",
+    "@tsonga": {},
+    "tswana": "Tswana",
+    "@tswana": {},
+    "turkish": "Thổ Nhĩ Kỳ",
+    "@turkish": {},
+    "turkmen": "Turkmen",
+    "@turkmen": {},
+    "twi": "Twi",
+    "@twi": {},
+    "twoFactorAuthentication": "Xác thực hai bước",
+    "@twoFactorAuthentication": {},
+    "twoFactorAuthenticationDescription": "Xác thực 2 bước bổ sung một lớp bảo mật cho tài khoản của bạn bằng cách yêu cầu mã số từ một thiết bị khác (thường là điện thoại di động).",
+    "@twoFactorAuthenticationDescription": {},
+    "uighur": "Uighur",
+    "@uighur": {},
+    "ukrainian": "Ukrainian",
+    "@ukrainian": {},
+    "unableToConnect": "Không thể kết nối",
+    "@unableToConnect": {},
+    "unauthorizedAction": "Hành động trái phép",
+    "@unauthorizedAction": {},
+    "unbookmarkedPlatforms": "Những máy chủ chưa ghim",
+    "@unbookmarkedPlatforms": {},
+    "unknownLanguage": "Ngôn ngữ chưa biết",
+    "@unknownLanguage": {},
+    "unknownVersion": "Phiên bản chưa biết",
+    "@unknownVersion": {},
+    "unlisted": "Hạn chế",
+    "@unlisted": {},
+    "unpin": "Bỏ ghim",
+    "@unpin": {},
+    "unsubscribe": "Hủy đăng ký",
+    "@unsubscribe": {},
+    "unsupportedVersion": "Phiên bản không được hỗ trợ",
+    "@unsupportedVersion": {},
+    "updateMyInterests": "Cập nhật sở thích của tôi",
+    "@updateMyInterests": {},
+    "updatePlaylist": "Cập nhật danh sách phát",
+    "@updatePlaylist": {},
+    "urdu": "Urdu",
+    "@urdu": {},
+    "username": "Tên người dùng",
+    "@username": {},
+    "uzbek": "Uzbek",
+    "@uzbek": {},
+    "valencian": "Valencian",
+    "@valencian": {},
+    "vehicles": "Xe cộ",
+    "@vehicles": {},
+    "venda": "Venda",
+    "@venda": {},
+    "version": "Phiên bản",
+    "@version": {},
+    "versionTooOld": "Phiên bản của máy chủ này quá cũ.",
+    "@versionTooOld": {},
+    "videoAddedInPlaylist": "Đã thêm video vào {displayname}",
+    "@videoAddedInPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "videoChannel": "Kênh video",
+    "@videoChannel": {},
+    "videoChannelBanner": "Banner kênh",
+    "@videoChannelBanner": {},
+    "videoChannelFederatedFromThisPlatform": "Kênh được liên hợp từ máy chủ này:",
+    "@videoChannelFederatedFromThisPlatform": {},
+    "videochannelFollowersCount": "{followersCount} người theo dõi",
+    "@videochannelFollowersCount": {
+        "placeholders": {
+            "followersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "videoChannelManagedBy": "Kênh được quản lý bởi",
+    "@videoChannelManagedBy": {},
+    "videoDeletedFromDownloads": "Video đã bị xóa khỏi danh sách tải xuống",
+    "@videoDeletedFromDownloads": {},
+    "videoFilters": "Bộ lọc video",
+    "@videoFilters": {},
+    "videoItem": "Mục video",
+    "@videoItem": {},
+    "videoList": "Danh sách video",
+    "@videoList": {},
+    "videoProgressIndicator": "Chỉ báo tiến trình video",
+    "@videoProgressIndicator": {},
+    "videoRemovedFromPlaylist": "Đã gỡ video khỏi {displayname}",
+    "@videoRemovedFromPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "videos": "Video",
+    "@videos": {},
+    "videoSettings": "Cài đặt video",
+    "@videoSettings": {},
+    "vietnamese": "Tiếng Việt",
+    "@vietnamese": {},
+    "views": "lượt xem",
+    "@views": {},
+    "violentOrRepulsive": "Bạo lực hoặc kinh tởm",
+    "@violentOrRepulsive": {},
+    "violentOrRepulsiveDescription": "Chứa ngôn ngữ hoặc hình ảnh xúc phạm, bạo lực, thô tục.",
+    "@violentOrRepulsiveDescription": {},
+    "vodVideos": "Video VOD",
+    "@vodVideos": {},
+    "volume": "Âm lượng",
+    "@volume": {},
+    "walloon": "Walloon",
+    "@walloon": {},
+    "watchLater": "Xem sau",
+    "@watchLater": {},
+    "watchThisVideo": "Xem video này",
+    "@watchThisVideo": {},
+    "weeksAgo": "{number} tuần trước",
+    "@weeksAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "welcomeOnPeertube": "Chào mừng đến với PeerTube!",
+    "@welcomeOnPeertube": {},
+    "welsh": "Welsh",
+    "@welsh": {},
+    "weRecommendUsingAndroidMinVersion": "Thiết bị của bạn đang chạy phiên bản Android cũ. Chúng tôi khuyên bạn nên sử dụng Android {androidMinVersion} hoặc cao hơn để trải nghiệm tốt nhất.",
+    "@weRecommendUsingAndroidMinVersion": {
+        "placeholders": {
+            "androidMinVersion": {
+                "type": "String"
+            }
+        }
+    },
+    "weRecommendUsingiOSMinVersion": "Thiết bị của bạn đang chạy phiên bản iOS cũ. Chúng tôi khuyên bạn nên sử dụng Android {iosMinVersion} hoặc cao hơn để trải nghiệm tốt nhất.",
+    "@weRecommendUsingiOSMinVersion": {
+        "placeholders": {
+            "iosMinVersion": {
+                "type": "String"
+            }
+        }
+    },
+    "westernFrisian": "Tây Frisia",
+    "@westernFrisian": {},
+    "whatIsALocalAccount": "Tài khoản thiết bị là gì?",
+    "@whatIsALocalAccount": {},
+    "wolof": "Wolof",
+    "@wolof": {},
+    "wordSeparator": " ",
+    "@wordSeparator": {},
+    "worstMatch": "Ít khớp nhất",
+    "@worstMatch": {},
+    "xhosa": "Xhosa",
+    "@xhosa": {},
+    "yearsAgo": "{number} năm trước",
+    "@yearsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "yiddish": "Yiddish",
+    "@yiddish": {},
+    "yoruba": "Yoruba",
+    "@yoruba": {},
+    "youAreAboutToDeleteThisAccount": "Bạn sắp xóa tài khoản này. Thao tác này sẽ kết thúc phiên làm việc của tài khoản này.",
+    "@youAreAboutToDeleteThisAccount": {},
+    "youAreAboutToLogOut": "Bạn sắp đăng xuất. Thao tác này sẽ kết thúc phiên đăng nhập của tài khoản này.",
+    "@youAreAboutToLogOut": {},
+    "youAreCurrentlyOnThePlatform": "Bạn đang ở trên máy chủ:",
+    "@youAreCurrentlyOnThePlatform": {},
+    "youCanTSelectMoreThan20Items": "Bạn không thể chọn nhiều hơn 20 mục trừ khi bạn chọn tất cả.",
+    "@youCanTSelectMoreThan20Items": {},
+    "youHaveBeenDisconnectedFromYourAccountPleaseLogInAgain": "Bạn đã bị ngắt kết nối khỏi tài khoản. Vui lòng đăng nhập lại.",
+    "@youHaveBeenDisconnectedFromYourAccountPleaseLogInAgain": {},
+    "yourCurrentEmailIs": "Email hiện tại của bạn là {userEmail}. Nó không bao giờ được công khai.",
+    "@yourCurrentEmailIs": {
+        "placeholders": {
+            "userEmail": {
+                "type": "String"
+            }
+        }
+    },
+    "yourDeviceIsNotOfficiallySupported": "Thiết bị của bạn không được hỗ trợ chính thức.",
+    "@yourDeviceIsNotOfficiallySupported": {},
+    "yourLocalAccountAllowsYouTo": "Tài khoản thiết bị cho phép bạn:",
+    "@yourLocalAccountAllowsYouTo": {},
+    "yourLocalAccountAllowsYouTo1": "khám phá các video mới",
+    "@yourLocalAccountAllowsYouTo1": {},
+    "yourLocalAccountAllowsYouTo2": "xem lại lịch sử xem",
+    "@yourLocalAccountAllowsYouTo2": {},
+    "yourLocalAccountAllowsYouTo3": "lưu video để xem sau",
+    "@yourLocalAccountAllowsYouTo3": {},
+    "yourOtherAccounts": "Những tài khoản khác",
+    "@yourOtherAccounts": {},
+    "yourReportWillBeSentToModeratorsOfCurrenthost": "Báo cáo của bạn sẽ được gửi đến kiểm duyệt viên {currenthost}.",
+    "@yourReportWillBeSentToModeratorsOfCurrenthost": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            }
+        }
+    },
+    "yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": "Báo cáo của bạn sẽ được gửi đến kiểm duyệt viên {currenthost} và chuyển tiếp đến nguồn video gốc ({otherHost}) cùng lúc.",
+    "@yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            },
+            "otherHost": {
+                "type": "String"
+            }
+        }
+    },
+    "youWillNoLongerBeAbleToWatchThisVideoOffline": "Bạn sẽ không thể xem video này ngoại tuyến nữa.",
+    "@youWillNoLongerBeAbleToWatchThisVideoOffline": {},
+    "zhuang": "Tráng",
+    "@zhuang": {},
+    "zulu": "Zulu",
+    "@zulu": {},
+    "add": "Thêm",
+    "@add": {},
+    "addACaption": "Thêm phụ đề",
+    "@addACaption": {},
+    "addAChapter": "Thêm một chương",
+    "@addAChapter": {},
+    "addEditor": "Thêm biên tập viên",
+    "@addEditor": {},
+    "allowedExtensions": "Định dạng được phép: {authorizedExtensions}",
+    "@allowedExtensions": {
+        "placeholders": {
+            "authorizedExtensions": {
+                "type": "String"
+            }
+        }
+    },
+    "avatar": "Ảnh đại diện",
+    "@avatar": {},
+    "avatarDeleted": "Đã xóa ảnh đại diện",
+    "@avatarDeleted": {},
+    "banner": "Ảnh bìa",
+    "@banner": {},
+    "bannerUploadedSuccessfully": "Ảnh bìa đã được tải lên thành công",
+    "@bannerUploadedSuccessfully": {},
+    "cancelUpload": "Hủy tải lên",
+    "@cancelUpload": {},
+    "cancelUploadDescription": "Điều này sẽ dừng quá trình tải lên và xóa toàn bộ tiến trình.",
+    "@cancelUploadDescription": {},
+    "captionsCount": "{captionsLength} phụ đề",
+    "@captionsCount": {
+        "placeholders": {
+            "captionsLength": {
+                "type": "int"
+            }
+        }
+    },
+    "changeOwnership": "Đổi chủ sở hữu",
+    "@changeOwnership": {},
+    "channelCreatedSuccessfully": "Kênh đã được tạo thành công",
+    "@channelCreatedSuccessfully": {},
+    "channelDeletionDescription": "Các video đã được tải lên kênh này sẽ bị xóa, và bạn sẽ không thể tạo kênh hoặc tài khoản khác với cùng tên ({videochannelName})!",
+    "@channelDeletionDescription": {
+        "placeholders": {
+            "videochannelName": {
+                "type": "String"
+            }
+        }
+    },
+    "channelDeletionHint": "Vui lòng nhập tên kênh video ({channelName}) để xác nhận",
+    "@channelDeletionHint": {
+        "placeholders": {
+            "channelName": {
+                "type": "String"
+            }
+        }
+    },
+    "channelNameAlreadyExistsOnThisPlatform": "Tên kênh \"{name}\" đã tồn tại trên máy chủ này.",
+    "@channelNameAlreadyExistsOnThisPlatform": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "chapterDeletionDescription": "Bạn có chắc muốn xóa phân cảnh \"{chapterTitle}\"?",
+    "@chapterDeletionDescription": {
+        "placeholders": {
+            "chapterTitle": {
+                "type": "String"
+            }
+        }
+    },
+    "chapters": "Phân cảnh",
+    "@chapters": {},
+    "chaptersCount": "{chaptersLength} phân cảnh",
+    "@chaptersCount": {
+        "placeholders": {
+            "chaptersLength": {
+                "type": "int"
+            }
+        }
+    },
+    "chooseAFile": "Chọn một tệp tin",
+    "@chooseAFile": {},
+    "confirmDeleteCaption": "Bạn có chắc muốn xóa phụ đề '{languagename}'",
+    "@confirmDeleteCaption": {
+        "placeholders": {
+            "languagename": {
+                "type": "String"
+            }
+        }
+    },
+    "create": "Tạo",
+    "@create": {},
+    "createChannel": "Tạo kênh",
+    "@createChannel": {},
+    "createVideosLocalAccountMessage": "Để tạo video trên PeerTube, bạn cần kết nối với một máy chủ.",
+    "@createVideosLocalAccountMessage": {},
+    "creator": "Tạo",
+    "@creator": {},
+    "currentEditors": "Những biên tập viên hiện tại",
+    "@currentEditors": {},
+    "currentFile": "Tệp hiện tại",
+    "@currentFile": {},
+    "deleteTheChannel": "Xóa kênh",
+    "@deleteTheChannel": {},
+    "deleteTheVideo": "Xóa video",
+    "@deleteTheVideo": {},
+    "deleteVideoConfirmation": "Bạn có chắc muốn xóa video này? Hành động này không thể hoàn tác.",
+    "@deleteVideoConfirmation": {},
+    "editChapter": "Sửa phân cảnh",
+    "@editChapter": {},
+    "editors": "Biên tập viên",
+    "@editors": {},
+    "editorsCan": "Biên tập viên có thể:",
+    "@editorsCan": {},
+    "editTitle": "Chỉnh sửa {title}",
+    "@editTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "exampleMyChannel": "Ví dụ: my_channel",
+    "@exampleMyChannel": {},
+    "exceededDailyQuotaMessage": "Tệp này có dung lượng {filesize}, nhưng bạn chỉ còn {storageRemaining} dung lượng được phép trong hôm nay.",
+    "@exceededDailyQuotaMessage": {
+        "placeholders": {
+            "filesize": {
+                "type": "String"
+            },
+            "storageRemaining": {
+                "type": "String"
+            }
+        }
+    },
+    "exceededQuotaMessage": "Tệp này có dung lượng {filesize}, nhưng bạn chỉ còn {storageRemaining} dung lượng trống.",
+    "@exceededQuotaMessage": {
+        "placeholders": {
+            "filesize": {
+                "type": "String"
+            },
+            "storageRemaining": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToUploadBanner": "Không thể tải lên ảnh bìa: {error}",
+    "@failedToUploadBanner": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "featureUnavailable": "Tính năng không khả dụng",
+    "@featureUnavailable": {},
+    "fileTooLarge": "Tệp quá lớn: {fileSize}.",
+    "@fileTooLarge": {
+        "placeholders": {
+            "fileSize": {
+                "type": "String"
+            }
+        }
+    },
+    "goLive": "Phát trực tiếp",
+    "@goLive": {},
+    "imageDeletedSuccessfully": "Ảnh đã được xóa thành công",
+    "@imageDeletedSuccessfully": {},
+    "imageDeletionFailed": "Xóa ảnh thất bại",
+    "@imageDeletionFailed": {},
+    "images": "Hình ảnh",
+    "@images": {},
+    "importFromUrl": "Nhập từ URL",
+    "@importFromUrl": {},
+    "informations": "Thông tin",
+    "@informations": {},
+    "invalidFormatVideoChannelName": "Tên phải là chữ hoặc số viết thường; được phép sử dụng dấu chấm và dấu gạch dưới.",
+    "@invalidFormatVideoChannelName": {},
+    "lastChannelDeletionError": "Không thể xóa kênh cuối cùng của bạn.",
+    "@lastChannelDeletionError": {},
+    "loginRequired": "Yêu cầu đăng nhập",
+    "@loginRequired": {},
+    "logInToAPlatform": "Đăng nhập máy chủ",
+    "@logInToAPlatform": {},
+    "manage": "Quản lý",
+    "@manage": {},
+    "manageChannel": "Quản lý kênh",
+    "@manageChannel": {},
+    "manageTheChannel": "Quản lý kênh",
+    "@manageTheChannel": {},
+    "maximumAllowedSize": "Kích thước tối đa được phép: {maxSize}",
+    "@maximumAllowedSize": {
+        "placeholders": {
+            "maxSize": {
+                "type": "String"
+            }
+        }
+    },
+    "myChannels": "Kênh của tôi",
+    "@myChannels": {},
+    "myVideos": "Video của tôi",
+    "@myVideos": {},
+    "nameDoesNotMatch": "Tên không khớp.",
+    "@nameDoesNotMatch": {},
+    "newVideo": "Video mới",
+    "@newVideo": {},
+    "newVideoChannel": "Kênh video mới",
+    "@newVideoChannel": {},
+    "noBannerSet": "Chưa đặt ảnh bìa",
+    "@noBannerSet": {},
+    "noCaptionAdded": "Chưa thêm chú thích",
+    "@noCaptionAdded": {},
+    "noChaptersAdded": "Chưa thêm phân cảnh",
+    "@noChaptersAdded": {},
+    "noEditorsAtTheMoment": "Hiện tại không có biên tập viên nào",
+    "@noEditorsAtTheMoment": {},
+    "noPlatformSelected": "Chưa chọn máy chủ nào",
+    "@noPlatformSelected": {},
+    "notSet": "Chưa thiết lập",
+    "@notSet": {},
+    "noUploadLimits": "Không hạn chế tải lên.",
+    "@noUploadLimits": {},
+    "noVideosHaveBeenUploadedYet": "Chưa có video nào được tải lên.",
+    "@noVideosHaveBeenUploadedYet": {},
+    "owner": "Chủ sở hữu",
+    "@owner": {},
+    "pauseUpload": "Tạm dừng tải lên",
+    "@pauseUpload": {},
+    "preview": "Xem trước",
+    "@preview": {},
+    "publish": "Đăng video",
+    "@publish": {},
+    "publishVideosInThisChannel": "• Đăng video lên kênh này",
+    "@publishVideosInThisChannel": {},
+    "quotaExceeded": "Vượt quá dung lượng cho phép",
+    "@quotaExceeded": {},
+    "recordAVideo": "Ghi lại video",
+    "@recordAVideo": {},
+    "removeAvatar": "Xoá ảnh đại diện",
+    "@removeAvatar": {},
+    "removeBanner": "Xóa ảnh bìa",
+    "@removeBanner": {},
+    "replace": "Thay thế",
+    "@replace": {},
+    "resumeUpload": "Tiếp tục tải lên",
+    "@resumeUpload": {},
+    "retry": "Thử lại",
+    "@retry": {},
+    "save": "Lưu",
+    "@save": {},
+    "thisFeatureIsNotAvailableYet": "Tính năng này không khả dụng.",
+    "@thisFeatureIsNotAvailableYet": {},
+    "thisFileTypeIsNotAllowed": "Loại tệp này không được phép.",
+    "@thisFileTypeIsNotAllowed": {},
+    "thisTimecodeAlreadyExists": "Mã thời gian này đã tồn tại",
+    "@thisTimecodeAlreadyExists": {},
+    "timecodeExceedsVideoDuration": "Mã thời gian vượt quá thời lượng video",
+    "@timecodeExceedsVideoDuration": {},
+    "title": "Tiêu đề",
+    "@title": {},
+    "toUseThisFeatureGoToThePeertubeWebApplication": "Để sử dụng tính năng này, hãy truy cập Peertube bản web.",
+    "@toUseThisFeatureGoToThePeertubeWebApplication": {},
+    "update": "Cập nhật",
+    "@update": {},
+    "updateAvatar": "Cập nhật ảnh đại diện",
+    "@updateAvatar": {},
+    "updateBanner": "Cập nhật ảnh bìa",
+    "@updateBanner": {},
+    "uplaodANewBanner": "Cập nhật ảnh bìa mới",
+    "@uplaodANewBanner": {},
+    "uploadANewAvatar": "Cập nhật ảnh đại diện mới",
+    "@uploadANewAvatar": {},
+    "uploadCanceled": "Tải lên đã bị hủy",
+    "@uploadCanceled": {},
+    "uploadFailed": "Tải lên thất bại",
+    "@uploadFailed": {},
+    "uploadFile": "Tải lên tệp tin",
+    "@uploadFile": {},
+    "uploadInProgress": "Đang tải lên ⋅ {progress}%",
+    "@uploadInProgress": {
+        "placeholders": {
+            "progress": {
+                "type": "String"
+            }
+        }
+    },
+    "uploadInProgressError": "Hiện tại có ít nhất một tệp đang được tải lên trên tài khoản này. Bạn không thể chuyển sang tài khoản khác cho đến khi tất cả các tệp tải lên đã hoàn tất, tạm dừng hoặc hủy bỏ.",
+    "@uploadInProgressError": {},
+    "uploadPaused": "Đã tạm dừng tải lên",
+    "@uploadPaused": {},
+    "videoDeletedSuccessfully": "Video đã được xóa thành công",
+    "@videoDeletedSuccessfully": {},
+    "viewAllMyChannels": "Xem tất cả các kênh của tôi",
+    "@viewAllMyChannels": {},
+    "viewChannelActivity": "Xem hoạt động của kênh",
+    "@viewChannelActivity": {},
+    "viewVideoActivity": "Xem hoạt động video",
+    "@viewVideoActivity": {},
+    "youHaveRemainingToday": "Bạn còn {storageInBytes} dung lượng hôm nay.",
+    "@youHaveRemainingToday": {
+        "placeholders": {
+            "storageInBytes": {
+                "type": "String"
+            }
+        }
+    },
+    "youHaveStorageRemaining": "Bạn còn {storageInBytes} dung lượng.",
+    "@youHaveStorageRemaining": {
+        "placeholders": {
+            "storageInBytes": {
+                "type": "String"
+            }
+        }
+    },
+    "youHaveTotalRemainingIncludingDailyToday": "Bạn còn lại {totalStorageInBytes}, bao gồm {dailyStorageInBytes} hôm nay.",
+    "@youHaveTotalRemainingIncludingDailyToday": {
+        "placeholders": {
+            "totalStorageInBytes": {
+                "type": "String"
+            },
+            "dailyStorageInBytes": {
+                "type": "String"
+            }
+        }
+    },
+    "yourQuotaIsExhausted": "Hạn mức của bạn đã hết.",
+    "@yourQuotaIsExhausted": {},
+    "manageUpdateOrDeleteVideosCommentsPlaylistsOfThisChannel": "• Quản lý, cập nhật hoặc xóa video, bình luận, danh sách phát của kênh này",
+    "@manageUpdateOrDeleteVideosCommentsPlaylistsOfThisChannel": {},
+    "addOrDeleteChannelSynchronization": "• Thêm hoặc xóa đồng bộ hóa kênh",
+    "@addOrDeleteChannelSynchronization": {},
+    "updateInformationOfThisChannelTitleDescriptionBanner": "• Cập nhật thông tin của kênh này (tiêu đề, mô tả, ảnh bìa...)",
+    "@updateInformationOfThisChannelTitleDescriptionBanner": {},
+    "butEditorsCannot": "Nhưng biên tập viên không thể:",
+    "@butEditorsCannot": {},
+    "deleteTheChannelEditor": "• Xóa kênh",
+    "@deleteTheChannelEditor": {},
+    "addOrRemoveOtherEditors": "• Thêm hoặc xóa các biên tập viên khác",
+    "@addOrRemoveOtherEditors": {},
+    "selectAVideoChannel": "Chọn kênh video",
+    "@selectAVideoChannel": {},
+    "startUpload": "Bắt đầu tải lên",
+    "@startUpload": {},
+    "channelSelection": "Lựa chọn kênh",
+    "@channelSelection": {},
+    "publishMyVideo": "Đăng video của tôi",
+    "@publishMyVideo": {},
+    "noThumbnailSet": "Không có ảnh thu nhỏ",
+    "@noThumbnailSet": {},
+    "deleteImage": "Xóa ảnh",
+    "@deleteImage": {},
+    "uploadImage": "Tải lên ảnh",
+    "@uploadImage": {},
+    "changeImage": "Thay đổi ảnh",
+    "@changeImage": {},
+    "willBeCreatedOnSave": "Sẽ được tạo khi lưu",
+    "@willBeCreatedOnSave": {},
+    "willBeDeletedOnSave": "Sẽ bị xóa khi lưu",
+    "@willBeDeletedOnSave": {},
+    "willBeUpdatedOnSave": "Sẽ được cập nhật khi lưu",
+    "@willBeUpdatedOnSave": {},
+    "timecodeMmSsOrHhMmSs": "Mã thời gian (MM:SS hoặc HH:MM:SS)",
+    "@timecodeMmSsOrHhMmSs": {},
+    "updateVideo": "Cập nhật video",
+    "@updateVideo": {},
+    "noTags": "Không có thẻ",
+    "@noTags": {},
+    "manageTags": "Quản lý thẻ",
+    "@manageTags": {},
+    "twoTo30Characters": "2-30 ký tự",
+    "@twoTo30Characters": {},
+    "maximumOf5TagsReached": "Số lượng tối đa 5 thẻ",
+    "@maximumOf5TagsReached": {},
+    "tagMustBeBetween2And30CharactersLong": "Thẻ phải có độ dài từ 2 đến 30 ký tự",
+    "@tagMustBeBetween2And30CharactersLong": {},
+    "thisTagHasAlreadyBeenAdded": "Thẻ này đã được thêm vào",
+    "@thisTagHasAlreadyBeenAdded": {},
+    "addedTags": "Đã thêm thẻ ({totalTags}/5):",
+    "@addedTags": {
+        "placeholders": {
+            "totalTags": {
+                "type": "int"
+            }
+        }
+    },
+    "videoPassword": "Mật khẩu video",
+    "@videoPassword": {},
+    "enterAPasswordToProtectYourVideo": "Nhập mật khẩu để bảo vệ video của bạn",
+    "@enterAPasswordToProtectYourVideo": {},
+    "thePasswordMustContainAtLeast2Characters": "Mật khẩu tối thiểu 2 ký tự.",
+    "@thePasswordMustContainAtLeast2Characters": {},
+    "enterTheVideoTitle": "Nhập tiêu đề video",
+    "@enterTheVideoTitle": {},
+    "theTitleMustBeBetween3And120CharactersLong": "Tiêu đề tối thiểu từ 3 đến 120 ký tự.",
+    "@theTitleMustBeBetween3And120CharactersLong": {},
+    "enterADescription": "Nhập mô tả",
+    "@enterADescription": {},
+    "licence": "Bản quyền",
+    "@licence": {},
+    "noLicence": "Không có giấy phép",
+    "@noLicence": {},
+    "noPrivacy": "Không có quyền riêng tư",
+    "@noPrivacy": {},
+    "category": "Danh mục",
+    "@category": {},
+    "noCategory": "Không có danh mục",
+    "@noCategory": {},
+    "noLanguage": "Không có ngôn ngữ",
+    "@noLanguage": {},
+    "theVideoFileNoLongerExists": "Tệp video không còn tồn tại",
+    "@theVideoFileNoLongerExists": {},
+    "loadingVideo": "Đang tải video...",
+    "@loadingVideo": {},
+    "unvailableStudioDescription": "Muốn cắt ngắn video này? Thêm phần giới thiệu? Hãy sử dụng PeerTube trong trình duyệt của bạn trong khi chờ đợi các tính năng này được phát hành trong ứng dụng.",
+    "@unvailableStudioDescription": {},
+    "newEditor": "Biên tập viên mới",
+    "@newEditor": {},
+    "removeCollaborator": "Xóa cộng tác viên",
+    "@removeCollaborator": {},
+    "confirmColabDeletionPending": "Bạn có chắc muốn xóa {collaboratorName} khỏi danh sách cộng tác viên không?",
+    "@confirmColabDeletionPending": {
+        "placeholders": {
+            "collaboratorName": {
+                "type": "String"
+            }
+        }
+    },
+    "invitationSent": "Đã gửi lời mời",
+    "@invitationSent": {},
+    "editor": "Biên tập viên",
+    "@editor": {},
+    "languageWord": "Ngôn ngữ",
+    "@languageWord": {}
+}

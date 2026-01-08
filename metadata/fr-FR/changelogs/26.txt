@@ -1,0 +1,12 @@
+Fonctionnalités
+- Authentification OpenID
+- Ajout d'une fonctionnalité de recherche sur l'écran d'accueil de la plateforme
+
+Modifications
+- Refonte de l'écran d'accueil et du contenu des boîtes de dialogue.
+- Refonte du système de reconnexion forcée.
+- Modifications mineures du style.
+
+Corrections
+- Correction des reconstructions d'écran indésirables.
+- Correction retour à la position à partir de l'historique de l'utilisateur.

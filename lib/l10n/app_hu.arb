@@ -1,0 +1,2167 @@
+{
+    "abkhazian": "Abház",
+    "@abkhazian": {},
+    "about": "Névjegy",
+    "@about": {},
+    "aboutInstanceName": "A(z) {instanceName} névjegye",
+    "@aboutInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "aboutPeertube": "A Peertube névjegye",
+    "@aboutPeertube": {},
+    "accessAccountSettings": "Hozzáférés a fiókbeállításokhoz",
+    "@accessAccountSettings": {},
+    "accountManagement": "Fiókkezelés",
+    "@accountManagement": {},
+    "activeAccount": "Aktív fiók",
+    "@activeAccount": {},
+    "activePlatform": "Aktív platform",
+    "@activePlatform": {},
+    "activism": "Aktivizmus",
+    "@activism": {},
+    "addAnotherPlatform": "Újabb platform hozzáadása",
+    "@addAnotherPlatform": {},
+    "accountsDescription": "Ön is csatlakozhat a platformjához. A csatlakoztatott fiókok lehetővé teszik a szinkronizálást más eszközökkel és a webbel, így biztosítva a tartalomhoz való következetes hozzáférést. Mi több, csatlakozhat egy platformhoz, és más funkciókat is igénybe vehet, például a feliratkozások kezelését és a hozzászólások írását.",
+    "@accountsDescription": {},
+    "accountAlreadyLoggedIn": "Ez a fiók már be van jelentkezve ezen az eszközön.",
+    "@accountAlreadyLoggedIn": {},
+    "addAnAccount": "Fiók hozzáadása",
+    "@addAnAccount": {},
+    "addAPlatform": "Platform hozzáadása",
+    "@addAPlatform": {},
+    "addAPlatformWithItsUrl": "Adjon hozzá egy platformot a webcímével",
+    "@addAPlatformWithItsUrl": {},
+    "addComment": "Hozzászólás hozzáadása…",
+    "@addComment": {},
+    "afar": "Afar",
+    "@afar": {},
+    "afrikaans": "Afrikaans",
+    "@afrikaans": {},
+    "akan": "Akan",
+    "@akan": {},
+    "albanian": "Albán",
+    "@albanian": {},
+    "americanSignLanguage": "Amerikai jelnyelv",
+    "@americanSignLanguage": {},
+    "amharic": "Amhara",
+    "@amharic": {},
+    "animals": "Állatok",
+    "@animals": {},
+    "apply": "Alkalmaz",
+    "@apply": {},
+    "arabic": "Arab",
+    "@arabic": {},
+    "armenian": "Örmény",
+    "@armenian": {},
+    "art": "Művészetek",
+    "@art": {},
+    "austrianSignLanguage": "Osztrák jelnyelv",
+    "@austrianSignLanguage": {},
+    "avaric": "Avar",
+    "@avaric": {},
+    "aymara": "Ajmara",
+    "@aymara": {},
+    "azerbaijani": "Azeri",
+    "@azerbaijani": {},
+    "back": "Vissza",
+    "@back": {},
+    "bambara": "Bambara",
+    "@bambara": {},
+    "bashkir": "Baskír",
+    "@bashkir": {},
+    "bislama": "Biszlama",
+    "@bislama": {},
+    "bosnian": "Bosnyák",
+    "@bosnian": {},
+    "brazilianSignLanguage": "Brazil jelnyelv",
+    "@brazilianSignLanguage": {},
+    "aragonese": "Aragóniai",
+    "@aragonese": {},
+    "assamese": "Asszámi",
+    "@assamese": {},
+    "belarusian": "Belorusz",
+    "@belarusian": {},
+    "bengali": "Bengáli",
+    "@bengali": {},
+    "breaksServerRules": "Sérti a kiszolgáló szabályait",
+    "@breaksServerRules": {},
+    "basque": "Baszk",
+    "@basque": {},
+    "bestMatch": "Legjobb egyezés",
+    "@bestMatch": {},
+    "bookmarkedPlatforms": "Könyvjelzőzött platformok",
+    "@bookmarkedPlatforms": {},
+    "cancel": "Mégse",
+    "@cancel": {},
+    "comment": "Hozzászólás",
+    "@comment": {},
+    "contentLanguages": "Tartalom nyelvei",
+    "@contentLanguages": {},
+    "currentLives": "Jelenlegi élő közvetítések",
+    "@currentLives": {},
+    "deleteAll": "Mindent töröl?",
+    "@deleteAll": {},
+    "deleteAllConfirmation": "Biztos, hogy törli az összes elemet?",
+    "@deleteAllConfirmation": {},
+    "breaksServerRulesDescription": "Bármi ami nem tartozik a fentiekbe, és sérti a kiszolgálón érvényes szolgáltatási feltételeket, magatartási kódexet vagy általános szabályokat.",
+    "@breaksServerRulesDescription": {},
+    "breton": "Breton",
+    "@breton": {},
+    "britishSignLanguage": "Brit jelnyelv",
+    "@britishSignLanguage": {},
+    "bulgarian": "Bolgár",
+    "@bulgarian": {},
+    "burmese": "Burmai",
+    "@burmese": {},
+    "captions": "Feliratok",
+    "@captions": {},
+    "catalan": "Katalán",
+    "@catalan": {},
+    "categories": "Kategóriák",
+    "@categories": {},
+    "chamorro": "Csamorro",
+    "@chamorro": {},
+    "channelName": "Csatorna neve",
+    "@channelName": {},
+    "channels": "Csatornák",
+    "@channels": {},
+    "chechen": "Csecsen",
+    "@chechen": {},
+    "chinese": "Kínai",
+    "@chinese": {},
+    "chineseSignLanguage": "Kínai jelnyelv",
+    "@chineseSignLanguage": {},
+    "chuvash": "Csuvas",
+    "@chuvash": {},
+    "comedy": "Humor",
+    "@comedy": {},
+    "comments": "Megjegyzések",
+    "@comments": {},
+    "confirm": "Megerősítés",
+    "@confirm": {},
+    "confirmation": "Megerősítés",
+    "@confirmation": {},
+    "copyright": "Szerzői jog",
+    "@copyright": {},
+    "cornish": "Korni",
+    "@cornish": {},
+    "corsican": "Korzikai",
+    "@corsican": {},
+    "cree": "Krí",
+    "@cree": {},
+    "croatian": "Horvát",
+    "@croatian": {},
+    "czech": "Cseh",
+    "@czech": {},
+    "czechSignLanguage": "Cseh jelnyelv",
+    "@czechSignLanguage": {},
+    "danish": "Dán",
+    "@danish": {},
+    "danishSignLanguage": "Dán jelnyelv",
+    "@danishSignLanguage": {},
+    "darkTheme": "Sötét",
+    "@darkTheme": {},
+    "delete": "Törlés",
+    "@delete": {},
+    "deleted": "Törölve",
+    "@deleted": {},
+    "deleteAccount": "Fiók törlése",
+    "@deleteAccount": {},
+    "closeVideo": "Videó bezárása",
+    "@closeVideo": {},
+    "connect": "Csatlakozás",
+    "@connect": {},
+    "content": "Tartalom",
+    "@content": {},
+    "daysAgo": "{number} nappal ezelőtt",
+    "@daysAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "defineMyInterests": "Határozza meg az érdeklődési körömet",
+    "@defineMyInterests": {},
+    "deleteElement": "Törli a következőt: {elementName}?",
+    "@deleteElement": {
+        "placeholders": {
+            "elementName": {
+                "type": "String"
+            }
+        }
+    },
+    "deleteElementConfirmation": "Biztos, hogy törli ezt az elemet?",
+    "@deleteElementConfirmation": {},
+    "deselectAll": "Összes kijelölés megszüntetése",
+    "@deselectAll": {},
+    "deleteThisAccount": "A fiók törlése",
+    "@deleteThisAccount": {},
+    "descriptionIsRequired": "Leírás szükséges",
+    "@descriptionIsRequired": {},
+    "discoverContent": "Tartalom felfedezése",
+    "@discoverContent": {},
+    "display": "Megjelenítés",
+    "@display": {},
+    "dhivehi": "Maldív",
+    "@dhivehi": {},
+    "displayOnly": "Csak a következők megjelenítése:",
+    "@displayOnly": {},
+    "doYouReallyWantToDeleteThisComment": "Biztos, hogy törli ezt a hozzászólást?",
+    "@doYouReallyWantToDeleteThisComment": {},
+    "duration": "Időtartam",
+    "@duration": {},
+    "dutch": "Holland",
+    "@dutch": {},
+    "dzongkha": "Dzsonga",
+    "@dzongkha": {},
+    "edit": "Szerkesztés",
+    "@edit": {},
+    "education": "Oktatás",
+    "@education": {},
+    "email": "E-mail-cím",
+    "@email": {},
+    "english": "Angol",
+    "@english": {},
+    "entertainment": "Szórakozás",
+    "@entertainment": {},
+    "estonian": "Észt",
+    "@estonian": {},
+    "ewe": "Eve",
+    "@ewe": {},
+    "explore": "Felfedezés",
+    "@explore": {},
+    "faroese": "Feröeri",
+    "@faroese": {},
+    "esperanto": "Eszperantó",
+    "@esperanto": {},
+    "enableClosedCaptions": "Feliratok engedélyezése",
+    "@enableClosedCaptions": {},
+    "error": "Hiba",
+    "@error": {
+        "placeholders": {
+            "errorContent": {
+                "type": "String"
+            }
+        }
+    },
+    "errorCommentNotPublished": "Hiba. A hozzászólás nem lett közzétéve: {error}",
+    "@errorCommentNotPublished": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "explorePeertube": "Fedezze fel a PeerTube-ot",
+    "@explorePeertube": {},
+    "favoriteAccount": "Kedvenc fiók",
+    "@favoriteAccount": {},
+    "favoriteAccountDescription": "A Kedvenc fiók az, amely alapértelmezés szerint megnyílik az alkalmazás indításakor.",
+    "@favoriteAccountDescription": {},
+    "exitFullScreen": "Kilépés a teljes képernyőről",
+    "@exitFullScreen": {},
+    "featuresFoundOnThisPlatform": "Ezen a platformon található funkciók",
+    "@featuresFoundOnThisPlatform": {},
+    "enterFullScreen": "Teljes képernyő be",
+    "@enterFullScreen": {},
+    "failedToSubscribe": "A feliratkozás sikertelen. Próbálja meg újra.",
+    "@failedToSubscribe": {},
+    "failedToUnsubscribe": "A leiratkozás sikertelen. Próbálja meg újra.",
+    "@failedToUnsubscribe": {},
+    "fewestLikes": "Legkevesebb kedvelés",
+    "@fewestLikes": {},
+    "fewestViews": "Legkevesebb megtekintés",
+    "@fewestViews": {},
+    "fieldRequired": "Ez a mező kötelező",
+    "@fieldRequired": {},
+    "filterByMyInterests": "Szűrés „saját érdeklődési körök” szerint",
+    "@filterByMyInterests": {},
+    "finnishSignLanguage": "Finn jelnyelv",
+    "@finnishSignLanguage": {},
+    "forgotMyPassword": "Elfelejtettem a jelszavam",
+    "@forgotMyPassword": {},
+    "goToThisPlatform": "Menjen erre a platformra",
+    "@goToThisPlatform": {},
+    "guadeloupeanCreoleFrench": "Guadeloupean kreol francia",
+    "@guadeloupeanCreoleFrench": {},
+    "hoursAgo": "{number} órája",
+    "@hoursAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "fijian": "Fidzsi",
+    "@fijian": {},
+    "films": "Filmek",
+    "@films": {},
+    "finnish": "Finn",
+    "@finnish": {},
+    "food": "Ételek",
+    "@food": {},
+    "french": "Francia",
+    "@french": {},
+    "frenchSignLanguage": "Francia jelnyelv",
+    "@frenchSignLanguage": {},
+    "fulah": "Ful",
+    "@fulah": {},
+    "galician": "Galíciai",
+    "@galician": {},
+    "gaming": "Játék",
+    "@gaming": {},
+    "ganda": "Luganda",
+    "@ganda": {},
+    "georgian": "Grúz",
+    "@georgian": {},
+    "german": "Német",
+    "@german": {},
+    "germanSignLanguage": "Német jelnyelv",
+    "@germanSignLanguage": {},
+    "greek": "Görög",
+    "@greek": {},
+    "guarani": "Guarani",
+    "@guarani": {},
+    "gujarati": "Gudzsaráti",
+    "@gujarati": {},
+    "haitian": "Haiti",
+    "@haitian": {},
+    "hatefulOrAbusive": "Utálkozó vagy sértő",
+    "@hatefulOrAbusive": {},
+    "hatefulOrAbusiveDescription": "Sértő, rasszista vagy szexista nyelvezetet vagy ikonográfiát tartalmaz.",
+    "@hatefulOrAbusiveDescription": {},
+    "hausa": "Hausza",
+    "@hausa": {},
+    "hebrew": "Héber",
+    "@hebrew": {},
+    "herero": "Herero",
+    "@herero": {},
+    "hide": "Elrejtés",
+    "@hide": {},
+    "hindi": "Hindi",
+    "@hindi": {},
+    "hiriMotu": "Hiri motu",
+    "@hiriMotu": {},
+    "history": "Előzmények",
+    "@history": {},
+    "giveMyOpinion": "Véleményt nyilvánítok az alkalmazásról",
+    "@giveMyOpinion": {},
+    "helperTextLogin": "Vagy e-mail-cím. Példa: mail@example.com",
+    "@helperTextLogin": {},
+    "federationInformationTitle": "Föderációval kapcsolatos információk",
+    "@federationInformationTitle": {},
+    "captionReportDescription": "A fentiek csak feliratokban láthatók (írja le, melyikben).",
+    "@captionReportDescription": {},
+    "copyrightDescription": "Sérti a szerzői jogokat a kiszolgálóra vonatkozó helyi törvények szempontjából.",
+    "@copyrightDescription": {},
+    "enterAUrl": "Adjon meg egy kiszolgálót vagy egy webcímet (például peertube.example.com vagy https://peertube.example.com)",
+    "@enterAUrl": {},
+    "entitynameFederatedFromThisPlatform": "{entityname} föderált erről a platformról:",
+    "@entitynameFederatedFromThisPlatform": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            }
+        }
+    },
+    "errorCommentNotRemoved": "Hiba. A hozzászólás nem lett eltávolítva: {error}",
+    "@errorCommentNotRemoved": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "justNow": "épp most",
+    "@justNow": {},
+    "language": "Magyar",
+    "@language": {},
+    "leastRecent": "Legrégebbi",
+    "@leastRecent": {},
+    "linkedToAccountAccountName": "A következő fiókhoz van kötve: {accountName}",
+    "@linkedToAccountAccountName": {
+        "placeholders": {
+            "accountName": {
+                "type": "String"
+            }
+        }
+    },
+    "linkedToThePlatform": "A következő platformhoz van kötve: {platformHost}",
+    "@linkedToThePlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "linkedToThisDevice": "Ehhez az eszközhöz kapcsolódik",
+    "@linkedToThisDevice": {},
+    "loginToPlatformName": "Bejelentkezés ide: {platformName}",
+    "@loginToPlatformName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "logOut": "Kijelentkezés",
+    "@logOut": {},
+    "manageAccounts": "Fiókok kezelése",
+    "@manageAccounts": {},
+    "monthsAgo": "{number} hónapja",
+    "@monthsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "localAccount": "Helyi fiók",
+    "@localAccount": {},
+    "infiniteScrollingTitle": "A PeerTube tiszteletben tartja a figyelmét",
+    "@infiniteScrollingTitle": {},
+    "loginFailedPleaseCheckYourCredentialsAndTryAgain": "A bejelentkezés sikertelen. Ellenőrizze a hitelesítő adatait, és próbálja meg újra.",
+    "@loginFailedPleaseCheckYourCredentialsAndTryAgain": {},
+    "howTo": "Hogyan",
+    "@howTo": {},
+    "hungarian": "Magyar",
+    "@hungarian": {},
+    "icelandic": "Izlandi",
+    "@icelandic": {},
+    "igbo": "Igbó",
+    "@igbo": {},
+    "indonesian": "Indonéz",
+    "@indonesian": {},
+    "inuktitut": "Inuktitut",
+    "@inuktitut": {},
+    "inupiaq": "Inupiak",
+    "@inupiaq": {},
+    "irish": "Ír",
+    "@irish": {},
+    "italian": "Olasz",
+    "@italian": {},
+    "japanese": "Japán",
+    "@japanese": {},
+    "japaneseSignLanguage": "Japán jelnyelv",
+    "@japaneseSignLanguage": {},
+    "javanese": "Jávai",
+    "@javanese": {},
+    "kabyle": "Kabyle",
+    "@kabyle": {},
+    "kalaallisut": "Kalaallisut",
+    "@kalaallisut": {},
+    "kannada": "Kannada",
+    "@kannada": {},
+    "kanuri": "Kanuri",
+    "@kanuri": {},
+    "kashmiri": "Kasmíri",
+    "@kashmiri": {},
+    "kazakh": "Kazak",
+    "@kazakh": {},
+    "khmer": "Khmer",
+    "@khmer": {},
+    "kids": "Gyermekek",
+    "@kids": {},
+    "kikuyu": "Kikuyu",
+    "@kikuyu": {},
+    "kinyarwanda": "Kinyarvanda",
+    "@kinyarwanda": {},
+    "kirghiz": "Kirgiz",
+    "@kirghiz": {},
+    "klingon": "Klingon",
+    "@klingon": {},
+    "komi": "Komi",
+    "@komi": {},
+    "kongo": "Kongo",
+    "@kongo": {},
+    "korean": "Koreai",
+    "@korean": {},
+    "kotava": "Kotava",
+    "@kotava": {},
+    "kurdish": "Kurd",
+    "@kurdish": {},
+    "lao": "Lao",
+    "@lao": {},
+    "latin": "Latin",
+    "@latin": {},
+    "latvian": "Lett",
+    "@latvian": {},
+    "lithuanian": "Litván",
+    "@lithuanian": {},
+    "live": "Élő",
+    "@live": {},
+    "liveVideos": "Élő videók",
+    "@liveVideos": {},
+    "localVideos": "Helyi videók",
+    "@localVideos": {},
+    "login": "Bejelentkezés",
+    "@login": {},
+    "lubaKatanga": "Luba-katanga",
+    "@lubaKatanga": {},
+    "macedonian": "Macedón",
+    "@macedonian": {},
+    "malagasy": "Malgas",
+    "@malagasy": {},
+    "malayalam": "Malajálam",
+    "@malayalam": {},
+    "malaymacrolanguage": "Maláj (makronyelv)",
+    "@malaymacrolanguage": {},
+    "maltese": "Máltai",
+    "@maltese": {},
+    "maori": "Maori",
+    "@maori": {},
+    "marathi": "Maráthi",
+    "@marathi": {},
+    "mongolian": "Mongol",
+    "@mongolian": {},
+    "incorrectUsernameOrPassword": "Helytelen felhasználónév vagy jelszó.",
+    "@incorrectUsernameOrPassword": {},
+    "lightTheme": "Világos",
+    "@lightTheme": {},
+    "limburgan": "Limburgi",
+    "@limburgan": {},
+    "lingala": "Lingala",
+    "@lingala": {},
+    "luxembourgish": "Luxemburgi",
+    "@luxembourgish": {},
+    "manx": "Manx",
+    "@manx": {},
+    "marshallese": "Marshall-szigeteki",
+    "@marshallese": {},
+    "iKnowWhereToGo": "Tudom, hova kell mennem",
+    "@iKnowWhereToGo": {},
+    "languagesSettings": "Nyelvi beállítások",
+    "@languagesSettings": {},
+    "leastRelevant": "Legkevésbé releváns",
+    "@leastRelevant": {},
+    "longestDuration": "Leghosszabb időtartam",
+    "@longestDuration": {},
+    "minAgo": "{number} perce",
+    "@minAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "library": "Könyvtár",
+    "@library": {},
+    "lojban": "Lojban",
+    "@lojban": {},
+    "kuanyama": "Kvanyama",
+    "@kuanyama": {},
+    "moreFilters": "Több szűrő",
+    "@moreFilters": {},
+    "navajo": "Navajo",
+    "@navajo": {},
+    "newsPolitics": "Hírek és politika",
+    "@newsPolitics": {},
+    "mostLikes": "Legtöbb kedvelés",
+    "@mostLikes": {},
+    "mostRecent": "Legújabb",
+    "@mostRecent": {},
+    "nameAZ": "Név (A-Z)",
+    "@nameAZ": {},
+    "nameZA": "Név (Z-A)",
+    "@nameZA": {},
+    "navigateToAccount": "Navigálás a fiókhoz",
+    "@navigateToAccount": {},
+    "newest": "Legújabb",
+    "@newest": {},
+    "oldest": "Legrégebbi",
+    "@oldest": {},
+    "oneReply": "1 válasz",
+    "@oneReply": {},
+    "onlineVideos": "Online videók",
+    "@onlineVideos": {},
+    "pauseVideo": "Videó szüneteltetése",
+    "@pauseVideo": {},
+    "playbackSettings": "Lejátszási beállítások",
+    "@playbackSettings": {},
+    "portugueseBrazilian": "Portugál (brazil)",
+    "@portugueseBrazilian": {},
+    "navigateToChannel": "Navigálás a csatornához",
+    "@navigateToChannel": {},
+    "phoneSettings": "Telefon beállításai",
+    "@phoneSettings": {},
+    "playVideo": "Videó lejátszása",
+    "@playVideo": {},
+    "pleaseContactYourPlatformAdministrator": "A rendelkezésre álló lehetőségekről további információért forduljon a platform adminisztrátorához.",
+    "@pleaseContactYourPlatformAdministrator": {},
+    "portuguesePortugal": "Portugál (Portugália)",
+    "@portuguesePortugal": {},
+    "mostViews": "Legtöbb megtekintés",
+    "@mostViews": {},
+    "myAccounts": "Saját fiókok",
+    "@myAccounts": {},
+    "myPlaylists": "Saját lejátszási listák",
+    "@myPlaylists": {},
+    "myPlatforms": "Saját platformok",
+    "@myPlatforms": {},
+    "myInterests": "Saját érdeklődési körök",
+    "@myInterests": {},
+    "myOtherPlatforms": "Saját egyéb platformok",
+    "@myOtherPlatforms": {},
+    "mySubscriptions": "Saját feliratkozások",
+    "@mySubscriptions": {},
+    "nolinguisticcontent": "Nincs nyelvi tartalom",
+    "@nolinguisticcontent": {},
+    "noPlatformsFound": "Nem találhatóak platformok",
+    "@noPlatformsFound": {},
+    "notNow": "Most nem",
+    "@notNow": {},
+    "noVideosInHistoryYet": "Még nincsenek videók az előzményekben",
+    "@noVideosInHistoryYet": {},
+    "noVideosInWatchLaterPlaylist": "Nincsenek videók a Később megnézendők lejátszási listában",
+    "@noVideosInWatchLaterPlaylist": {},
+    "onlyHttpsUrls": "Csak a HTTPS webcímek engedélyezettek.",
+    "@onlyHttpsUrls": {},
+    "onThePlatform": "A következő platformon: {instanceName}",
+    "@onThePlatform": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "peertubePlatforms": "PeerTube platformok",
+    "@peertubePlatforms": {},
+    "pin": "Kitűzés",
+    "@pin": {},
+    "platformHistory": "Platformok előzményei",
+    "@platformHistory": {},
+    "platformInstanceName": "{platformName} platform",
+    "@platformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformRemove": "Igen, a platform eltávolítása",
+    "@platformRemove": {},
+    "platforms": "Platformok",
+    "@platforms": {},
+    "platformUrl": "Platform kiszolgálója vagy webcíme",
+    "@platformUrl": {},
+    "pleaseDescribeTheIssue": "Írja le a problémát…",
+    "@pleaseDescribeTheIssue": {},
+    "pleaseEnterAUrl": "Adjon meg egy webcímet vagy egy kiszolgálót",
+    "@pleaseEnterAUrl": {},
+    "pleaseEnterYourPassword": "Adja meg a jelszavát.",
+    "@pleaseEnterYourPassword": {},
+    "pleaseEnterYourUsername": "Adja meg a felhasználónevét.",
+    "@pleaseEnterYourUsername": {},
+    "presentation": "Bemutató",
+    "@presentation": {},
+    "privacyBreachOrDoxxing": "Adatvédelem megkerülése vagy adatok kiszivárogtatása",
+    "@privacyBreachOrDoxxing": {},
+    "plateformsHistory": "Platformok előzményei",
+    "@plateformsHistory": {},
+    "music": "Zene",
+    "@music": {},
+    "name": "Név",
+    "@name": {},
+    "nauru": "Naurui",
+    "@nauru": {},
+    "ndonga": "Ndonga",
+    "@ndonga": {},
+    "next": "Következő",
+    "@next": {},
+    "northernSami": "Északi számi",
+    "@northernSami": {},
+    "northNdebele": "Északi ndebele",
+    "@northNdebele": {},
+    "norwegian": "Norvég",
+    "@norwegian": {},
+    "norwegianNynorsk": "Norvég nynorsk",
+    "@norwegianNynorsk": {},
+    "nyanja": "Nyandzsa",
+    "@nyanja": {},
+    "occitan": "Okcitán",
+    "@occitan": {},
+    "ojibwa": "Ojibwa",
+    "@ojibwa": {},
+    "onDate": "Ekkor: {date}",
+    "@onDate": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
+    "oneDayAgo": "1 napja",
+    "@oneDayAgo": {},
+    "oneHourAgo": "1 órája",
+    "@oneHourAgo": {},
+    "oneMonthAgo": "1 hónappal ezelőtt",
+    "@oneMonthAgo": {},
+    "oneYearAgo": "1 éve",
+    "@oneYearAgo": {},
+    "oriyamacrolanguage": "Orija (makronyelv)",
+    "@oriyamacrolanguage": {},
+    "oromo": "Oromó",
+    "@oromo": {},
+    "ossetian": "Oszét",
+    "@ossetian": {},
+    "pakistanSignLanguage": "Pakisztáni jelnyelv",
+    "@pakistanSignLanguage": {},
+    "panjabi": "Pandzsábi",
+    "@panjabi": {},
+    "people": "Emberek",
+    "@people": {},
+    "persian": "Perzsa",
+    "@persian": {},
+    "polish": "Lengyel",
+    "@polish": {},
+    "quechua": "Kecsua",
+    "@quechua": {},
+    "norwegianBokmal": "Norvég bokmål",
+    "@norwegianBokmal": {},
+    "pushto": "Pastu",
+    "@pushto": {},
+    "nepalimacrolanguage": "Nepáli (makronyelv)",
+    "@nepalimacrolanguage": {},
+    "oneWeekAgo": "1 héttel ezelőtt",
+    "@oneWeekAgo": {},
+    "recentlyAdded": "Nemrég hozzáadott",
+    "@recentlyAdded": {},
+    "platformKeepItInMyList": "Nem, maradjon a saját listán",
+    "@platformKeepItInMyList": {},
+    "privacyBreachOrDoxxingDescription": "Személyes információkat tartalmaz melyekkel követhető, beazonosítható, megkereshető vagy megszemélyesíthető valaki (például név, lakcím, telefonszám, e-mail-cím vagy hitelkártyaadatok).",
+    "@privacyBreachOrDoxxingDescription": {},
+    "redirection": "Hozzáférés a(z) {platformName} platformhoz",
+    "@redirection": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "redirectionPlatform": "A(z) {platformName} platform oldalára fog ugrani, és kilép a „Felfedezésből”.",
+    "@redirectionPlatform": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "refreshList": "Lista frissítése",
+    "@refreshList": {},
+    "removeInstanceDialog": "Biztos, hogy eltávolítja a(z) {instanceName} példányt a platformok közül? Az előzmények között továbbra is meg fog jelenni.",
+    "@removeInstanceDialog": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "relevance": "Fontosság",
+    "@relevance": {},
+    "federationInformationDescription": "A(z) {entityname} a következő platformról van föderálva a PeerTube hálózaton belül: {instanceName1}. A tartalma meg lesz osztva a föderált platformok között, így elérhető a jelenlegi {instanceName2} példányon, miközben tiszteletben tartják a decentralizáció elveit.",
+    "@federationInformationDescription": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            },
+            "instanceName1": {
+                "type": "String"
+            },
+            "instanceName2": {
+                "type": "String"
+            }
+        }
+    },
+    "infiniteScrollingDescription1": "Egyes alkalmazások végtelen görgetést használnak, hogy hosszabb ideig a képernyő előtt maradjon. ",
+    "@infiniteScrollingDescription1": {},
+    "infiniteScrollingDescription2": "Ezt a „sötét mintát” („trükkös felületet”) egyértelmű oldalszámozással helyettesítettük. Ezáltal a már megjelenített videók száma jobban láthatóvá válik. Ez segít abban, hogy abbahagyja az alkalmazás használatát, ha inkább valami mást szeretne csinálni.",
+    "@infiniteScrollingDescription2": {},
+    "localAccountDescription": "Alapértelmezés szerint egy saját helyi fiók jön létre, amely csak a telefonján tárolja az adatokat. Ez a helyi fiók lehetővé teszi a tartalmak felfedezését, és hozzáférést biztosít olyan funkciókhoz, mint a megtekintési előzmények, valamint a később megnézendők lejátszási listához.",
+    "@localAccountDescription": {},
+    "localAccountShortDescription": "A helyi fiók segítségével a telefonjáról kezelheti előzményeit és a „később megnézendők” lejátszási listáját.",
+    "@localAccountShortDescription": {},
+    "peertubeOnBoardingDescription": "A PeerTube-al a nagy technológiai vállalatoktól való függetlenséget választotta! Több mint 1700 független videóplatform vár Önre.",
+    "@peertubeOnBoardingDescription": {},
+    "platformDeletionConfirmation": "Biztos, hogy eltávolítja a(z) {instanceName} példányt a platformok közül? Ahhoz, hogy újra hozzáférjen, saját kezűleg kell megkeresnie az alkalmazáson keresztül.",
+    "@platformDeletionConfirmation": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformDoesNotAllowRemoteContent": "A platformja nem teszi lehetővé más platformok tartalmának megtekintését.",
+    "@platformDoesNotAllowRemoteContent": {},
+    "platformIsNotResponding": "A(z) {platformName} platform nem válaszol, próbálja meg újra később.",
+    "@platformIsNotResponding": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "removeInstanceDialogCancel": "Mégse, és visszatérés a saját listához",
+    "@removeInstanceDialogCancel": {},
+    "removeInstanceDialogConfirm": "Igen, a platform eltávolítása",
+    "@removeInstanceDialogConfirm": {},
+    "reportAComment": "Hozzászólás jelentése",
+    "@reportAComment": {},
+    "removeInstanceDialogHeader": "Megerősítés",
+    "@removeInstanceDialogHeader": {},
+    "report": "Jelentés",
+    "@report": {},
+    "reportAnAccount": "Fiók jelentése",
+    "@reportAnAccount": {},
+    "reset": "Visszaállítás",
+    "@reset": {},
+    "searchPeertubeContent": "Keresés a PeerTube tartalmakban",
+    "@searchPeertubeContent": {},
+    "searchPeertubePlatforms": "Keresés a PeerTube platformok között",
+    "@searchPeertubePlatforms": {},
+    "selectAll": "Összes kiválasztása",
+    "@selectAll": {},
+    "selectLanguage": "Nyelv kiválasztása",
+    "@selectLanguage": {},
+    "reportAVideo": "Videó jelentése",
+    "@reportAVideo": {},
+    "reportBug": "Hiba jelentése",
+    "@reportBug": {},
+    "reportVideo": "A(z) „{videoName}” videó jelentése",
+    "@reportVideo": {
+        "placeholders": {
+            "videoName": {
+                "type": "String"
+            }
+        }
+    },
+    "returnToHome": "Vissza a Főoldalra",
+    "@returnToHome": {},
+    "runningPlatform": "Futó platform",
+    "@runningPlatform": {},
+    "searchForAnotherPlatform": "Másik platform keresése",
+    "@searchForAnotherPlatform": {},
+    "seeAll": "Összes\nmegtekintése",
+    "@seeAll": {},
+    "selectContentLanguages": "Tartalom nyelvek kiválasztása",
+    "@selectContentLanguages": {},
+    "selectionOfPopularContent": "Íme egy válogatás a népszerű tartalmakból.",
+    "@selectionOfPopularContent": {},
+    "selectTheme": "Téma kiválasztása",
+    "@selectTheme": {},
+    "sentryIsNotActivatedPleaseTryAgainLater": "A Sentry nincs aktiválva. Próbálja meg újra később.",
+    "@sentryIsNotActivatedPleaseTryAgainLater": {},
+    "resetFilters": "Szűrők alaphelyzetbe állítása",
+    "@resetFilters": {},
+    "romanian": "Román",
+    "@romanian": {},
+    "romansh": "Romansh",
+    "@romansh": {},
+    "rundi": "Rundi",
+    "@rundi": {},
+    "russian": "Orosz",
+    "@russian": {},
+    "russianSignLanguage": "Orosz jelnyelv",
+    "@russianSignLanguage": {},
+    "samoan": "Szamoai",
+    "@samoan": {},
+    "sango": "Szangó",
+    "@sango": {},
+    "sardinian": "Szardíniai",
+    "@sardinian": {},
+    "saudiArabianSignLanguage": "Szaúd-arábiai jelnyelv",
+    "@saudiArabianSignLanguage": {},
+    "scottishGaelic": "Skót gael",
+    "@scottishGaelic": {},
+    "scienceTechnology": "Tudomány és technológia",
+    "@scienceTechnology": {},
+    "sepiaDefeated": "Legyőzött Sepia",
+    "@sepiaDefeated": {},
+    "sepiaPeertubeMascot": "Sepia, a PeerTube kabalája",
+    "@sepiaPeertubeMascot": {},
+    "sepiaPointing": "A Peertube kabalája, Sepia, rámutatva",
+    "@sepiaPointing": {},
+    "sepiaTheCuttlefish": "Sepia a tintahal",
+    "@sepiaTheCuttlefish": {},
+    "serbian": "Szerb",
+    "@serbian": {},
+    "serboCroatian": "Szerbhorvát",
+    "@serboCroatian": {},
+    "settings": "Beállítások",
+    "@settings": {},
+    "setAsFavoriteAccount": "Kedvenc fiókként beállítva",
+    "@setAsFavoriteAccount": {},
+    "setYourPreferences": "Adja meg a beállításokat az ízlésének megfelelő tartalom megjelenítéséhez!",
+    "@setYourPreferences": {},
+    "share": "Megosztás",
+    "@share": {},
+    "shona": "Sona",
+    "@shona": {},
+    "sichuanYi": "Szecsuáni yi",
+    "@sichuanYi": {},
+    "sindhi": "Szindhi",
+    "@sindhi": {},
+    "sinhala": "Szingaléz",
+    "@sinhala": {},
+    "slovak": "Szlovák",
+    "@slovak": {},
+    "slovenian": "Szlovén",
+    "@slovenian": {},
+    "somali": "Szomáli",
+    "@somali": {},
+    "southAfricanSignLanguage": "Dél-afrikai jelnyelv",
+    "@southAfricanSignLanguage": {},
+    "southernSotho": "Déli szoto",
+    "@southernSotho": {},
+    "southNdebele": "Déli ndebele",
+    "@southNdebele": {},
+    "spamAdOrFalseNews": "Kéretlen tartalom, reklám vagy álhír",
+    "@spamAdOrFalseNews": {},
+    "shortestDuration": "Legrövidebb időtartam",
+    "@shortestDuration": {},
+    "showFullHistory": "Teljes előzmények megjelenítése",
+    "@showFullHistory": {},
+    "showInformation": "Információ megjelenítése",
+    "@showInformation": {},
+    "showMorePlatforms": "További platformok megjelenítése",
+    "@showMorePlatforms": {},
+    "showMoreVideos": "További videók megjelenítése",
+    "@showMoreVideos": {},
+    "showPlatformFeatures": "A platform jellemzőinek megjelenítése",
+    "@showPlatformFeatures": {},
+    "similarVideos": "Hasonló videók",
+    "@similarVideos": {},
+    "simplifiedChinese": "Egyszerűsített kínai",
+    "@simplifiedChinese": {},
+    "spamAdOrFalseNewsDescription": "Marketinget, kéretlen tartalmat, szándékos álhíreket vagy egyéb félrevezető bélyegképet/szöveget/címkéket tartalmaz. Biztosítson megbízható forrásokat az álhírek jelentéséhez.",
+    "@spamAdOrFalseNewsDescription": {},
+    "spanishLatinAmerica": "Spanyol (Latin-Amerika)",
+    "@spanishLatinAmerica": {},
+    "spanishSpain": "Spanyol (Spanyolország)",
+    "@spanishSpain": {},
+    "switchToPlatformInstanceName": "Váltás a(z) {platformName} platformra",
+    "@switchToPlatformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "thankYouForYourReport": "Köszönjük a jelentést!",
+    "@thankYouForYourReport": {},
+    "themeMode": "Válasszon témát",
+    "@themeMode": {},
+    "thisUrlDoesNotWork": "Ez a webcím nem működik: {error}",
+    "@thisUrlDoesNotWork": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "sports": "Sport",
+    "@sports": {},
+    "startAt": "Kezdés:",
+    "@startAt": {},
+    "stopAt": "Befejezés:",
+    "@stopAt": {},
+    "submit": "Elküldés",
+    "@submit": {},
+    "subscribe": "Feliratkozás",
+    "@subscribe": {},
+    "sundanese": "Szundanéz",
+    "@sundanese": {},
+    "support": "Támogatás",
+    "@support": {},
+    "swahilimacrolanguage": "Szuahéli (makronyelv)",
+    "@swahilimacrolanguage": {},
+    "swati": "Szvázi",
+    "@swati": {},
+    "swedish": "Svéd",
+    "@swedish": {},
+    "swedishSignLanguage": "Svéd jelnyelv",
+    "@swedishSignLanguage": {},
+    "systemTheme": "Rendszer",
+    "@systemTheme": {},
+    "tagalog": "Tagalog",
+    "@tagalog": {},
+    "tags": "Címkék",
+    "@tags": {},
+    "tahitian": "Tahiti",
+    "@tahitian": {},
+    "tajik": "Tádzsik",
+    "@tajik": {},
+    "tamil": "Tamil",
+    "@tamil": {},
+    "tatar": "Tatár",
+    "@tatar": {},
+    "telugu": "Telugu",
+    "@telugu": {},
+    "thai": "Thai",
+    "@thai": {},
+    "theme": "Téma",
+    "@theme": {},
+    "thisCommentHasBeenDeleted": "Ezt a hozzászólást törölték",
+    "@thisCommentHasBeenDeleted": {},
+    "thumbnails": "Bélyegképek",
+    "@thumbnails": {},
+    "thumbnailsReportDescription": "A fenti csak bélyegképekben látható.",
+    "@thumbnailsReportDescription": {},
+    "toInstanceName": "a következőhöz: {instanceName}",
+    "@toInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "tibetan": "Tibeti",
+    "@tibetan": {},
+    "tigrinya": "Tigrinya",
+    "@tigrinya": {},
+    "tokiPona": "Toki pona",
+    "@tokiPona": {},
+    "tongaTongaIslands": "Tonga (Tonga-szigetek)",
+    "@tongaTongaIslands": {},
+    "totalChannels": "{channelscount} csatorna",
+    "@totalChannels": {
+        "placeholders": {
+            "channelscount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalComments": "{commentsCount} hozzászólás",
+    "@totalComments": {
+        "placeholders": {
+            "commentsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalFollowers": "{followerscount} követő",
+    "@totalFollowers": {
+        "placeholders": {
+            "followerscount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalUsers": "{usersCount} felhasználó",
+    "@totalUsers": {
+        "placeholders": {
+            "usersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalVideos": "{total} videó",
+    "@totalVideos": {
+        "placeholders": {
+            "total": {
+                "type": "String"
+            }
+        }
+    },
+    "totalVideosDisplayed": "{totalVideos} megjelenített videó",
+    "@totalVideosDisplayed": {
+        "placeholders": {
+            "totalVideos": {
+                "type": "String"
+            }
+        }
+    },
+    "totalViewers": "{viewers} néző",
+    "@totalViewers": {
+        "placeholders": {
+            "viewers": {
+                "type": "String"
+            }
+        }
+    },
+    "unableToConnect": "Nem sikerült csatlakozni",
+    "@unableToConnect": {},
+    "unauthorizedAction": "Jogosulatlan tevékenység",
+    "@unauthorizedAction": {},
+    "unknownVersion": "Ismeretlen verzió",
+    "@unknownVersion": {},
+    "unsubscribe": "Leiratkozás",
+    "@unsubscribe": {},
+    "valencian": "Valencia",
+    "@valencian": {},
+    "version": "Verzió",
+    "@version": {},
+    "versionTooOld": "A platform verziója túl régi.",
+    "@versionTooOld": {},
+    "videochannelFollowersCount": "{followersCount} követő",
+    "@videochannelFollowersCount": {
+        "placeholders": {
+            "followersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "videoChannelManagedBy": "Videócsatorna által kezelt",
+    "@videoChannelManagedBy": {},
+    "videoFilters": "Videószűrők",
+    "@videoFilters": {},
+    "totalReplies": "{count} válasz",
+    "@totalReplies": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "totalViews": "{viewsCount} megtekintés",
+    "@totalViews": {
+        "placeholders": {
+            "viewsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "traditionalChinese": "Hagyományos kínai",
+    "@traditionalChinese": {},
+    "unbookmarkedPlatforms": "Nem könyvjelzőzött platformok",
+    "@unbookmarkedPlatforms": {},
+    "unpin": "Kitűzés megszüntetése",
+    "@unpin": {},
+    "updateMyInterests": "Saját érdeklődési körök frissítése",
+    "@updateMyInterests": {},
+    "videoChannelBanner": "Videócsatorna borítóképe",
+    "@videoChannelBanner": {},
+    "travels": "Utazások",
+    "@travels": {},
+    "trending": "Felkapott",
+    "@trending": {},
+    "tsonga": "Conga",
+    "@tsonga": {},
+    "tswana": "Csvana",
+    "@tswana": {},
+    "turkish": "Török",
+    "@turkish": {},
+    "turkmen": "Türkmén",
+    "@turkmen": {},
+    "twi": "Tvi",
+    "@twi": {},
+    "uighur": "Ujgur",
+    "@uighur": {},
+    "ukrainian": "Ukrán",
+    "@ukrainian": {},
+    "unknownLanguage": "Ismeretlen nyelv",
+    "@unknownLanguage": {},
+    "urdu": "Urdu",
+    "@urdu": {},
+    "username": "Felhasználónév",
+    "@username": {},
+    "uzbek": "Üzbég",
+    "@uzbek": {},
+    "vehicles": "Járművek",
+    "@vehicles": {},
+    "venda": "Venda",
+    "@venda": {},
+    "videoList": "Videólista",
+    "@videoList": {},
+    "views": "megtekintés",
+    "@views": {},
+    "weeksAgo": "{number} hete",
+    "@weeksAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "videoSettings": "Videóbeállítások",
+    "@videoSettings": {},
+    "videos": "Videók",
+    "@videos": {},
+    "vietnamese": "Vietnámi",
+    "@vietnamese": {},
+    "violentOrRepulsive": "Erőszakos vagy visszataszító",
+    "@violentOrRepulsive": {},
+    "vodVideos": "VOD videók",
+    "@vodVideos": {},
+    "walloon": "Vallon",
+    "@walloon": {},
+    "watchLater": "Megnézés később",
+    "@watchLater": {},
+    "welsh": "Walesi",
+    "@welsh": {},
+    "westernFrisian": "Nyugati fríz",
+    "@westernFrisian": {},
+    "wolof": "Volof",
+    "@wolof": {},
+    "watchThisVideo": "Videó megnézése",
+    "@watchThisVideo": {},
+    "welcomeOnPeertube": "Üdvözöljük a PeerTube-on!",
+    "@welcomeOnPeertube": {},
+    "wordSeparator": " ",
+    "@wordSeparator": {},
+    "videoItem": "Videóelem",
+    "@videoItem": {},
+    "worstMatch": "Legrosszabb találat",
+    "@worstMatch": {},
+    "violentOrRepulsiveDescription": "Támadó, erőszakos vagy durva nyelvezetet vagy ikonográfiát tartalmaz.",
+    "@violentOrRepulsiveDescription": {},
+    "xhosa": "Xhosza",
+    "@xhosa": {},
+    "yiddish": "Jiddis",
+    "@yiddish": {},
+    "yoruba": "Joruba",
+    "@yoruba": {},
+    "yearsAgo": "{number} éve",
+    "@yearsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "youAreAboutToDeleteThisAccount": "A fiók törlésére készül. Ezzel a fiók munkamenete megszűnik.",
+    "@youAreAboutToDeleteThisAccount": {},
+    "youAreAboutToLogOut": "Kijelentkezésre készül. Ezzel a fiók munkamenete véget ér.",
+    "@youAreAboutToLogOut": {},
+    "youAreCurrentlyOnThePlatform": "Jelenleg ezen platformon van:",
+    "@youAreCurrentlyOnThePlatform": {},
+    "yourOtherAccounts": "Egyéb saját fiókok",
+    "@yourOtherAccounts": {},
+    "yourReportWillBeSentToModeratorsOfCurrenthost": "A jelentése el lesz küldve a(z) {currenthost} moderátorainak.",
+    "@yourReportWillBeSentToModeratorsOfCurrenthost": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            }
+        }
+    },
+    "yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": "A jelentése el lesz küldve a(z) {currenthost} moderátorainak, és továbbítva lesz a videó forrásához ({otherHost}) is.",
+    "@yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            },
+            "otherHost": {
+                "type": "String"
+            }
+        }
+    },
+    "zhuang": "Csuang",
+    "@zhuang": {},
+    "zulu": "Zulu",
+    "@zulu": {},
+    "deleteFromHistory": "Törlés az előzményekből",
+    "@deleteFromHistory": {},
+    "done": "Kész",
+    "@done": {},
+    "playlists": "Lejátszási listák",
+    "@playlists": {},
+    "deletePlaylist": "Lejátszási lista törlése",
+    "@deletePlaylist": {},
+    "saveVideoTo": "Videó mentése ide…",
+    "@saveVideoTo": {},
+    "thisChannelDoesNotHavePlaylists": "Ez a csatorna nem rendelkezik lejátszási listákkal.",
+    "@thisChannelDoesNotHavePlaylists": {},
+    "deletePlaylistConfirmation": "Biztos, hogy törli ezt a lejátszási listát?",
+    "@deletePlaylistConfirmation": {},
+    "saveToPlaylist": "Mentés a lejátszási listába",
+    "@saveToPlaylist": {},
+    "newPlaylist": "Új lejátszási lista",
+    "@newPlaylist": {},
+    "onePlaylist": "1 lejátszási lista",
+    "@onePlaylist": {},
+    "totalPlaylists": "{count} lejátszási lista",
+    "@totalPlaylists": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "videoAddedInPlaylist": "Videó hozzáadva a következőhöz: {displayname}",
+    "@videoAddedInPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "videoRemovedFromPlaylist": "Videó eltávolítva a következőből: {displayname}",
+    "@videoRemovedFromPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "automaticallyPlayVideosDescription": "Ha egy videóoldalon van, indítsa el közvetlenül a videó lejátszását.",
+    "@automaticallyPlayVideosDescription": {},
+    "off": "Ki",
+    "@off": {},
+    "backToExplore": "Vissza a Felfedezéshez",
+    "@backToExplore": {},
+    "automaticallyPlayVideos": "Videók automatikus lejátszása",
+    "@automaticallyPlayVideos": {},
+    "playAll": "Összes lejátszása",
+    "@playAll": {},
+    "mfaTokenDescription": "Adja meg a telefonos alkalmazása által előállított kétlépcsős hitelesítési kódot",
+    "@mfaTokenDescription": {},
+    "noDataAvailable": "Nincs elérhető adat.",
+    "@noDataAvailable": {},
+    "createAPlaylist": "Lejátszási lista létrehozása",
+    "@createAPlaylist": {},
+    "errorWhileLoadingPlaylist": "Hiba történt a lejátszási lista betöltése közben.",
+    "@errorWhileLoadingPlaylist": {},
+    "nextInPlaylist": "Következő: {element}",
+    "@nextInPlaylist": {
+        "placeholders": {
+            "element": {
+                "type": "String"
+            }
+        }
+    },
+    "noResult": "Nincs találat.",
+    "@noResult": {},
+    "noVideoSelected": "Nincs kiválasztott videó",
+    "@noVideoSelected": {},
+    "searchLanguage": "Keresés nyelve",
+    "@searchLanguage": {},
+    "endOfPlaylist": "A lejátszási lista vége",
+    "@endOfPlaylist": {},
+    "languageOfTheApp": "Alkalmazás nyelve",
+    "@languageOfTheApp": {},
+    "description": "Leírás",
+    "@description": {},
+    "displayName": "Megjelenítendő név",
+    "@displayName": {},
+    "errorWord": "Hiba",
+    "@errorWord": {},
+    "mfaToken": "Kétlépcsős hitelesítési token",
+    "@mfaToken": {},
+    "noComments": "Nincsenek hozzászólások.",
+    "@noComments": {},
+    "privacy": "Adatvédelem",
+    "@privacy": {},
+    "public": "Nyilvános",
+    "@public": {},
+    "contentLanguagesDescription": "Csak a következő nyelveken vagy felirattal elérhető videók megjelenítése",
+    "@contentLanguagesDescription": {},
+    "password": "Jelszó",
+    "@password": {},
+    "private": "Személyes",
+    "@private": {},
+    "search": "Keresés",
+    "@search": {},
+    "startsAt": "Kezdés: {duration}",
+    "@startsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "showLess": "Kevesebb megjelenítése",
+    "@showLess": {},
+    "showMeThisAgain": "Megjelenítés továbbra is",
+    "@showMeThisAgain": {},
+    "showMore": "Több megjelenítése",
+    "@showMore": {},
+    "speed": "Sebesség",
+    "@speed": {},
+    "switchToThisAccount": "Váltás erre a fiókra",
+    "@switchToThisAccount": {},
+    "stopsAt": "Befejezés: {duration}",
+    "@stopsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "startsAtAndStopsAt": "Kezdés: {startDuration}, befejezés: {stopTime}",
+    "@startsAtAndStopsAt": {
+        "placeholders": {
+            "startDuration": {
+                "type": "String"
+            },
+            "stopTime": {
+                "type": "String"
+            }
+        }
+    },
+    "subtitlesCc": "Feliratok/CC",
+    "@subtitlesCc": {},
+    "success": "Sikeres",
+    "@success": {},
+    "unlisted": "Nem listázott",
+    "@unlisted": {},
+    "updatePlaylist": "Lejátszási lista frissítése",
+    "@updatePlaylist": {},
+    "videoChannel": "Videócsatorna",
+    "@videoChannel": {},
+    "filterByMyInterestsWithCount": "Szűrés saját érdeklődési körök szerint ({count})",
+    "@filterByMyInterestsWithCount": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "videoChannelFederatedFromThisPlatform": "A videócsatorna föderálva van a következő platformról:",
+    "@videoChannelFederatedFromThisPlatform": {},
+    "youHaveBeenDisconnectedFromYourAccountPleaseLogInAgain": "Leválasztották a fiókjáról. Jelentkezzen be újra.",
+    "@youHaveBeenDisconnectedFromYourAccountPleaseLogInAgain": {},
+    "accountFederatedFromThisPlatform": "A fiók föderálva van a következő platformról:",
+    "@accountFederatedFromThisPlatform": {},
+    "noInterestsDescription": "Válasszon ki legalább egy érdeklődési kört a beállításokban.",
+    "@noInterestsDescription": {},
+    "noInterestsTitle": "Még nincsenek beállítva érdeklődési körök",
+    "@noInterestsTitle": {},
+    "cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": "Nem lehet \"nyilvános\" vagy \"nem listázott\" lejátszási listát beállítani, amely nincs csatornához rendelve.",
+    "@cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": {},
+    "noneChannel": "Nincs",
+    "@noneChannel": {},
+    "advancedSettings": "Speciális beállítások",
+    "@advancedSettings": {},
+    "indexUsedToDisplayTheListOfPeertubePlatforms": "A PeerTube platformok listájának megjelenítésére használt index.",
+    "@indexUsedToDisplayTheListOfPeertubePlatforms": {},
+    "platformIndexHost": "Platformindex kiszolgálója",
+    "@platformIndexHost": {},
+    "searchIndex": "Keresőindex",
+    "@searchIndex": {},
+    "searchIndexUsedToDisplayVideosInTheExploreSectionOfTheLocalAccount": "A helyi fiók „Felfedezés” szakaszában a videók megjelenítéséhez használt keresőindex.",
+    "@searchIndexUsedToDisplayVideosInTheExploreSectionOfTheLocalAccount": {},
+    "platformIndex": "Platformindex",
+    "@platformIndex": {},
+    "searchIndexHost": "Keresőindex kiszolgálója",
+    "@searchIndexHost": {},
+    "autoPlayVideoSettingUpdated": "Automatikus lejátszás videóbeállítása frissítve",
+    "@autoPlayVideoSettingUpdated": {},
+    "avatarUploadedSuccessfully": "A profilkép feltöltése sikeres!",
+    "@avatarUploadedSuccessfully": {},
+    "changeEmail": "E-mail-cím módosítása",
+    "@changeEmail": {},
+    "changePassword": "Jelszó módosítása",
+    "@changePassword": {},
+    "confirmNewPassword": "Új jelszó megerősítése",
+    "@confirmNewPassword": {},
+    "currentPassword": "Jelenlegi jelszó",
+    "@currentPassword": {},
+    "chooseFromGallery": "Válasszon a galériából",
+    "@chooseFromGallery": {},
+    "connectionSettings": "Csatlakozási beállítások",
+    "@connectionSettings": {},
+    "emailUpdatedSuccessfully": "Az e-mail-cím sikeresen frissítve: Ellenőrizze e-mailjeit az új e-mail-cím megerősítéséhez.",
+    "@emailUpdatedSuccessfully": {},
+    "contentSettings": "Tartalombeállítások",
+    "@contentSettings": {},
+    "emailIsAwaitingEmailVerification": "{email} e-mail-cím megerősítésre vár",
+    "@emailIsAwaitingEmailVerification": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "enterADescriptionAboutYourself": "Adjon meg egy leírást saját magáról",
+    "@enterADescriptionAboutYourself": {},
+    "enterYourCurrentPassword": "Adja meg jelenlegi jelszavát",
+    "@enterYourCurrentPassword": {},
+    "enterYourDisplayName": "Adja meg a megjelenített nevét",
+    "@enterYourDisplayName": {},
+    "enterYourNewEmail": "Adja meg új e-mail-címét",
+    "@enterYourNewEmail": {},
+    "enterYourNewPassword": "Adja meg az új jelszavát",
+    "@enterYourNewPassword": {},
+    "failedToCaptureImage": "A kép rögzítése sikertelen: {error}",
+    "@failedToCaptureImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToPickImage": "A kép kiválasztása sikertelen: {error}",
+    "@failedToPickImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToUpdateAutoPlayVideoSetting": "Az automatikus videólejátszás beállítása sikertelen",
+    "@failedToUpdateAutoPlayVideoSetting": {},
+    "failedToUploadAvatar": "A profilkép feltöltése sikertelen: {error}",
+    "@failedToUploadAvatar": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "fileIsTooLarge": "A fájl túl nagy : a maximális méret {size} KB",
+    "@fileIsTooLarge": {
+        "placeholders": {
+            "size": {
+                "type": "double",
+                "format": "compact"
+            }
+        }
+    },
+    "manageTwoFactorAuthentication": "Kétlépcsős hitelesítés kezelése",
+    "@manageTwoFactorAuthentication": {},
+    "newEmail": "Új e-mail",
+    "@newEmail": {},
+    "newPassword": "Új jelszó",
+    "@newPassword": {},
+    "newPasswordsDoNotCorrespond": "Az új jelszó és a megerősített jelszó nem egyezik.",
+    "@newPasswordsDoNotCorrespond": {},
+    "twoFactorAuthenticationDescription": "A kétlépcsős hitelesítés egy további védelmi réteget nyújt a fiókja számára azzal, hogy egy számkódot kér egy másik eszközről (általában mobiltelefonról), amikor Ön bejelentkezik.",
+    "@twoFactorAuthenticationDescription": {},
+    "noUserFound": "Nem található felhasználó",
+    "@noUserFound": {},
+    "twoFactorAuthentication": "Kétlépcsős hitelesítés",
+    "@twoFactorAuthentication": {},
+    "passwordUpdatedSuccessfully": "Jelszó sikeresen frissítve",
+    "@passwordUpdatedSuccessfully": {},
+    "peopleCanFindYouUsingUsername": "Az emberek megtalálhatják Önt a @{username}@{host}",
+    "@peopleCanFindYouUsingUsername": {
+        "placeholders": {
+            "username": {
+                "type": "String"
+            },
+            "host": {
+                "type": "String"
+            }
+        }
+    },
+    "profileSettings": "Profil beállítások",
+    "@profileSettings": {},
+    "takeAPhoto": "Készítsen egy fényképet",
+    "@takeAPhoto": {},
+    "yourCurrentEmailIs": "Az Ön jelenlegi {userEmail} e-mail-címe. Soha nem jelenik meg a nyilvánosan.",
+    "@yourCurrentEmailIs": {
+        "placeholders": {
+            "userEmail": {
+                "type": "String"
+            }
+        }
+    },
+    "reEnterYourNewPassword": "Adja meg újra az új jelszót",
+    "@reEnterYourNewPassword": {},
+    "youCanTSelectMoreThan20Items": "Nem választhat ki 20-nál több elemet, hacsak nem választja ki az összeset.",
+    "@youCanTSelectMoreThan20Items": {},
+    "saveProfile": "Profil mentése",
+    "@saveProfile": {},
+    "anEmailHasBeenSent": "A(z) {email} címre küldtünk egy e-mailt a jelszó visszaállítására vonatkozó utasításokkal.",
+    "@anEmailHasBeenSent": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "forgotYourPassword": "Elfelejtett jelszó",
+    "@forgotYourPassword": {},
+    "forgotYourPasswordDescription": "Adja meg az e-mail-címét és küldünk egy hivatkozást a jelszó visszaállításához.",
+    "@forgotYourPasswordDescription": {},
+    "unsupportedVersion": "Nem támogatott verzió",
+    "@unsupportedVersion": {},
+    "weRecommendUsingAndroidMinVersion": "Eszközén az Android egy régebbi verziója fut. A legjobb élmény érdekében az Android {androidMinVersion} vagy magasabb verzióját javasoljuk.",
+    "@weRecommendUsingAndroidMinVersion": {
+        "placeholders": {
+            "androidMinVersion": {
+                "type": "String"
+            }
+        }
+    },
+    "yourDeviceIsNotOfficiallySupported": "Az eszköze hivatalosan nem támogatott.",
+    "@yourDeviceIsNotOfficiallySupported": {},
+    "weRecommendUsingiOSMinVersion": "Eszközén az iOS régebbi verziója fut. A legjobb élmény érdekében az iOS {iosMinVersion} vagy magasabb verzióját javasoljuk.",
+    "@weRecommendUsingiOSMinVersion": {
+        "placeholders": {
+            "iosMinVersion": {
+                "type": "String"
+            }
+        }
+    },
+    "hottest": "Legnépszerűbb",
+    "@hottest": {},
+    "noInternetConnection": "Nincs internetkapcsolat",
+    "@noInternetConnection": {},
+    "findNewVideos": "Új videók keresése",
+    "@findNewVideos": {},
+    "pleaseChooseAPlatform": "Válasszon ki egy platformot annak kezdőlapjának eléréséhez.",
+    "@pleaseChooseAPlatform": {},
+    "onHostPlatform": "A(z) {platformHost} platformon",
+    "@onHostPlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "hidePassword": "Jelszó elrejtése",
+    "@hidePassword": {},
+    "saveVideoToPlaylistDisplayname": "Videó mentése {playlistDisplayname}",
+    "@saveVideoToPlaylistDisplayname": {
+        "placeholders": {
+            "playlistDisplayname": {
+                "type": "String"
+            }
+        }
+    },
+    "illustrationOfDifferentPeertubePlatforms": "A különböző peertube platformok illusztrációja",
+    "@illustrationOfDifferentPeertubePlatforms": {},
+    "platformBanner": "Platform borítóképe",
+    "@platformBanner": {},
+    "showPassword": "Jelszó megjelenítése",
+    "@showPassword": {},
+    "playlistThumbnail": "Lejátszási lista bélyegképe",
+    "@playlistThumbnail": {},
+    "close": "Bezárás",
+    "@close": {},
+    "defaultPath": "Alapértelmezett útvonal",
+    "@defaultPath": {},
+    "deleteFromDownloads": "Törlés a letöltések közül",
+    "@deleteFromDownloads": {},
+    "downloading": "Letöltés...",
+    "@downloading": {},
+    "downloadIsNotEnabledForThisVideo": "A videó letöltése nem engedélyezett.",
+    "@downloadIsNotEnabledForThisVideo": {},
+    "downloads": "Letöltések",
+    "@downloads": {},
+    "downloadTheVideo": "Töltse le a videót",
+    "@downloadTheVideo": {},
+    "noFileFound": "Nincs fájl",
+    "@noFileFound": {},
+    "selectDownloadDirectory": "Válassza ki a letöltési mappát",
+    "@selectDownloadDirectory": {},
+    "startDownload": "Letöltés indítása",
+    "@startDownload": {},
+    "youWillNoLongerBeAbleToWatchThisVideoOffline": "Ezt a videót többé nem lehet offline módban megtekinteni.",
+    "@youWillNoLongerBeAbleToWatchThisVideoOffline": {},
+    "downloadingWithProgress": "Letöltés... {progress}%",
+    "@downloadingWithProgress": {
+        "placeholders": {
+            "progress": {
+                "type": "String"
+            }
+        }
+    },
+    "videoDeletedFromDownloads": "Videó törölve a letöltések közül",
+    "@videoDeletedFromDownloads": {},
+    "downloadFailed": "A letöltés sikertelen",
+    "@downloadFailed": {},
+    "downloadPath": "Letöltés útvonala",
+    "@downloadPath": {},
+    "downloadSettings": "Letöltési beállítások",
+    "@downloadSettings": {},
+    "show": "Megjelenítés",
+    "@show": {},
+    "myAccount": "Saját fiók",
+    "@myAccount": {},
+    "auto": "Automatikus",
+    "@auto": {},
+    "h1080p": "1080p",
+    "@h1080p": {},
+    "h1440p": "1440p",
+    "@h1440p": {},
+    "h144p": "144p",
+    "@h144p": {},
+    "h240p": "240p",
+    "@h240p": {},
+    "h360p": "360p",
+    "@h360p": {},
+    "h480p": "480p",
+    "@h480p": {},
+    "h720p": "720p",
+    "@h720p": {},
+    "volume": "Hangerő",
+    "@volume": {},
+    "brightness": "Fényerő",
+    "@brightness": {},
+    "disableClosedCaptions": "Feliratok letiltása",
+    "@disableClosedCaptions": {},
+    "h4k": "4k",
+    "@h4k": {},
+    "videoProgressIndicator": "Videó előrehaladás jelző",
+    "@videoProgressIndicator": {},
+    "normal": "Normál",
+    "@normal": {},
+    "selectPlaybackSpeed": "Válassza ki a lejátszási sebességet",
+    "@selectPlaybackSpeed": {},
+    "audioOnly": "Csak hang",
+    "@audioOnly": {},
+    "theVerificationCodeIsNotValid": "Az ellenőrző kód érvénytelen.",
+    "@theVerificationCodeIsNotValid": {},
+    "downloadHasCompletedSuccessfully": "A(z) „{videoName} ” letöltése sikeresen befejeződött.",
+    "@downloadHasCompletedSuccessfully": {
+        "placeholders": {
+            "videoName": {
+                "type": "String"
+            }
+        }
+    },
+    "loginInProgress": "Bejelentkezés folyamatban...",
+    "@loginInProgress": {},
+    "orSignInWith": "Vagy jelentkezzen be ezzel:",
+    "@orSignInWith": {},
+    "connectedAccountDescriptionAppbarDialog": "Szeretne feliratkozni egy csatornára? Hozzáférni a történetéhez a számítógépéről? Hozzon létre egy fiókot a választott PeerTube platformon!",
+    "@connectedAccountDescriptionAppbarDialog": {},
+    "discoverPlatforms": "platformok felfedezését",
+    "@discoverPlatforms": {},
+    "keepControlOverYourVideos": "Tartsa kézben a videóit",
+    "@keepControlOverYourVideos": {},
+    "thisDataIsOnlyStoredOnYourPhone": "Ezek az adatok csak a telefonján vannak tárolva.",
+    "@thisDataIsOnlyStoredOnYourPhone": {},
+    "yourLocalAccountAllowsYouTo": "A helyi fiók lehetővé teszi, hogy:",
+    "@yourLocalAccountAllowsYouTo": {},
+    "yourLocalAccountAllowsYouTo1": "új videók felfedezését",
+    "@yourLocalAccountAllowsYouTo1": {},
+    "yourLocalAccountAllowsYouTo2": "az előzmények megtekintését",
+    "@yourLocalAccountAllowsYouTo2": {},
+    "yourLocalAccountAllowsYouTo3": "videók hozzáadását a később megnézendőkhöz",
+    "@yourLocalAccountAllowsYouTo3": {},
+    "whatIsALocalAccount": "Mi az a helyi fiók?",
+    "@whatIsALocalAccount": {},
+    "addAChapter": "Fejezet hozzáadása",
+    "@addAChapter": {},
+    "addEditor": "Szerkesztő hozzáadása",
+    "@addEditor": {},
+    "cancelUploadDescription": "Ez leállítja a feltöltést és törli az összes előrehaladást.",
+    "@cancelUploadDescription": {},
+    "captionsCount": "{captionsLength} felirat",
+    "@captionsCount": {
+        "placeholders": {
+            "captionsLength": {
+                "type": "int"
+            }
+        }
+    },
+    "channelNameAlreadyExistsOnThisPlatform": "A(z) „{name} ” csatorna neve már létezik ezen a platformon.",
+    "@channelNameAlreadyExistsOnThisPlatform": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "chaptersCount": "{chaptersLength} fejezet",
+    "@chaptersCount": {
+        "placeholders": {
+            "chaptersLength": {
+                "type": "int"
+            }
+        }
+    },
+    "add": "Hozzáadás",
+    "@add": {},
+    "addACaption": "Felirat hozzáadása",
+    "@addACaption": {},
+    "avatar": "Profilkép",
+    "@avatar": {},
+    "banner": "Borítókép",
+    "@banner": {},
+    "changeOwnership": "Tulajdonjog átruházása",
+    "@changeOwnership": {},
+    "chapters": "Fejezetek",
+    "@chapters": {},
+    "create": "Létrehozás",
+    "@create": {},
+    "creator": "Létrehozó",
+    "@creator": {},
+    "goLive": "Élő közvetítés",
+    "@goLive": {},
+    "images": "Képek",
+    "@images": {},
+    "informations": "Információk",
+    "@informations": {},
+    "preview": "Előnézet",
+    "@preview": {},
+    "publish": "Közzététel",
+    "@publish": {},
+    "removeAvatar": "Profilkép eltávolítása",
+    "@removeAvatar": {},
+    "removeBanner": "Borítókép törlése",
+    "@removeBanner": {},
+    "retry": "Újra",
+    "@retry": {},
+    "save": "Mentés",
+    "@save": {},
+    "title": "Cím",
+    "@title": {},
+    "update": "Frissítés",
+    "@update": {},
+    "uploadANewAvatar": "Új profilkép feltöltése",
+    "@uploadANewAvatar": {},
+    "uploadFailed": "A feltöltés sikertelen",
+    "@uploadFailed": {},
+    "allowedExtensions": "Engedélyezett kiterjesztések: {authorizedExtensions}",
+    "@allowedExtensions": {
+        "placeholders": {
+            "authorizedExtensions": {
+                "type": "String"
+            }
+        }
+    },
+    "avatarDeleted": "Profilkép törölve",
+    "@avatarDeleted": {},
+    "bannerUploadedSuccessfully": "A borítókép feltöltése sikeres",
+    "@bannerUploadedSuccessfully": {},
+    "cancelUpload": "Feltöltés megszakítása",
+    "@cancelUpload": {},
+    "channelCreatedSuccessfully": "Csatorna létrehozása sikeres",
+    "@channelCreatedSuccessfully": {},
+    "channelDeletionDescription": "Törölni fogja az ebbe a csatornába feltöltött videókat, és nem fog újabb csatornát vagy fiókot létrehozni ugyanazzal a névvel ({videochannelName})!",
+    "@channelDeletionDescription": {
+        "placeholders": {
+            "videochannelName": {
+                "type": "String"
+            }
+        }
+    },
+    "channelDeletionHint": "A megerősítéshez írja be a videócsatorna nevét: ({channelName})",
+    "@channelDeletionHint": {
+        "placeholders": {
+            "channelName": {
+                "type": "String"
+            }
+        }
+    },
+    "chapterDeletionDescription": "Biztos, hogy törli a(z) „{chapterTitle}” fejezetet?",
+    "@chapterDeletionDescription": {
+        "placeholders": {
+            "chapterTitle": {
+                "type": "String"
+            }
+        }
+    },
+    "confirmDeleteCaption": "Biztos, hogy törli a(z) '{languagename}' feliratot",
+    "@confirmDeleteCaption": {
+        "placeholders": {
+            "languagename": {
+                "type": "String"
+            }
+        }
+    },
+    "currentFile": "Jelenlegi fájl",
+    "@currentFile": {},
+    "deleteVideoConfirmation": "Biztos, hogy törli ezt a videót? Ez a művelet nem vonható vissza.",
+    "@deleteVideoConfirmation": {},
+    "exampleMyChannel": "Példa: sajat_csatornam",
+    "@exampleMyChannel": {},
+    "exceededDailyQuotaMessage": "Ez a fájl {filesize} méretű, azonban ma már csak {storageRemaining} áll rendelkezésére.",
+    "@exceededDailyQuotaMessage": {
+        "placeholders": {
+            "filesize": {
+                "type": "String"
+            },
+            "storageRemaining": {
+                "type": "String"
+            }
+        }
+    },
+    "exceededQuotaMessage": "Ez a fájl {filesize} méretű, azonban csak {storageRemaining} áll rendelkezésére.",
+    "@exceededQuotaMessage": {
+        "placeholders": {
+            "filesize": {
+                "type": "String"
+            },
+            "storageRemaining": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToUploadBanner": "A borítókép feltöltése sikertelen: {error}",
+    "@failedToUploadBanner": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "imageDeletionFailed": "A kép törlése sikertelen",
+    "@imageDeletionFailed": {},
+    "importFromUrl": "Importálás webcímről",
+    "@importFromUrl": {},
+    "invalidFormatVideoChannelName": "A név kisbetűk és számokból álljon; pontok és alulvonások használata engedélyezett.",
+    "@invalidFormatVideoChannelName": {},
+    "lastChannelDeletionError": "Az utolsó csatorna törlése nem lehetséges.",
+    "@lastChannelDeletionError": {},
+    "myVideos": "Saját videók",
+    "@myVideos": {},
+    "noBannerSet": "Nincs borítókép beállítva",
+    "@noBannerSet": {},
+    "pauseUpload": "Feltöltés szüneteltetése",
+    "@pauseUpload": {},
+    "replace": "Csere",
+    "@replace": {},
+    "resumeUpload": "Feltöltés folytatása",
+    "@resumeUpload": {},
+    "thisTimecodeAlreadyExists": "Ez az időkód már létezik",
+    "@thisTimecodeAlreadyExists": {},
+    "updateAvatar": "Profilkép frissítése",
+    "@updateAvatar": {},
+    "updateBanner": "Borítókép frissítése",
+    "@updateBanner": {},
+    "uplaodANewBanner": "Új borítókép feltöltése",
+    "@uplaodANewBanner": {},
+    "uploadCanceled": "Feltöltés megszakítva",
+    "@uploadCanceled": {},
+    "uploadInProgressError": "A jelenlegi fiókon legalább egy feltöltés folyamatban van. A fiók váltása csak az összes feltöltés befejezése, szüneteltetése vagy megszakítása után lehetséges.",
+    "@uploadInProgressError": {},
+    "viewAllMyChannels": "Összes saját csatorna megtekintése",
+    "@viewAllMyChannels": {},
+    "viewChannelActivity": "Csatornatevékenység megtekintése",
+    "@viewChannelActivity": {},
+    "viewVideoActivity": "Videótevékenység megtekintése",
+    "@viewVideoActivity": {},
+    "youHaveRemainingToday": "Ma még {storageInBytes} áll rendelkezésére.",
+    "@youHaveRemainingToday": {
+        "placeholders": {
+            "storageInBytes": {
+                "type": "String"
+            }
+        }
+    },
+    "youHaveStorageRemaining": "Még {storageInBytes} áll rendelkezésére.",
+    "@youHaveStorageRemaining": {
+        "placeholders": {
+            "storageInBytes": {
+                "type": "String"
+            }
+        }
+    },
+    "youHaveTotalRemainingIncludingDailyToday": "Összesen {totalStorageInBytes} áll rendelkezésére, ebből ma {dailyStorageInBytes} használható.",
+    "@youHaveTotalRemainingIncludingDailyToday": {
+        "placeholders": {
+            "totalStorageInBytes": {
+                "type": "String"
+            },
+            "dailyStorageInBytes": {
+                "type": "String"
+            }
+        }
+    },
+    "yourQuotaIsExhausted": "Elérte a kvótáját.",
+    "@yourQuotaIsExhausted": {},
+    "addOrDeleteChannelSynchronization": "• Csatornaszinkronizálás hozzáadása vagy törlése",
+    "@addOrDeleteChannelSynchronization": {},
+    "updateInformationOfThisChannelTitleDescriptionBanner": "• Jelenlegi csatorna adatainak frissítése (cím, leírás, borítókép…)",
+    "@updateInformationOfThisChannelTitleDescriptionBanner": {},
+    "publishMyVideo": "Saját videó közzététele",
+    "@publishMyVideo": {},
+    "noThumbnailSet": "Nincs beállított bélyegkép",
+    "@noThumbnailSet": {},
+    "willBeCreatedOnSave": "Mentéskor jön létre",
+    "@willBeCreatedOnSave": {},
+    "timecodeMmSsOrHhMmSs": "Időkód (PP:MM vagy Ó:PP:MM)",
+    "@timecodeMmSsOrHhMmSs": {},
+    "chooseAFile": "Válasszon egy fájlt",
+    "@chooseAFile": {},
+    "createChannel": "Csatorna létrehozása",
+    "@createChannel": {},
+    "createVideosLocalAccountMessage": "Ahhoz, hogy videókat készítsen a PeerTube-on, csatlakoznia kell egy platformhoz.",
+    "@createVideosLocalAccountMessage": {},
+    "currentEditors": "Jelenlegi szerkesztők",
+    "@currentEditors": {},
+    "deleteTheChannel": "Csatorna törlése",
+    "@deleteTheChannel": {},
+    "deleteTheVideo": "Törölje a videót",
+    "@deleteTheVideo": {},
+    "editChapter": "Fejezet szerkesztése",
+    "@editChapter": {},
+    "editors": "Szerkesztők",
+    "@editors": {},
+    "editorsCan": "A szerkesztők:",
+    "@editorsCan": {},
+    "editTitle": "Szerkesztés {title}",
+    "@editTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "featureUnavailable": "A funkció nem elérhető",
+    "@featureUnavailable": {},
+    "fileTooLarge": "A fájl túl nagy: {fileSize}.",
+    "@fileTooLarge": {
+        "placeholders": {
+            "fileSize": {
+                "type": "String"
+            }
+        }
+    },
+    "imageDeletedSuccessfully": "Kép sikeresen törölve",
+    "@imageDeletedSuccessfully": {},
+    "loginRequired": "Bejelentkezés szükséges",
+    "@loginRequired": {},
+    "logInToAPlatform": "Bejelentkezés egy platformra",
+    "@logInToAPlatform": {},
+    "manage": "Kezelés",
+    "@manage": {},
+    "manageTheChannel": "Csatorna kezelése",
+    "@manageTheChannel": {},
+    "maximumAllowedSize": "Maximálisan megengedett méret: {maxSize}",
+    "@maximumAllowedSize": {
+        "placeholders": {
+            "maxSize": {
+                "type": "String"
+            }
+        }
+    },
+    "nameDoesNotMatch": "A név nem egyezik.",
+    "@nameDoesNotMatch": {},
+    "newVideo": "Új videó",
+    "@newVideo": {},
+    "newVideoChannel": "Új videócsatorna",
+    "@newVideoChannel": {},
+    "noCaptionAdded": "Nincs hozzáadott felirat",
+    "@noCaptionAdded": {},
+    "noChaptersAdded": "Nincs hozzáadott fejezet",
+    "@noChaptersAdded": {},
+    "noEditorsAtTheMoment": "Jelenleg nincs szerkesztő",
+    "@noEditorsAtTheMoment": {},
+    "noPlatformSelected": "Nincs kiválasztott platform",
+    "@noPlatformSelected": {},
+    "notSet": "Nincs beállítva",
+    "@notSet": {},
+    "noUploadLimits": "Nincs feltöltési korlát.",
+    "@noUploadLimits": {},
+    "noVideosHaveBeenUploadedYet": "Még nem töltöttek fel videókat.",
+    "@noVideosHaveBeenUploadedYet": {},
+    "owner": "Tulajdonos",
+    "@owner": {},
+    "publishVideosInThisChannel": "• Videók közzététele ezen a csatornán",
+    "@publishVideosInThisChannel": {},
+    "recordAVideo": "Videó rögzítése",
+    "@recordAVideo": {},
+    "thisFeatureIsNotAvailableYet": "Ez a funkció még nem elérhető.",
+    "@thisFeatureIsNotAvailableYet": {},
+    "thisFileTypeIsNotAllowed": "Ez a fájltípus nem megengedett.",
+    "@thisFileTypeIsNotAllowed": {},
+    "timecodeExceedsVideoDuration": "Az időkód meghaladja a videó időtartamát",
+    "@timecodeExceedsVideoDuration": {},
+    "toUseThisFeatureGoToThePeertubeWebApplication": "A funkció használatához lépjen a Peertube webalkalmazásba.",
+    "@toUseThisFeatureGoToThePeertubeWebApplication": {},
+    "uploadFile": "Fájl feltöltése",
+    "@uploadFile": {},
+    "uploadInProgress": "Feltöltés folyamatban ⋅ {progress}%",
+    "@uploadInProgress": {
+        "placeholders": {
+            "progress": {
+                "type": "String"
+            }
+        }
+    },
+    "uploadPaused": "Feltöltés szüneteltetve",
+    "@uploadPaused": {},
+    "videoDeletedSuccessfully": "A videó sikeresen törölve",
+    "@videoDeletedSuccessfully": {},
+    "manageUpdateOrDeleteVideosCommentsPlaylistsOfThisChannel": "• A csatorna videóinak, megjegyzéseinek és lejátszási listáinak kezelése, frissítése vagy törlése",
+    "@manageUpdateOrDeleteVideosCommentsPlaylistsOfThisChannel": {},
+    "butEditorsCannot": "De a szerkesztők nem tehetik meg:",
+    "@butEditorsCannot": {},
+    "deleteTheChannelEditor": "• Csatorna törlése",
+    "@deleteTheChannelEditor": {},
+    "addOrRemoveOtherEditors": "• Más szerkesztők hozzáadása vagy eltávolítása",
+    "@addOrRemoveOtherEditors": {},
+    "selectAVideoChannel": "Válasszon egy videócsatornát",
+    "@selectAVideoChannel": {},
+    "startUpload": "Feltöltés indítása",
+    "@startUpload": {},
+    "channelSelection": "Csatorna kiválasztása",
+    "@channelSelection": {},
+    "deleteImage": "Kép törlése",
+    "@deleteImage": {},
+    "uploadImage": "Kép feltöltése",
+    "@uploadImage": {},
+    "changeImage": "Kép megváltoztatása",
+    "@changeImage": {},
+    "willBeDeletedOnSave": "Mentéskor törlődik",
+    "@willBeDeletedOnSave": {},
+    "willBeUpdatedOnSave": "Mentéskor frissül",
+    "@willBeUpdatedOnSave": {},
+    "updateVideo": "Videó frissítése",
+    "@updateVideo": {},
+    "noTags": "Nincs címke",
+    "@noTags": {},
+    "manageTags": "Címkék kezelése",
+    "@manageTags": {},
+    "twoTo30Characters": "2-30 karakter",
+    "@twoTo30Characters": {},
+    "manageChannel": "Csatorna kezelése",
+    "@manageChannel": {},
+    "myChannels": "Saját csatornák",
+    "@myChannels": {},
+    "maximumOf5TagsReached": "Elérte az 5 címke maximumát",
+    "@maximumOf5TagsReached": {},
+    "tagMustBeBetween2And30CharactersLong": "A címke hossza 2 és 30 karakter között kell legyen",
+    "@tagMustBeBetween2And30CharactersLong": {},
+    "thisTagHasAlreadyBeenAdded": "Ez a címke már hozzá lett adva",
+    "@thisTagHasAlreadyBeenAdded": {},
+    "videoPassword": "Videójelszó",
+    "@videoPassword": {},
+    "noLicence": "Nincs licenc",
+    "@noLicence": {},
+    "noPrivacy": "Nincs adatvédelem",
+    "@noPrivacy": {},
+    "theVideoFileNoLongerExists": "A videofájl már nem létezik",
+    "@theVideoFileNoLongerExists": {},
+    "unvailableStudioDescription": "Szeretné megvágni a videót? Bevezetőt hozzáadni? Addig is használja a PeerTube-ot a böngészőjében, amíg ezek a funkciók elérhetővé válnak az alkalmazásban.",
+    "@unvailableStudioDescription": {},
+    "confirmColabDeletionPending": "Biztos, hogy törli {collaboratorName} -t, mint közreműködő?",
+    "@confirmColabDeletionPending": {
+        "placeholders": {
+            "collaboratorName": {
+                "type": "String"
+            }
+        }
+    },
+    "quotaExceeded": "Kvóta túllépve",
+    "@quotaExceeded": {},
+    "addedTags": "Hozzáadott címkék ({totalTags}/5):",
+    "@addedTags": {
+        "placeholders": {
+            "totalTags": {
+                "type": "int"
+            }
+        }
+    },
+    "enterAPasswordToProtectYourVideo": "Írja be a jelszót a videó védelme érdekében",
+    "@enterAPasswordToProtectYourVideo": {},
+    "thePasswordMustContainAtLeast2Characters": "A jelszónak legalább 2 karaktert kell tartalmaznia.",
+    "@thePasswordMustContainAtLeast2Characters": {},
+    "enterTheVideoTitle": "Írja be a videó címét",
+    "@enterTheVideoTitle": {},
+    "theTitleMustBeBetween3And120CharactersLong": "A cím hossza 3 és 120 karakter között lehet.",
+    "@theTitleMustBeBetween3And120CharactersLong": {},
+    "enterADescription": "Írja be a leírást",
+    "@enterADescription": {},
+    "loadingVideo": "Videó betöltése...",
+    "@loadingVideo": {},
+    "newEditor": "Új szerkesztő",
+    "@newEditor": {},
+    "removeCollaborator": "Együttműködő eltávolítása",
+    "@removeCollaborator": {},
+    "invitationSent": "Meghívó elküldve",
+    "@invitationSent": {},
+    "editor": "Szerkesztő",
+    "@editor": {},
+    "licence": "Licenc",
+    "@licence": {},
+    "category": "Kategória",
+    "@category": {},
+    "languageWord": "Nyelv",
+    "@languageWord": {},
+    "noCategory": "Nincs kategória",
+    "@noCategory": {},
+    "noLanguage": "Nincs nyelv",
+    "@noLanguage": {}
+}

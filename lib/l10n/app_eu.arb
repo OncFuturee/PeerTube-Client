@@ -1,0 +1,1914 @@
+{
+    "about": "Honi buruz",
+    "@about": {},
+    "addAPlatform": "Plataforma gehitu",
+    "@addAPlatform": {},
+    "back": "Atzera",
+    "@back": {},
+    "aboutInstanceName": "{instanceName}-(e)ri buruz",
+    "@aboutInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "activeAccount": "Kontua aktibatu",
+    "@activeAccount": {},
+    "activePlatform": "Plataforma aktibatu",
+    "@activePlatform": {},
+    "apply": "Aplikatu",
+    "@apply": {},
+    "lubaKatanga": "Luba-Katanga",
+    "@lubaKatanga": {},
+    "animals": "Animaliak",
+    "@animals": {},
+    "malagasy": "Malgaxe",
+    "@malagasy": {},
+    "aboutPeertube": "PeerTube-ri buruz",
+    "@aboutPeertube": {},
+    "malayalam": "Malabarera",
+    "@malayalam": {},
+    "maltese": "Maltera",
+    "@maltese": {},
+    "luxembourgish": "Luxenburgera",
+    "@luxembourgish": {},
+    "macedonian": "Mazedoniera",
+    "@macedonian": {},
+    "malaymacrolanguage": "Malaysiera (makro-hizkuntza)",
+    "@malaymacrolanguage": {},
+    "abkhazian": "Abkhaziera",
+    "@abkhazian": {},
+    "activism": "Aktibismoa",
+    "@activism": {},
+    "afrikaans": "Afrikaans",
+    "@afrikaans": {},
+    "akan": "Akan",
+    "@akan": {},
+    "amharic": "Amharera",
+    "@amharic": {},
+    "arabic": "Arabiera",
+    "@arabic": {},
+    "aragonese": "Aragoiera",
+    "@aragonese": {},
+    "armenian": "Armeniera",
+    "@armenian": {},
+    "art": "Artea",
+    "@art": {},
+    "assamese": "Assamera",
+    "@assamese": {},
+    "austrianSignLanguage": "Austriar zeinu-hizkuntza",
+    "@austrianSignLanguage": {},
+    "avaric": "Avarera",
+    "@avaric": {},
+    "aymara": "Aimara",
+    "@aymara": {},
+    "azerbaijani": "Azerbaijanera",
+    "@azerbaijani": {},
+    "bambara": "Banbara",
+    "@bambara": {},
+    "bashkir": "Baxkirera",
+    "@bashkir": {},
+    "basque": "Euskara",
+    "@basque": {},
+    "belarusian": "Bielorrusiera",
+    "@belarusian": {},
+    "bislama": "Bislama",
+    "@bislama": {},
+    "bosnian": "Bosniera",
+    "@bosnian": {},
+    "cancel": "Utzi",
+    "@cancel": {},
+    "captionReportDescription": "Aurrekoa soilik azpitituluetan ikus daiteke (azaldu zein).",
+    "@captionReportDescription": {},
+    "captions": "Oharrak",
+    "@captions": {},
+    "catalan": "Katalana",
+    "@catalan": {},
+    "chamorro": "Chamorro",
+    "@chamorro": {},
+    "channels": "Kanalak",
+    "@channels": {},
+    "chechen": "Txetxenera",
+    "@chechen": {},
+    "chinese": "Txinera",
+    "@chinese": {},
+    "chineseSignLanguage": "Txinako zeinu-hizkuntza",
+    "@chineseSignLanguage": {},
+    "chuvash": "Txuvaxera",
+    "@chuvash": {},
+    "comedy": "Komedia",
+    "@comedy": {},
+    "comments": "Iruzkinak",
+    "@comments": {},
+    "confirmation": "Baieztapena",
+    "@confirmation": {},
+    "copyright": "Egile-eskubideak",
+    "@copyright": {},
+    "cornish": "Kornubiera",
+    "@cornish": {},
+    "croatian": "Kroaziera",
+    "@croatian": {},
+    "corsican": "Korsikera",
+    "@corsican": {},
+    "cree": "Cree",
+    "@cree": {},
+    "czech": "Txekiera",
+    "@czech": {},
+    "czechSignLanguage": "Txekiako zeinu-hizkuntza",
+    "@czechSignLanguage": {},
+    "danish": "Daniera",
+    "@danish": {},
+    "danishSignLanguage": "Danimarkako zeinu-hizkuntza",
+    "@danishSignLanguage": {},
+    "display": "Bistaratu",
+    "@display": {},
+    "duration": "Iraupena",
+    "@duration": {},
+    "dutch": "Nederlandera",
+    "@dutch": {},
+    "edit": "Editatu",
+    "@edit": {},
+    "education": "Hezkuntza",
+    "@education": {},
+    "email": "Posta elektronikoa",
+    "@email": {},
+    "english": "Ingelesa",
+    "@english": {},
+    "ewe": "Eweera",
+    "@ewe": {},
+    "faroese": "Faroera",
+    "@faroese": {},
+    "fijian": "Fijiera",
+    "@fijian": {},
+    "galician": "Galiziera",
+    "@galician": {},
+    "german": "Alemana",
+    "@german": {},
+    "bengali": "Bengalera",
+    "@bengali": {},
+    "categories": "Kategoriak",
+    "@categories": {},
+    "confirm": "Berretsi",
+    "@confirm": {},
+    "breaksServerRulesDescription": "Aurrekoak barne hartu ez duen eta zerbitzarian indarrean dauden zerbitzu-baldintzak, jokabide-kodea edo arau orokorrak hausten duen edozerk.",
+    "@breaksServerRulesDescription": {},
+    "channelName": "Kanalaren izena",
+    "@channelName": {},
+    "copyrightDescription": "Zerbitzariak bete behar dituen eskualdeko legeen egile-eskubideak hausten ditu.",
+    "@copyrightDescription": {},
+    "delete": "Ezabatu",
+    "@delete": {},
+    "dzongkha": "Dzongkha",
+    "@dzongkha": {},
+    "esperanto": "Esperantoa",
+    "@esperanto": {},
+    "estonian": "Estoniera",
+    "@estonian": {},
+    "finnish": "Suomiera",
+    "@finnish": {},
+    "georgian": "Georgiera / Kartveliera",
+    "@georgian": {},
+    "accessAccountSettings": "Sartu kontuaren ezarpenetara",
+    "@accessAccountSettings": {},
+    "accountManagement": "Kontuaren kudeaketa",
+    "@accountManagement": {},
+    "addAnotherPlatform": "Beste plataforma bat gehitu",
+    "@addAnotherPlatform": {},
+    "addAPlatformWithItsUrl": "Gehitu plataforma bat bere URLarekin",
+    "@addAPlatformWithItsUrl": {},
+    "afar": "Urrun",
+    "@afar": {},
+    "albanian": "Albaniera",
+    "@albanian": {},
+    "americanSignLanguage": "Amerikako zeinu-hizkuntza",
+    "@americanSignLanguage": {},
+    "bestMatch": "Bat datorren onena",
+    "@bestMatch": {},
+    "bookmarkedPlatforms": "Markatutako plataformak",
+    "@bookmarkedPlatforms": {},
+    "breton": "Bretoiera",
+    "@breton": {},
+    "britishSignLanguage": "Britainiako zeinu-hizkuntza",
+    "@britishSignLanguage": {},
+    "bulgarian": "Bulgariera",
+    "@bulgarian": {},
+    "burmese": "Birmaniera",
+    "@burmese": {},
+    "closeVideo": "Bideoa itxi",
+    "@closeVideo": {},
+    "connect": "Konektatu",
+    "@connect": {},
+    "currentLives": "Uneko zuzenekoak",
+    "@currentLives": {},
+    "defineMyInterests": "Nire interesak zehaztu",
+    "@defineMyInterests": {},
+    "deleteAll": "Denak ezabatu?",
+    "@deleteAll": {},
+    "deleteElementConfirmation": "Benetan ezabatu nahi al duzu honako elementua?",
+    "@deleteElementConfirmation": {},
+    "descriptionIsRequired": "Deskribapena beharrezkoa da",
+    "@descriptionIsRequired": {},
+    "deselectAll": "Denak desautatu",
+    "@deselectAll": {},
+    "dhivehi": "Dhivehi (maldivera)",
+    "@dhivehi": {},
+    "discoverContent": "Edukia deskubritu",
+    "@discoverContent": {},
+    "displayOnly": "Bistaratzea soilik:",
+    "@displayOnly": {},
+    "enterFullScreen": "Pantaila osoko modua ezarri",
+    "@enterFullScreen": {},
+    "entertainment": "Aisia",
+    "@entertainment": {},
+    "explorePeertube": "Peertube esploratu",
+    "@explorePeertube": {},
+    "featuresFoundOnThisPlatform": "Plataforma honetan aurkitutako ezaugarriak",
+    "@featuresFoundOnThisPlatform": {},
+    "fewestViews": "Ikustaldi gutxien dituztenak",
+    "@fewestViews": {},
+    "filterByMyInterests": "\"Nire interesen\" arabera iragazi",
+    "@filterByMyInterests": {},
+    "finnishSignLanguage": "Finlandiako zeinu-hizkuntza",
+    "@finnishSignLanguage": {},
+    "food": "Janaria",
+    "@food": {},
+    "french": "Frantsesa",
+    "@french": {},
+    "fulah": "Fula",
+    "@fulah": {},
+    "gaming": "Jolasak",
+    "@gaming": {},
+    "ganda": "Luganda",
+    "@ganda": {},
+    "brazilianSignLanguage": "Brasilgo zeinu-hizkuntza",
+    "@brazilianSignLanguage": {},
+    "accountsDescription": "Zure plataformara ere konekta zaitezke. Konektatutako kontuek beste gailu batzuekin eta sarearekin sinkronizatzeko aukera ematen dute, zure edukira sarbide erregularra bermatuz. Gainera, plataforma batera konekta zaitezke eta beste eginbide batzuez aprobetxa zaitezke, hala nola, harpidetza kudeatzea eta iruzkinak uzteko gaitasuna.",
+    "@accountsDescription": {},
+    "breaksServerRules": "Zerbitzariaren arauak hausten ditu",
+    "@breaksServerRules": {},
+    "contentLanguages": "Edukiaren hizkuntzak",
+    "@contentLanguages": {},
+    "content": "Edukia",
+    "@content": {},
+    "darkTheme": "Iluna",
+    "@darkTheme": {},
+    "daysAgo": "Duela {number} egun",
+    "@daysAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "deleteElement": "Ezabatu {elementName}?",
+    "@deleteElement": {
+        "placeholders": {
+            "elementName": {
+                "type": "String"
+            }
+        }
+    },
+    "deleteAllConfirmation": "Benetan nahi al duzu elementu guztiak ezabatu?",
+    "@deleteAllConfirmation": {},
+    "films": "Filmak",
+    "@films": {},
+    "enableClosedCaptions": "Azpitituluak gaitu",
+    "@enableClosedCaptions": {},
+    "enterAUrl": "Ostalari edo URL bat sartu (esaterako https://peertube.eus)",
+    "@enterAUrl": {},
+    "entitynameFederatedFromThisPlatform": "{entityname} plataforma honetatik federatuta:",
+    "@entitynameFederatedFromThisPlatform": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            }
+        }
+    },
+    "exitFullScreen": "Pantaila osoko modutik atera",
+    "@exitFullScreen": {},
+    "explore": "Esploratu",
+    "@explore": {},
+    "federationInformationDescription": "{entityname} hau beste plataforma batetik federatuta dago ({instanceName1} PeerTube sarearen barruan. Bere edukia federatutako plataformetan partekatzen da, eta uneko instantzian, {instanceName2}), eskuragarri dago, deszentralizazio printzipioak errespetatuz.",
+    "@federationInformationDescription": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            },
+            "instanceName1": {
+                "type": "String"
+            },
+            "instanceName2": {
+                "type": "String"
+            }
+        }
+    },
+    "federationInformationTitle": "Federazioari buruzko informazioa",
+    "@federationInformationTitle": {},
+    "fewestLikes": "Datsegit gutxien dituztenak",
+    "@fewestLikes": {},
+    "fieldRequired": "Eremu hau derrigorrezkoa da",
+    "@fieldRequired": {},
+    "forgotMyPassword": "Nire pasahitza ahaztu dut",
+    "@forgotMyPassword": {},
+    "frenchSignLanguage": "Frantziako zeinu-hizkuntza",
+    "@frenchSignLanguage": {},
+    "goToThisPlatform": "Honako plataformara joan",
+    "@goToThisPlatform": {},
+    "guadeloupeanCreoleFrench": "Guadalupe uharteko kreolera",
+    "@guadeloupeanCreoleFrench": {},
+    "guarani": "Guaraniera",
+    "@guarani": {},
+    "gujarati": "Gujaratera",
+    "@gujarati": {},
+    "haitian": "Haitiko kreolera",
+    "@haitian": {},
+    "hausa": "Hausa",
+    "@hausa": {},
+    "herero": "Hereroera",
+    "@herero": {},
+    "hindi": "Hindi",
+    "@hindi": {},
+    "hiriMotu": "Hiri Motu",
+    "@hiriMotu": {},
+    "iKnowWhereToGo": "Badakit nora joan",
+    "@iKnowWhereToGo": {},
+    "infiniteScrollingTitle": "PeerTube-k zure arreta errespetatzen du",
+    "@infiniteScrollingTitle": {},
+    "inuktitut": "Inuktitutera",
+    "@inuktitut": {},
+    "irish": "Irlandera",
+    "@irish": {},
+    "kabyle": "Kabyle",
+    "@kabyle": {},
+    "hatefulOrAbusive": "Iguingarria edo iraingarria",
+    "@hatefulOrAbusive": {},
+    "hide": "Ezkutatu",
+    "@hide": {},
+    "germanSignLanguage": "Alemaniako zeinu-hizkuntza",
+    "@germanSignLanguage": {},
+    "giveMyOpinion": "Aplikazioari buruzko iritzia ematen dut",
+    "@giveMyOpinion": {},
+    "hatefulOrAbusiveDescription": "Hizkuntza edo ikonografia iraingarri, arrazista edo sexista du.",
+    "@hatefulOrAbusiveDescription": {},
+    "hebrew": "Hebreera",
+    "@hebrew": {},
+    "helperTextLogin": "Edo posta elektronikoaren helbidea. Esaterako: posta@ni.eus",
+    "@helperTextLogin": {},
+    "history": "Historia",
+    "@history": {},
+    "hoursAgo": "Duela {number} ordu",
+    "@hoursAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "infiniteScrollingDescription2": "\"Eredu ilun\" hau (\"interfaze korapilatsua\") orrialde-banaketa argi batekin ordezkatu dugu. Horrela, dagoeneko bistaratzen diren bideoen kopurua ikusgarriagoa egiten da. Aplikazioa erabiltzeari uzten laguntzen dizu, beste zerbait egin nahiago baduzu.",
+    "@infiniteScrollingDescription2": {},
+    "infiniteScrollingDescription1": "Aplikazio batzuek korritze infinitua erabiltzen dute pantailan denbora gehiagoz mantentzeko. ",
+    "@infiniteScrollingDescription1": {},
+    "justNow": "oraintxe",
+    "@justNow": {},
+    "howTo": "Argibideak",
+    "@howTo": {},
+    "icelandic": "Islandiera",
+    "@icelandic": {},
+    "igbo": "Igboera",
+    "@igbo": {},
+    "indonesian": "Indonesiera",
+    "@indonesian": {},
+    "inupiaq": "Inupiaq",
+    "@inupiaq": {},
+    "japanese": "Japoniera",
+    "@japanese": {},
+    "japaneseSignLanguage": "Japoniako zeinu-hizkuntza",
+    "@japaneseSignLanguage": {},
+    "javanese": "Javera",
+    "@javanese": {},
+    "kalaallisut": "Groenlandiera",
+    "@kalaallisut": {},
+    "kanuri": "Kanuri",
+    "@kanuri": {},
+    "khmer": "Khmerera",
+    "@khmer": {},
+    "kids": "Haurrak",
+    "@kids": {},
+    "kikuyu": "Kikuyua",
+    "@kikuyu": {},
+    "italian": "Italiera",
+    "@italian": {},
+    "kashmiri": "Kaxmirera",
+    "@kashmiri": {},
+    "greek": "Greziera",
+    "@greek": {},
+    "hungarian": "Hungariera",
+    "@hungarian": {},
+    "kannada": "Kannada",
+    "@kannada": {},
+    "kazakh": "Kazakhera",
+    "@kazakh": {},
+    "kinyarwanda": "Kinyaruanda",
+    "@kinyarwanda": {},
+    "klingon": "Klingon",
+    "@klingon": {},
+    "kongo": "Kikongo",
+    "@kongo": {},
+    "korean": "Koreera",
+    "@korean": {},
+    "kuanyama": "Kuanyama",
+    "@kuanyama": {},
+    "language": "Euskara",
+    "@language": {},
+    "lao": "Laosera",
+    "@lao": {},
+    "latin": "Latina",
+    "@latin": {},
+    "kirghiz": "Kirgizera",
+    "@kirghiz": {},
+    "komi": "Komiera",
+    "@komi": {},
+    "kotava": "Kotava",
+    "@kotava": {},
+    "kurdish": "Kurduera",
+    "@kurdish": {},
+    "languagesSettings": "Hizkuntzen ezarpenak",
+    "@languagesSettings": {},
+    "latvian": "Letoniera",
+    "@latvian": {},
+    "lingala": "Lingala",
+    "@lingala": {},
+    "live": "Zuzenekoa",
+    "@live": {},
+    "liveVideos": "Zuzeneko bideoak",
+    "@liveVideos": {},
+    "localVideos": "Bideo lokalak",
+    "@localVideos": {},
+    "login": "Hasi saioa",
+    "@login": {},
+    "lojban": "Lojbanera",
+    "@lojban": {},
+    "lithuanian": "Lituaniera",
+    "@lithuanian": {},
+    "limburgan": "Limburgera",
+    "@limburgan": {},
+    "leastRecent": "Zaharrenak",
+    "@leastRecent": {},
+    "library": "Liburutegia",
+    "@library": {},
+    "localAccount": "Kontu lokala",
+    "@localAccount": {},
+    "lightTheme": "Argia",
+    "@lightTheme": {},
+    "linkedToAccountAccountName": "Honako kontuari lotuta: {accountName}",
+    "@linkedToAccountAccountName": {
+        "placeholders": {
+            "accountName": {
+                "type": "String"
+            }
+        }
+    },
+    "localAccountDescription": "Modu lehenetsian, kontu lokal bat sortzen da zuretzat, eta datuak telefonoan soilik gordetzen ditu. Tokiko kontu honek edukia ezagutzeko aukera emateaz gain funtzioetarako sarbidea ematen dizu, \"historia\" edo \"Erreprodukzio-zerrenda geroago ikusi\", besteak beste.",
+    "@localAccountDescription": {},
+    "localAccountShortDescription": "Zure kontu lokalak \"zure historia\" eta \"geroago ikusteko erreprodukzio-zerrenda\" kudeatzeko aukera ematen dizu zure telefonotik.",
+    "@localAccountShortDescription": {},
+    "longestDuration": "Iraupen luzeena",
+    "@longestDuration": {},
+    "manageAccounts": "Kontuak kudeatu",
+    "@manageAccounts": {},
+    "manx": "Manxeko gaelera",
+    "@manx": {},
+    "maori": "Maoriera",
+    "@maori": {},
+    "marathi": "Marathera",
+    "@marathi": {},
+    "marshallese": "Marshallera",
+    "@marshallese": {},
+    "moreFilters": "Iragazki gehiago",
+    "@moreFilters": {},
+    "nauru": "Nauruera",
+    "@nauru": {},
+    "newsPolitics": "Berriak eta politika",
+    "@newsPolitics": {},
+    "next": "Hurrengoa",
+    "@next": {},
+    "nolinguisticcontent": "Eduki linguistikorik ez",
+    "@nolinguisticcontent": {},
+    "mongolian": "Mongoliera",
+    "@mongolian": {},
+    "navajo": "Navajoa",
+    "@navajo": {},
+    "ndonga": "Ndonga",
+    "@ndonga": {},
+    "nepalimacrolanguage": "Nepalera (makro-hizkuntza)",
+    "@nepalimacrolanguage": {},
+    "minAgo": "Duela {number} minutu",
+    "@minAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "mostLikes": "Datsegit gehien dutenak",
+    "@mostLikes": {},
+    "mostViews": "Ikustaldi gehien dituztenak",
+    "@mostViews": {},
+    "music": "Musika",
+    "@music": {},
+    "myAccounts": "Nire kontuak",
+    "@myAccounts": {},
+    "myOtherPlatforms": "Nire beste plataformak",
+    "@myOtherPlatforms": {},
+    "myPlaylists": "Nire zerrendak",
+    "@myPlaylists": {},
+    "name": "Izena",
+    "@name": {},
+    "nameZA": "Izena (Z-tik A-ra)",
+    "@nameZA": {},
+    "navigateToAccount": "Kontura nabigatu",
+    "@navigateToAccount": {},
+    "navigateToChannel": "Kanalera nabigatu",
+    "@navigateToChannel": {},
+    "newest": "Berriena",
+    "@newest": {},
+    "monthsAgo": "Duela {number} hilabete",
+    "@monthsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "mostRecent": "Berrienak",
+    "@mostRecent": {},
+    "myInterests": "Nire interesak",
+    "@myInterests": {},
+    "myPlatforms": "Nire plataformak",
+    "@myPlatforms": {},
+    "nameAZ": "Izena (A-tik Z-ra)",
+    "@nameAZ": {},
+    "noPlatformsFound": "Ez da plataformarik aurkitu",
+    "@noPlatformsFound": {},
+    "notNow": "Orain ez",
+    "@notNow": {},
+    "oldest": "Zaharrena",
+    "@oldest": {},
+    "onDate": "{date}",
+    "@onDate": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
+    "oneDayAgo": "duela egun bat",
+    "@oneDayAgo": {},
+    "oneMonthAgo": "Duela hilabete bat",
+    "@oneMonthAgo": {},
+    "oneWeekAgo": "Duela astebete",
+    "@oneWeekAgo": {},
+    "noVideosInHistoryYet": "Momentuz, ez dago bideorik historian",
+    "@noVideosInHistoryYet": {},
+    "noVideosInWatchLaterPlaylist": "Ez dago bideorik \"geroago ikusteko erreprodukzio-zerrendan\"",
+    "@noVideosInWatchLaterPlaylist": {},
+    "oneHourAgo": "Duela ordubete",
+    "@oneHourAgo": {},
+    "northNdebele": "Ipar Ndebele",
+    "@northNdebele": {},
+    "norwegian": "Norvegiera",
+    "@norwegian": {},
+    "norwegianNynorsk": "Norvegiako Nynorsk",
+    "@norwegianNynorsk": {},
+    "nyanja": "Txewera",
+    "@nyanja": {},
+    "occitan": "Okzitaniera",
+    "@occitan": {},
+    "ojibwa": "Ojibwera",
+    "@ojibwa": {},
+    "oneYearAgo": "Duela urtebete",
+    "@oneYearAgo": {},
+    "northernSami": "Ipar Samiera",
+    "@northernSami": {},
+    "norwegianBokmal": "Norvegiako Bokmål",
+    "@norwegianBokmal": {},
+    "onlineVideos": "Bideoak sarean",
+    "@onlineVideos": {},
+    "onThePlatform": "{instanceName} plataforman",
+    "@onThePlatform": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "pauseVideo": "Bideoa gelditu",
+    "@pauseVideo": {},
+    "onlyHttpsUrls": "HTTPS duten URL helbideak baino ez dira onartzen.",
+    "@onlyHttpsUrls": {},
+    "peertubeOnBoardingDescription": "PeerTube-rekin, enpresa teknologiko erraldoiekiko independentzia aukeratu duzu! 1.700 bideo plataforma independente baino gehiago zain dituzu.",
+    "@peertubeOnBoardingDescription": {},
+    "oriyamacrolanguage": "Oriya (makro-hizkuntza)",
+    "@oriyamacrolanguage": {},
+    "oromo": "Oromoera",
+    "@oromo": {},
+    "ossetian": "Osetiera",
+    "@ossetian": {},
+    "panjabi": "Punjabera",
+    "@panjabi": {},
+    "persian": "Persiera",
+    "@persian": {},
+    "pleaseDescribeTheIssue": "Azaldu arazoa...",
+    "@pleaseDescribeTheIssue": {},
+    "polish": "Poloniera",
+    "@polish": {},
+    "privacyBreachOrDoxxing": "Pribatutasunaren urraketa edo doxxing",
+    "@privacyBreachOrDoxxing": {},
+    "pushto": "Paxtuera",
+    "@pushto": {},
+    "quechua": "Kitxua",
+    "@quechua": {},
+    "recentlyAdded": "Berriki gehituak",
+    "@recentlyAdded": {},
+    "removeInstanceDialogHeader": "Baieztapena",
+    "@removeInstanceDialogHeader": {},
+    "reset": "Berrabiarazi",
+    "@reset": {},
+    "romanian": "Errumaniera",
+    "@romanian": {},
+    "rundi": "Kirundi",
+    "@rundi": {},
+    "russian": "Errusiera",
+    "@russian": {},
+    "samoan": "Samoera",
+    "@samoan": {},
+    "sardinian": "Sardiniera",
+    "@sardinian": {},
+    "scottishGaelic": "Eskoziako gaelikoa",
+    "@scottishGaelic": {},
+    "serboCroatian": "Serbokroaziera",
+    "@serboCroatian": {},
+    "share": "Elkarbanatu",
+    "@share": {},
+    "shona": "Shona",
+    "@shona": {},
+    "sichuanYi": "Nuosu",
+    "@sichuanYi": {},
+    "simplifiedChinese": "Simplified Chinese",
+    "@simplifiedChinese": {},
+    "sinhala": "Sinhala",
+    "@sinhala": {},
+    "slovenian": "Esloveniera",
+    "@slovenian": {},
+    "somali": "Somaliera",
+    "@somali": {},
+    "southAfricanSignLanguage": "Hego Afrikako zeinu-hizkuntza",
+    "@southAfricanSignLanguage": {},
+    "southernSotho": "Sothoera",
+    "@southernSotho": {},
+    "southNdebele": "Hego Ndebele",
+    "@southNdebele": {},
+    "startAt": "Hasi hemen",
+    "@startAt": {},
+    "stopAt": "Gelditu hemen",
+    "@stopAt": {},
+    "submit": "Bidali",
+    "@submit": {},
+    "sundanese": "Sundera",
+    "@sundanese": {},
+    "swati": "Swaziera",
+    "@swati": {},
+    "swedish": "Suediera",
+    "@swedish": {},
+    "pakistanSignLanguage": "Pakistango zeinu-hizkuntza",
+    "@pakistanSignLanguage": {},
+    "privacyBreachOrDoxxingDescription": "Jarraipena egiteko, identifikatzeko, harremanetan jartzeko edo norbaiten identitatea lapurtzeko erabil daitekeen informazio pertsonala du (adibidez: izena, helbidea, telefono-zenbakia edo kreditu-txartelaren xehetasunak).",
+    "@privacyBreachOrDoxxingDescription": {},
+    "report": "Salatu",
+    "@report": {},
+    "romansh": "Erromantxea",
+    "@romansh": {},
+    "sango": "Sango",
+    "@sango": {},
+    "saudiArabianSignLanguage": "Saudi Arabiako zeinu-hizkuntza",
+    "@saudiArabianSignLanguage": {},
+    "russianSignLanguage": "Errusiako zeinu-hizkuntza",
+    "@russianSignLanguage": {},
+    "scienceTechnology": "Zientzia eta teknologia",
+    "@scienceTechnology": {},
+    "settings": "Ezarpenak",
+    "@settings": {},
+    "serbian": "Serbiera",
+    "@serbian": {},
+    "sindhi": "Sindhi",
+    "@sindhi": {},
+    "subscribe": "Harpidetu",
+    "@subscribe": {},
+    "swedishSignLanguage": "Suediako zeinu-hizkuntza",
+    "@swedishSignLanguage": {},
+    "slovak": "Eslovakiera",
+    "@slovak": {},
+    "spamAdOrFalseNews": "Spam, iragarki edo albiste faltsuak",
+    "@spamAdOrFalseNews": {},
+    "spamAdOrFalseNewsDescription": "Marketin, spam, apropos eginiko albiste faltsuak edo, bestela, miniatura/testu/etiketa okerrak ditu. Eman iturburu fidagarriak iruzurrak salatzeko.",
+    "@spamAdOrFalseNewsDescription": {},
+    "sports": "Kirolak",
+    "@sports": {},
+    "support": "Lagundu",
+    "@support": {},
+    "swahilimacrolanguage": "Swahili (makro-hizkuntza)",
+    "@swahilimacrolanguage": {},
+    "phoneSettings": "Mugikorreko ezarpenak",
+    "@phoneSettings": {},
+    "platformRemove": "Bai, kendu plataforma",
+    "@platformRemove": {},
+    "platforms": "Plataforma",
+    "@platforms": {},
+    "pleaseEnterAUrl": "Mesedez URLa edo ostalaria sartu",
+    "@pleaseEnterAUrl": {},
+    "portuguesePortugal": "Portugesa (Portugal)",
+    "@portuguesePortugal": {},
+    "removeInstanceDialogCancel": "Ezeztatu eta itzuli nire zerrendara",
+    "@removeInstanceDialogCancel": {},
+    "reportBug": "Akats bat salatu",
+    "@reportBug": {},
+    "returnToHome": "Hasierara itzuli",
+    "@returnToHome": {},
+    "searchPeertubeContent": "PeerTubeko edukia bilatu",
+    "@searchPeertubeContent": {},
+    "selectAll": "Hautatu dena",
+    "@selectAll": {},
+    "shortestDuration": "Iraupen laburrena",
+    "@shortestDuration": {},
+    "showFullHistory": "Erakutsi historia osoa",
+    "@showFullHistory": {},
+    "showInformation": "Erakutsi informazioa",
+    "@showInformation": {},
+    "showMorePlatforms": "Erakutsi plataforma gehiago",
+    "@showMorePlatforms": {},
+    "showPlatformFeatures": "Erakutsi plataformaren ezaugarriak",
+    "@showPlatformFeatures": {},
+    "spanishLatinAmerica": "Espainiera (Latinoamerika)",
+    "@spanishLatinAmerica": {},
+    "spanishSpain": "Espainiera (Espainia)",
+    "@spanishSpain": {},
+    "platformKeepItInMyList": "Ez, nire listan mantendu",
+    "@platformKeepItInMyList": {},
+    "people": "Jendea",
+    "@people": {},
+    "removeInstanceDialogConfirm": "Bai, plataforma kendu",
+    "@removeInstanceDialogConfirm": {},
+    "reportVideo": "\"{videoName}\" bideoa salatu",
+    "@reportVideo": {
+        "placeholders": {
+            "videoName": {
+                "type": "String"
+            }
+        }
+    },
+    "resetFilters": "Iragazkiak berrabiarazi",
+    "@resetFilters": {},
+    "portugueseBrazilian": "Portugesa (Brasildar)",
+    "@portugueseBrazilian": {},
+    "presentation": "Aurkezpena",
+    "@presentation": {},
+    "refreshList": "Lista eguneratu",
+    "@refreshList": {},
+    "removeInstanceDialog": "Ziur al zaude {instanceName} zure plataformen zerrendatik kendu nahi duzula? Zure historikoan azalduko da.",
+    "@removeInstanceDialog": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "searchPeertubePlatforms": "Peertubeko plataformak bilatu",
+    "@searchPeertubePlatforms": {},
+    "selectContentLanguages": "Hautatu eduki-hizkuntzak",
+    "@selectContentLanguages": {},
+    "selectionOfPopularContent": "Hona hemen eduki hedatuen aukeraketa bat.",
+    "@selectionOfPopularContent": {},
+    "selectTheme": "Hautatu gaia",
+    "@selectTheme": {},
+    "setYourPreferences": "Ezarri zure lehentasunak zure gustuetara egokitzen den edukia erakusteko!",
+    "@setYourPreferences": {},
+    "showMoreVideos": "Erakutsi bideo gehiago",
+    "@showMoreVideos": {},
+    "playVideo": "Erreproduzitu bideoa",
+    "@playVideo": {},
+    "selectLanguage": "Hautatu hizkuntza",
+    "@selectLanguage": {},
+    "uighur": "Uigurrera",
+    "@uighur": {},
+    "ukrainian": "Ukrainera",
+    "@ukrainian": {},
+    "unknownLanguage": "Hizkuntza ezezaguna",
+    "@unknownLanguage": {},
+    "urdu": "Urduera",
+    "@urdu": {},
+    "username": "Erabiltzaile izena",
+    "@username": {},
+    "uzbek": "Uzbekera",
+    "@uzbek": {},
+    "vehicles": "Ibilgailuak",
+    "@vehicles": {},
+    "venda": "Vendera",
+    "@venda": {},
+    "videos": "Bideoak",
+    "@videos": {},
+    "videoSettings": "Bideo-ezarpenak",
+    "@videoSettings": {},
+    "vietnamese": "Vietnamera",
+    "@vietnamese": {},
+    "turkmen": "Turkmenera",
+    "@turkmen": {},
+    "twi": "Twi",
+    "@twi": {},
+    "updateMyInterests": "Nire interesak eguneratu",
+    "@updateMyInterests": {},
+    "version": "Bertsioa",
+    "@version": {},
+    "videoChannelBanner": "Bideo-kanalaren bannerra",
+    "@videoChannelBanner": {},
+    "videoChannelManagedBy": "Honek kudeatutako bideo-kanala",
+    "@videoChannelManagedBy": {},
+    "videoFilters": "Bideo-iragazkiak",
+    "@videoFilters": {},
+    "videoItem": "Bideo-itema",
+    "@videoItem": {},
+    "valencian": "Valentziera",
+    "@valencian": {},
+    "videochannelFollowersCount": "{followersCount} jarraitzaile",
+    "@videochannelFollowersCount": {
+        "placeholders": {
+            "followersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "unableToConnect": "Ezin da konektatu",
+    "@unableToConnect": {},
+    "unknownVersion": "Bertsio ezezaguna",
+    "@unknownVersion": {},
+    "versionTooOld": "Plataforma honetako bertsioa zaharregia da.",
+    "@versionTooOld": {},
+    "videoList": "Bideo-zerrenda",
+    "@videoList": {},
+    "peertubePlatforms": "PeerTube plataformak",
+    "@peertubePlatforms": {},
+    "platformInstanceName": "{platformName} plataforma",
+    "@platformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformUrl": "Plataformaren ostalaria edo URLa",
+    "@platformUrl": {},
+    "playbackSettings": "Erreprodukzio ezarpenak",
+    "@playbackSettings": {},
+    "redirection": "{platformName} Plataformara sartzen",
+    "@redirection": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "switchToPlatformInstanceName": "Aldatu {platformName} plataformara",
+    "@switchToPlatformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "thisUrlDoesNotWork": "URL hau ez dabil: {error}",
+    "@thisUrlDoesNotWork": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "welcomeOnPeertube": "Ongi etorri PeerTubera!",
+    "@welcomeOnPeertube": {},
+    "wordSeparator": " ",
+    "@wordSeparator": {},
+    "yearsAgo": "orain dela {number} urte",
+    "@yearsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "yourReportWillBeSentToModeratorsOfCurrenthost": "Zure txostena {currenthost}(e)ko moderatzaileei bidaliko zaie.",
+    "@yourReportWillBeSentToModeratorsOfCurrenthost": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            }
+        }
+    },
+    "thankYouForYourReport": "Eskerrik asko zure txostenagatik!",
+    "@thankYouForYourReport": {},
+    "themeMode": "Aukeratu zure gaia",
+    "@themeMode": {},
+    "watchThisVideo": "Ikusi bideoa",
+    "@watchThisVideo": {},
+    "weeksAgo": "orain dela {number} aste",
+    "@weeksAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "tagalog": "Tagaloa",
+    "@tagalog": {},
+    "tags": "Etiketak",
+    "@tags": {},
+    "tahitian": "Tahitiera",
+    "@tahitian": {},
+    "tajik": "Tajikera",
+    "@tajik": {},
+    "tamil": "Tamilera",
+    "@tamil": {},
+    "tatar": "Tatarera",
+    "@tatar": {},
+    "telugu": "Telugu",
+    "@telugu": {},
+    "theme": "Gaia",
+    "@theme": {},
+    "thumbnails": "Miniaturak",
+    "@thumbnails": {},
+    "tibetan": "Tibetera",
+    "@tibetan": {},
+    "tigrinya": "Tigrinyera",
+    "@tigrinya": {},
+    "violentOrRepulsiveDescription": "Hizkuntza edo ikonografia mingarria, zakarra edo lizuna du.",
+    "@violentOrRepulsiveDescription": {},
+    "vodVideos": "Eskatu ahalako bideoak",
+    "@vodVideos": {},
+    "walloon": "Valoniera",
+    "@walloon": {},
+    "watchLater": "Ikusi geroago",
+    "@watchLater": {},
+    "welsh": "Galesa",
+    "@welsh": {},
+    "wolof": "Wolofera",
+    "@wolof": {},
+    "xhosa": "Xhosera",
+    "@xhosa": {},
+    "yiddish": "Yiddish",
+    "@yiddish": {},
+    "yoruba": "Jorubera",
+    "@yoruba": {},
+    "zhuang": "Zhuang",
+    "@zhuang": {},
+    "zulu": "Zuluera",
+    "@zulu": {},
+    "westernFrisian": "Mendebaldeko frisiera",
+    "@westernFrisian": {},
+    "thai": "Thailandiera",
+    "@thai": {},
+    "views": "ikustaldi",
+    "@views": {},
+    "violentOrRepulsive": "Mingarria edo nazkagarria",
+    "@violentOrRepulsive": {},
+    "systemTheme": "Sistema",
+    "@systemTheme": {},
+    "thumbnailsReportDescription": "Aurrekoa soilik miniaturetan ikus daiteke.",
+    "@thumbnailsReportDescription": {},
+    "pin": "Finkatu",
+    "@pin": {},
+    "plateformsHistory": "Plataformen historia",
+    "@plateformsHistory": {},
+    "platformDeletionConfirmation": "Ziur {instanceName} zure plataformen zerrendatik kendu nahi duzula? Berriro sartzeko, eskuz bilatu beharko duzu aplikazioaren bidez.",
+    "@platformDeletionConfirmation": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformHistory": "Plataformaren historia",
+    "@platformHistory": {},
+    "redirectionPlatform": "{platformName} plataformaren orrira sartuko zara eta \"Esploratu\" ataletik aterako zara.",
+    "@redirectionPlatform": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "sepiaDefeated": "Sepia arrunta",
+    "@sepiaDefeated": {},
+    "sentryIsNotActivatedPleaseTryAgainLater": "Sentry ez dago aktibatuta. Saiatu berriro geroago.",
+    "@sentryIsNotActivatedPleaseTryAgainLater": {},
+    "sepiaPeertubeMascot": "Sepia, PeerTubeko maskota",
+    "@sepiaPeertubeMascot": {},
+    "totalUsers": "{usersCount} erabiltzaile",
+    "@totalUsers": {
+        "placeholders": {
+            "usersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalVideos": "{total} bideo",
+    "@totalVideos": {
+        "placeholders": {
+            "total": {
+                "type": "String"
+            }
+        }
+    },
+    "totalViewers": "{viewers} ikusle",
+    "@totalViewers": {
+        "placeholders": {
+            "viewers": {
+                "type": "String"
+            }
+        }
+    },
+    "totalViews": "{viewsCount} ikustaldi",
+    "@totalViews": {
+        "placeholders": {
+            "viewsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "unbookmarkedPlatforms": "Markatu gabeko plataformak",
+    "@unbookmarkedPlatforms": {},
+    "runningPlatform": "Plataforma martxan",
+    "@runningPlatform": {},
+    "totalChannels": "{channelscount} kanalak",
+    "@totalChannels": {
+        "placeholders": {
+            "channelscount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalFollowers": "{followerscount} jarraitzaile",
+    "@totalFollowers": {
+        "placeholders": {
+            "followerscount": {
+                "type": "String"
+            }
+        }
+    },
+    "tokiPona": "Toki Pona",
+    "@tokiPona": {},
+    "travels": "Bidaiak",
+    "@travels": {},
+    "tsonga": "Tsongera",
+    "@tsonga": {},
+    "tswana": "Tswanera",
+    "@tswana": {},
+    "turkish": "Turkiera",
+    "@turkish": {},
+    "tongaTongaIslands": "Tonga (Tonga irlak)",
+    "@tongaTongaIslands": {},
+    "traditionalChinese": "Traditional Chinese",
+    "@traditionalChinese": {},
+    "trending": "Joeran",
+    "@trending": {},
+    "sepiaPointing": "Peertubeko maskota, Sepia, juntura betetzen duena",
+    "@sepiaPointing": {},
+    "totalVideosDisplayed": "Erakutsitako {totalVideos} bideo",
+    "@totalVideosDisplayed": {
+        "placeholders": {
+            "totalVideos": {
+                "type": "String"
+            }
+        }
+    },
+    "unpin": "Askatu",
+    "@unpin": {},
+    "worstMatch": "Bilaketarik desegokiena",
+    "@worstMatch": {},
+    "yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": "Zure txostena {currenthost}-eko moderatzaileei bidaliko zaie eta bideoaren jatorrira ({otherHost}) ere birbidaliko da.",
+    "@yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            },
+            "otherHost": {
+                "type": "String"
+            }
+        }
+    },
+    "toInstanceName": "{instanceName}(e)ra",
+    "@toInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformIsNotResponding": "{platformName} plataformak ez du erantzunten, saia zaitez berriro beranduago.",
+    "@platformIsNotResponding": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "reportAComment": "Iruzkin baten berri eman",
+    "@reportAComment": {},
+    "reportAnAccount": "Kontu baten berri eman",
+    "@reportAnAccount": {},
+    "reportAVideo": "Bideo baten berri eman",
+    "@reportAVideo": {},
+    "similarVideos": "Antzeko bideoak",
+    "@similarVideos": {},
+    "totalComments": "{commentsCount} iruzkin",
+    "@totalComments": {
+        "placeholders": {
+            "commentsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "accountAlreadyLoggedIn": "Kontu hau dagoeneko hasita dago gailu honetan.",
+    "@accountAlreadyLoggedIn": {},
+    "addAnAccount": "Gehitu kontu bat",
+    "@addAnAccount": {},
+    "deleteAccount": "Ezabatu kontua",
+    "@deleteAccount": {},
+    "deleteThisAccount": "Ezabatu kontu hau",
+    "@deleteThisAccount": {},
+    "favoriteAccountDescription": "Gogoko kontua aplikazioa abiarazten duzunean lehenespenez irekitzen dena da.",
+    "@favoriteAccountDescription": {},
+    "favoriteAccount": "Gogoko kontua",
+    "@favoriteAccount": {},
+    "loginToPlatformName": "{platformName}-ra konektatu",
+    "@loginToPlatformName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "logOut": "Saioa amaitu",
+    "@logOut": {},
+    "pleaseContactYourPlatformAdministrator": "Mesedez, jarri harremanetan zure plataformako administratzailearekin eskuragarri dauden aukerei buruzko informazio gehiago lortzeko.",
+    "@pleaseContactYourPlatformAdministrator": {},
+    "sepiaTheCuttlefish": "Sepia txibia",
+    "@sepiaTheCuttlefish": {},
+    "setAsFavoriteAccount": "Ezarri gogoko kontu gisa",
+    "@setAsFavoriteAccount": {},
+    "youAreAboutToLogOut": "Saioa amaitzear zaude. Honek kontu honen saioa amaituko du.",
+    "@youAreAboutToLogOut": {},
+    "comment": "Iruzkina",
+    "@comment": {},
+    "addComment": "Gehitu iruzkina...",
+    "@addComment": {},
+    "errorCommentNotRemoved": "Errorea. Iruzkina ez da kendu: {error}",
+    "@errorCommentNotRemoved": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "deleted": "Ezabatua",
+    "@deleted": {},
+    "doYouReallyWantToDeleteThisComment": "Benetan nahi duzu iruzkin hau ezabatu?",
+    "@doYouReallyWantToDeleteThisComment": {},
+    "errorCommentNotPublished": "Errorea. Iruzkina ez da argitaratu: {error}",
+    "@errorCommentNotPublished": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "incorrectUsernameOrPassword": "Erabiltzaile-izen edo pasahitz okerra.",
+    "@incorrectUsernameOrPassword": {},
+    "platformDoesNotAllowRemoteContent": "Zure plataformak ez dizu beste plataforma batzuetako edukia ikusten uzten.",
+    "@platformDoesNotAllowRemoteContent": {},
+    "pleaseEnterYourPassword": "Mesedez, sartu zure pasahitza.",
+    "@pleaseEnterYourPassword": {},
+    "pleaseEnterYourUsername": "Mesedez, sartu zure erabiltzailea.",
+    "@pleaseEnterYourUsername": {},
+    "thisCommentHasBeenDeleted": "Iruzkina ezabatua izan da",
+    "@thisCommentHasBeenDeleted": {},
+    "leastRelevant": "Garrantzirik txikiena",
+    "@leastRelevant": {},
+    "linkedToThePlatform": "{platformHost} plataformari lotua",
+    "@linkedToThePlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "totalReplies": "{count} erantzun",
+    "@totalReplies": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "unauthorizedAction": "Baimenik gabeko ekintza",
+    "@unauthorizedAction": {},
+    "youAreAboutToDeleteThisAccount": "Kontu hau ezabatzera zoaz. Honek kontu honen saioa amaituko du.",
+    "@youAreAboutToDeleteThisAccount": {},
+    "youAreCurrentlyOnThePlatform": "Une honetan plataforma honetan zaude:",
+    "@youAreCurrentlyOnThePlatform": {},
+    "yourOtherAccounts": "Zure beste kontuak",
+    "@yourOtherAccounts": {},
+    "error": "Errorea",
+    "@error": {
+        "placeholders": {
+            "errorContent": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToSubscribe": "Ezin izan da harpidetu. Mesedez, saiatu berriro.",
+    "@failedToSubscribe": {},
+    "failedToUnsubscribe": "Ezin izan da kendu harpidetza. Mesedez, saiatu berriro.",
+    "@failedToUnsubscribe": {},
+    "linkedToThisDevice": "Gailu honi lotua",
+    "@linkedToThisDevice": {},
+    "loginFailedPleaseCheckYourCredentialsAndTryAgain": "Ezin izan da saioa hasi. Mesedez, egiaztatu zure kredentzialak eta saiatu berriro.",
+    "@loginFailedPleaseCheckYourCredentialsAndTryAgain": {},
+    "relevance": "Garrantzia",
+    "@relevance": {},
+    "searchForAnotherPlatform": "Bilatu beste plataforma bat",
+    "@searchForAnotherPlatform": {},
+    "seeAll": "Ikusi\nGuztiak",
+    "@seeAll": {},
+    "mySubscriptions": "Nire harpidetzak",
+    "@mySubscriptions": {},
+    "oneReply": "Erantzun 1",
+    "@oneReply": {},
+    "unsubscribe": "Kendu harpidetza",
+    "@unsubscribe": {},
+    "deleteFromHistory": "Historikotik ezabatu",
+    "@deleteFromHistory": {},
+    "deletePlaylist": "Erreprodukzio-zerrenda ezabatu",
+    "@deletePlaylist": {},
+    "deletePlaylistConfirmation": "Ziur al zaude honako erreprodukzio-zerrenda ezabatu nahi duzula?",
+    "@deletePlaylistConfirmation": {},
+    "done": "Eginda",
+    "@done": {},
+    "newPlaylist": "Erreprodukzio-zerrenda berria",
+    "@newPlaylist": {},
+    "onePlaylist": "Erreprodukzio-zerrenda 1",
+    "@onePlaylist": {},
+    "playlists": "Erreprodukzio-zerrendak",
+    "@playlists": {},
+    "saveToPlaylist": "Erreprodukzio-zerrendara gehituta",
+    "@saveToPlaylist": {},
+    "saveVideoTo": "Bideoa gorde hemen...",
+    "@saveVideoTo": {},
+    "videoAddedInPlaylist": "Bideoa {displayname}-era gehituta",
+    "@videoAddedInPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "videoRemovedFromPlaylist": "Bideoa {displayname}-etik ezabatuta",
+    "@videoRemovedFromPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "thisChannelDoesNotHavePlaylists": "Kanal honek ez du erreprodukzio-zerrendarik.",
+    "@thisChannelDoesNotHavePlaylists": {},
+    "totalPlaylists": "{count} erreprodukzio-zerrenda",
+    "@totalPlaylists": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "startsAt": "{duration}-n hasten da",
+    "@startsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "startsAtAndStopsAt": "{startDuration}-n hasi eta {stopTime}-n gelditzen da",
+    "@startsAtAndStopsAt": {
+        "placeholders": {
+            "startDuration": {
+                "type": "String"
+            },
+            "stopTime": {
+                "type": "String"
+            }
+        }
+    },
+    "backToExplore": "Itzuli esploratu atalera",
+    "@backToExplore": {},
+    "createAPlaylist": "Sortu erreprodukzio-zerrenda",
+    "@createAPlaylist": {},
+    "description": "Deskribapena",
+    "@description": {},
+    "endOfPlaylist": "Erreprodukzio-zerrendaren amaiera",
+    "@endOfPlaylist": {},
+    "errorWhileLoadingPlaylist": "Errorea erreprodukzio-zerrenda kargatzerakoan.",
+    "@errorWhileLoadingPlaylist": {},
+    "errorWord": "Errorea",
+    "@errorWord": {},
+    "languageOfTheApp": "Aplikazioaren hizkuntza",
+    "@languageOfTheApp": {},
+    "nextInPlaylist": "Hurrengoa: {element}",
+    "@nextInPlaylist": {
+        "placeholders": {
+            "element": {
+                "type": "String"
+            }
+        }
+    },
+    "noDataAvailable": "Ez dago daturik eskuragarri.",
+    "@noDataAvailable": {},
+    "noResult": "Emaitzarik ez.",
+    "@noResult": {},
+    "noVideoSelected": "Ez da bideorik hautatu",
+    "@noVideoSelected": {},
+    "off": "Itzalita",
+    "@off": {},
+    "playAll": "Denak erreproduzitu",
+    "@playAll": {},
+    "searchLanguage": "Bilatu hizkuntza",
+    "@searchLanguage": {},
+    "showMeThisAgain": "Erakuts iezadazu hau berriz ere",
+    "@showMeThisAgain": {},
+    "stopsAt": "{duration}-n gelditzen da",
+    "@stopsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "subtitlesCc": "Azpitituluak/CC",
+    "@subtitlesCc": {},
+    "switchToThisAccount": "Kontu honetara aldatu",
+    "@switchToThisAccount": {},
+    "automaticallyPlayVideos": "Bideoak automatikoki erreproduzitu",
+    "@automaticallyPlayVideos": {},
+    "automaticallyPlayVideosDescription": "Bideo baten orrialdean, zuzenean hasi bideoa erreproduzitzen.",
+    "@automaticallyPlayVideosDescription": {},
+    "contentLanguagesDescription": "Bistaratu bideoak soilik hurrengo hizkuntzatan edo azpitituluekin",
+    "@contentLanguagesDescription": {},
+    "displayName": "Bistaratzeko Izena",
+    "@displayName": {},
+    "mfaToken": "Faktore bikoitzeko autentifikazioaren tokena",
+    "@mfaToken": {},
+    "noComments": "Iruzkinik ez.",
+    "@noComments": {},
+    "password": "Pasahitza",
+    "@password": {},
+    "privacy": "Pribatutasuna",
+    "@privacy": {},
+    "private": "Pribatua",
+    "@private": {},
+    "public": "Publikoa",
+    "@public": {},
+    "search": "Bilatu",
+    "@search": {},
+    "showMore": "Erakutsi gehiago",
+    "@showMore": {},
+    "speed": "Abiadura",
+    "@speed": {},
+    "success": "Arrakasta",
+    "@success": {},
+    "unlisted": "Zerrendatu gabea",
+    "@unlisted": {},
+    "updatePlaylist": "Eguneratu zerrenda",
+    "@updatePlaylist": {},
+    "videoChannel": "Bideo-kanala",
+    "@videoChannel": {},
+    "mfaTokenDescription": "Sartu zure mugikorreko aplikazioak sortutako faktore bikoitzeko kodea",
+    "@mfaTokenDescription": {},
+    "showLess": "Erakutsi gutxiago",
+    "@showLess": {},
+    "youHaveBeenDisconnectedFromYourAccountPleaseLogInAgain": "Zure kontutik deskonektatu zara. Hasi saioa berriro.",
+    "@youHaveBeenDisconnectedFromYourAccountPleaseLogInAgain": {},
+    "accountFederatedFromThisPlatform": "Plataforma honetatik federatutako kontua:",
+    "@accountFederatedFromThisPlatform": {},
+    "cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": "Ezin da ezarri kanal bati esleituta ez dagoen erreprodukzio-zerrenda \"publikoa\" edo \"zerrendarik gabekoa\".",
+    "@cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": {},
+    "filterByMyInterestsWithCount": "Nire interesen araberako iragazkia ({count})",
+    "@filterByMyInterestsWithCount": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "noInterestsDescription": "Mesedez, hautatu gutxienez interes bat ezarpenetan.",
+    "@noInterestsDescription": {},
+    "noInterestsTitle": "Ez da oraindik interesik ezarri",
+    "@noInterestsTitle": {},
+    "videoChannelFederatedFromThisPlatform": "Plataforma honetatik federatutako bideo kanala:",
+    "@videoChannelFederatedFromThisPlatform": {},
+    "noneChannel": "Bat ere ez",
+    "@noneChannel": {},
+    "advancedSettings": "Ezarpen aurreratuak",
+    "@advancedSettings": {},
+    "indexUsedToDisplayTheListOfPeertubePlatforms": "PeerTube plataformen zerrenda bistaratzeko erabiltzen den indizea.",
+    "@indexUsedToDisplayTheListOfPeertubePlatforms": {},
+    "platformIndexHost": "Plataformaren aurkibidearen ostalaria",
+    "@platformIndexHost": {},
+    "searchIndexHost": "Bilatu aurkibideen ostalarian",
+    "@searchIndexHost": {},
+    "platformIndex": "Plataformen aurkibidea",
+    "@platformIndex": {},
+    "searchIndex": "Bilatu aurkibidean",
+    "@searchIndex": {},
+    "searchIndexUsedToDisplayVideosInTheExploreSectionOfTheLocalAccount": "Bilatu jatorrizko kontuko ARAKATU atalean dauden bideoak ikusteko aurkibidea.",
+    "@searchIndexUsedToDisplayVideosInTheExploreSectionOfTheLocalAccount": {},
+    "autoPlayVideoSettingUpdated": "Erreprodukzio automatikoko bideoaren ezarpena eguneratu da",
+    "@autoPlayVideoSettingUpdated": {},
+    "avatarUploadedSuccessfully": "Avatarra ondo kargatu da!",
+    "@avatarUploadedSuccessfully": {},
+    "connectionSettings": "Konexioaren ezarpenak",
+    "@connectionSettings": {},
+    "contentSettings": "Edukiaren ezarpenak",
+    "@contentSettings": {},
+    "emailUpdatedSuccessfully": "Posta elektronikoa behar bezala eguneratu da: Mesedez, egiaztatu zure mezu elektronikoak zure posta elektroniko berria egiaztatzeko.",
+    "@emailUpdatedSuccessfully": {},
+    "enterADescriptionAboutYourself": "Sartu zeure buruari buruzko deskribapen bat",
+    "@enterADescriptionAboutYourself": {},
+    "enterYourCurrentPassword": "Sartu oraingo pasahitza",
+    "@enterYourCurrentPassword": {},
+    "enterYourDisplayName": "Sartu bistaratzeko izena",
+    "@enterYourDisplayName": {},
+    "enterYourNewEmail": "Sartu helbide elektroniko berria",
+    "@enterYourNewEmail": {},
+    "enterYourNewPassword": "Sartu pasahitz berria",
+    "@enterYourNewPassword": {},
+    "failedToCaptureImage": "Irudia ezin izan da atzeman: {error}",
+    "@failedToCaptureImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToPickImage": "Irudiaren aukeraketak huts egin du: {error}",
+    "@failedToPickImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToUpdateAutoPlayVideoSetting": "Ezin izan da eguneratu automatikoki erreproduzitzeko bideoaren ezarpena",
+    "@failedToUpdateAutoPlayVideoSetting": {},
+    "failedToUploadAvatar": "Abatarraren kargatzeak huts egin du: {error}",
+    "@failedToUploadAvatar": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "newPasswordsDoNotCorrespond": "Pasahitz berria eta berretsitakoa ez datoz bat.",
+    "@newPasswordsDoNotCorrespond": {},
+    "passwordUpdatedSuccessfully": "Pasahitza ongi eguneratu da",
+    "@passwordUpdatedSuccessfully": {},
+    "peopleCanFindYouUsingUsername": "Jendeak @{username}@{host} erabilita aurkitu zaitzake",
+    "@peopleCanFindYouUsingUsername": {
+        "placeholders": {
+            "username": {
+                "type": "String"
+            },
+            "host": {
+                "type": "String"
+            }
+        }
+    },
+    "reEnterYourNewPassword": "Sartu berriro pasahitz berria",
+    "@reEnterYourNewPassword": {},
+    "chooseFromGallery": "Galeriatik aukeratu",
+    "@chooseFromGallery": {},
+    "manageTwoFactorAuthentication": "Kudeatu bi faktoreko autentifikazioa",
+    "@manageTwoFactorAuthentication": {},
+    "noUserFound": "Ez da erabiltzailerik aurkitu",
+    "@noUserFound": {},
+    "profileSettings": "Profilaren ezarpenak",
+    "@profileSettings": {},
+    "takeAPhoto": "Argazki bat hartu",
+    "@takeAPhoto": {},
+    "emailIsAwaitingEmailVerification": "{email} helbide elektronikoaren egiaztapenaren zain",
+    "@emailIsAwaitingEmailVerification": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "fileIsTooLarge": "Fitxategia handiegia da : gehienezko edukia {size} KB dira",
+    "@fileIsTooLarge": {
+        "placeholders": {
+            "size": {
+                "type": "double",
+                "format": "compact"
+            }
+        }
+    },
+    "youCanTSelectMoreThan20Items": "Ezin dituzu 20 elementu baino gehiago hautatu guztiak hautatu ezean.",
+    "@youCanTSelectMoreThan20Items": {},
+    "yourCurrentEmailIs": "{userEmail} da oraingo helbide elektronikoa. Ez da inoiz publikoa bilakatuko.",
+    "@yourCurrentEmailIs": {
+        "placeholders": {
+            "userEmail": {
+                "type": "String"
+            }
+        }
+    },
+    "changeEmail": "Aldatu helbide elektronikoa",
+    "@changeEmail": {},
+    "changePassword": "Aldatu pasahitza",
+    "@changePassword": {},
+    "currentPassword": "Oraingo pasahitza",
+    "@currentPassword": {},
+    "newEmail": "Helbide elektroniko berria",
+    "@newEmail": {},
+    "newPassword": "Pasahitz berria",
+    "@newPassword": {},
+    "saveProfile": "Gorde profila",
+    "@saveProfile": {},
+    "twoFactorAuthentication": "Bi faktoreko autentifikazioa",
+    "@twoFactorAuthentication": {},
+    "confirmNewPassword": "Berretsi pasahitz berria",
+    "@confirmNewPassword": {},
+    "twoFactorAuthenticationDescription": "Bi faktoreko autentifikazioak segurtasun-geruza gehigarri bat gehitzen dio kontuari, beste gailuko zenbakizko kode bat eskatuaz (askotan, telefono mugikorrak) saioa hastean.",
+    "@twoFactorAuthenticationDescription": {},
+    "anEmailHasBeenSent": "Mezu elektroniko bat bidali da {email} helbidera pasahitza berrezartzeko argibideekin.",
+    "@anEmailHasBeenSent": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "forgotYourPassword": "Pasahitza ahaztu duzu",
+    "@forgotYourPassword": {},
+    "forgotYourPasswordDescription": "Sartu zure helbide elektronikoa eta zure pasahitza berrezartzeko esteka bat bidaliko dizugu.",
+    "@forgotYourPasswordDescription": {},
+    "unsupportedVersion": "Bertsio bateraezina",
+    "@unsupportedVersion": {},
+    "weRecommendUsingiOSMinVersion": "Zure gailuak iOS bertsio zaharrago bat erabiltzen du. iOS {iosMinVersion} edo berriagoa erabiltzea gomendatzen dugu esperientzia onena lortzeko.",
+    "@weRecommendUsingiOSMinVersion": {
+        "placeholders": {
+            "iosMinVersion": {
+                "type": "String"
+            }
+        }
+    },
+    "weRecommendUsingAndroidMinVersion": "Zure gailuak Android bertsio zaharrago bat erabiltzen du. Esperientzia onena lortzeko, Android {androidMinVersion} edo berriagoa erabiltzea gomendatzen dugu.",
+    "@weRecommendUsingAndroidMinVersion": {
+        "placeholders": {
+            "androidMinVersion": {
+                "type": "String"
+            }
+        }
+    },
+    "yourDeviceIsNotOfficiallySupported": "Zure gailua ez da ofizialki onartzen.",
+    "@yourDeviceIsNotOfficiallySupported": {},
+    "hottest": "Beroenak",
+    "@hottest": {},
+    "noInternetConnection": "Interneterako konexiorik ez",
+    "@noInternetConnection": {},
+    "findNewVideos": "Bideo berriak aurkitu",
+    "@findNewVideos": {},
+    "pleaseChooseAPlatform": "Mesedez, aukeratu plataforma bat bere hasierako orrialdera sartzeko.",
+    "@pleaseChooseAPlatform": {},
+    "onHostPlatform": "{platformHost} plataforman",
+    "@onHostPlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "audioOnly": "Audioa bakarrik",
+    "@audioOnly": {},
+    "auto": "Auto",
+    "@auto": {},
+    "playlistThumbnail": "Zerrendaren miniatura",
+    "@playlistThumbnail": {},
+    "show": "Erakutsi",
+    "@show": {},
+    "volume": "Bolumena",
+    "@volume": {},
+    "brightness": "Distira",
+    "@brightness": {},
+    "downloadSettings": "Deskargen ezarpenak",
+    "@downloadSettings": {},
+    "downloadTheVideo": "Bideoa deskargatu",
+    "@downloadTheVideo": {},
+    "h1080p": "1080p",
+    "@h1080p": {},
+    "h1440p": "1440p",
+    "@h1440p": {},
+    "h144p": "144p",
+    "@h144p": {},
+    "h240p": "240p",
+    "@h240p": {},
+    "h360p": "360p",
+    "@h360p": {},
+    "h480p": "480p",
+    "@h480p": {},
+    "h4k": "4k",
+    "@h4k": {},
+    "h720p": "720p",
+    "@h720p": {},
+    "myAccount": "Nire kontua",
+    "@myAccount": {},
+    "noFileFound": "Ez da fitxategirik aurkitu",
+    "@noFileFound": {},
+    "normal": "Normala",
+    "@normal": {},
+    "selectDownloadDirectory": "Hautatu deskargen direktorioa",
+    "@selectDownloadDirectory": {},
+    "selectPlaybackSpeed": "Hautatu erreprodukzio-abiadura",
+    "@selectPlaybackSpeed": {},
+    "showPassword": "Erakutsi pasahitza",
+    "@showPassword": {},
+    "startDownload": "Hasi deskarga",
+    "@startDownload": {},
+    "videoDeletedFromDownloads": "Bideoa deskargetatik ezabatu egin da",
+    "@videoDeletedFromDownloads": {},
+    "videoProgressIndicator": "Bideoaren aurrerapenaren adierazlea",
+    "@videoProgressIndicator": {},
+    "disableClosedCaptions": "Desgaitu azpitituluak",
+    "@disableClosedCaptions": {},
+    "saveVideoToPlaylistDisplayname": "Gorde bideoa hemen {playlistDisplayname}",
+    "@saveVideoToPlaylistDisplayname": {
+        "placeholders": {
+            "playlistDisplayname": {
+                "type": "String"
+            }
+        }
+    },
+    "youWillNoLongerBeAbleToWatchThisVideoOffline": "Ezingo duzu bideo hau sareaz kanpo ikusi.",
+    "@youWillNoLongerBeAbleToWatchThisVideoOffline": {},
+    "hidePassword": "Pasahitza ezkutatu",
+    "@hidePassword": {},
+    "illustrationOfDifferentPeertubePlatforms": "Peertube plataforma desberdinen ilustrazioa",
+    "@illustrationOfDifferentPeertubePlatforms": {},
+    "platformBanner": "Plataformaren pankarta",
+    "@platformBanner": {},
+    "close": "Itxi",
+    "@close": {},
+    "defaultPath": "Bide lehenetsia",
+    "@defaultPath": {},
+    "deleteFromDownloads": "Ezabatu deskargetatik",
+    "@deleteFromDownloads": {},
+    "downloadFailed": "Deskargak huts egin du",
+    "@downloadFailed": {},
+    "downloading": "Deskargatzen...",
+    "@downloading": {},
+    "downloadingWithProgress": "Deskargatzen... %{progress}",
+    "@downloadingWithProgress": {
+        "placeholders": {
+            "progress": {
+                "type": "String"
+            }
+        }
+    },
+    "downloadIsNotEnabledForThisVideo": "Deskargatzeko aukera ez dago gaituta bideo honetarako.",
+    "@downloadIsNotEnabledForThisVideo": {},
+    "downloadPath": "Deskargatzeko bidea",
+    "@downloadPath": {},
+    "downloads": "Deskargak",
+    "@downloads": {},
+    "theVerificationCodeIsNotValid": "Egiaztatze-kodea ez da baliozkoa.",
+    "@theVerificationCodeIsNotValid": {},
+    "downloadHasCompletedSuccessfully": "\"{videoName}\" bideoaren deskarga behar bezala burutu da.",
+    "@downloadHasCompletedSuccessfully": {
+        "placeholders": {
+            "videoName": {
+                "type": "String"
+            }
+        }
+    },
+    "loginInProgress": "Saioa hasten...",
+    "@loginInProgress": {},
+    "orSignInWith": "Edo hasi saioa honekin",
+    "@orSignInWith": {},
+    "connectedAccountDescriptionAppbarDialog": "Kanal batera harpidetu nahi duzu? Zure historiara sartu zure ordenagailutik? Sortu kontu bat nahi duzun PeerTube plataforman!",
+    "@connectedAccountDescriptionAppbarDialog": {},
+    "discoverPlatforms": "plataformak ezagutu",
+    "@discoverPlatforms": {},
+    "keepControlOverYourVideos": "Mantendu zure bideoen gaineko kontrola",
+    "@keepControlOverYourVideos": {},
+    "thisDataIsOnlyStoredOnYourPhone": "Datu hauek zure telefonoan bakarrik gordetzen dira.",
+    "@thisDataIsOnlyStoredOnYourPhone": {},
+    "whatIsALocalAccount": "Zer da tokiko kontu bat?",
+    "@whatIsALocalAccount": {},
+    "yourLocalAccountAllowsYouTo": "Zure tokiko kontuak aukera ematen dizu:",
+    "@yourLocalAccountAllowsYouTo": {},
+    "yourLocalAccountAllowsYouTo1": "bideo berriak ezagutu",
+    "@yourLocalAccountAllowsYouTo1": {},
+    "yourLocalAccountAllowsYouTo2": "zure historikoa ikusi",
+    "@yourLocalAccountAllowsYouTo2": {},
+    "yourLocalAccountAllowsYouTo3": "bideoak gehitu geroago ikusteko",
+    "@yourLocalAccountAllowsYouTo3": {},
+    "add": "Gehitu",
+    "@add": {},
+    "avatar": "abatar",
+    "@avatar": {},
+    "addACaption": "Gehitu azpititulua",
+    "@addACaption": {},
+    "addAChapter": "Gehitu kapitulua",
+    "@addAChapter": {},
+    "addEditor": "Gehitu editorea",
+    "@addEditor": {},
+    "allowedExtensions": "Onartutako hedapenak: {authorizedExtensions}",
+    "@allowedExtensions": {
+        "placeholders": {
+            "authorizedExtensions": {
+                "type": "String"
+            }
+        }
+    },
+    "avatarDeleted": "Abatarra ezabatu da",
+    "@avatarDeleted": {},
+    "bannerUploadedSuccessfully": "Banner-a behar bezala igo da",
+    "@bannerUploadedSuccessfully": {},
+    "cancelUpload": "Utzi kargatzea",
+    "@cancelUpload": {},
+    "cancelUploadDescription": "Honek igoera geldituko du eta aurrerapen guztia ezabatuko du.",
+    "@cancelUploadDescription": {},
+    "banner": "Banner-a",
+    "@banner": {},
+    "captionsCount": "Azpitituluak {captionsLength}",
+    "@captionsCount": {
+        "placeholders": {
+            "captionsLength": {
+                "type": "int"
+            }
+        }
+    },
+    "channelCreatedSuccessfully": "Kanala behar bezala sortu da",
+    "@channelCreatedSuccessfully": {},
+    "channelDeletionDescription": "Kanal honetan igotako bideoak ezabatuko ditu, eta ezingo duzu beste kanal edo kontu bat sortu izen berdinarekin ({videochannelName})!",
+    "@channelDeletionDescription": {
+        "placeholders": {
+            "videochannelName": {
+                "type": "String"
+            }
+        }
+    },
+    "channelDeletionHint": "Idatzi bideo-kanalaren izena ({channelName}) baieztatzeko",
+    "@channelDeletionHint": {
+        "placeholders": {
+            "channelName": {
+                "type": "String"
+            }
+        }
+    },
+    "channelNameAlreadyExistsOnThisPlatform": "\"{name}\" izeneko kanala dagoeneko existitzen da plataforma honetan.",
+    "@channelNameAlreadyExistsOnThisPlatform": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "chapterDeletionDescription": "Benetan \"{chapterTitle}\" kapitulua ezabatu nahi duzu?",
+    "@chapterDeletionDescription": {
+        "placeholders": {
+            "chapterTitle": {
+                "type": "String"
+            }
+        }
+    },
+    "chaptersCount": "Atalak {chaptersLength}",
+    "@chaptersCount": {
+        "placeholders": {
+            "chaptersLength": {
+                "type": "int"
+            }
+        }
+    },
+    "chooseAFile": "Aukeratu fitxategi bat",
+    "@chooseAFile": {},
+    "confirmDeleteCaption": "Ziur zaude '{languagename}' azpititulua ezabatu nahi duzula?",
+    "@confirmDeleteCaption": {
+        "placeholders": {
+            "languagename": {
+                "type": "String"
+            }
+        }
+    },
+    "create": "Sortu",
+    "@create": {},
+    "createChannel": "Sortu kanala",
+    "@createChannel": {},
+    "createVideosLocalAccountMessage": "PeerTube-n bideoak sortzeko, plataforma batera konektatu behar duzu.",
+    "@createVideosLocalAccountMessage": {},
+    "creator": "Sortzailea",
+    "@creator": {},
+    "currentEditors": "Oraingo editoreak",
+    "@currentEditors": {},
+    "currentFile": "Oraingo fitxategia",
+    "@currentFile": {},
+    "deleteTheChannel": "Kanala ezabatu",
+    "@deleteTheChannel": {},
+    "deleteTheVideo": "Bideoa ezabatu",
+    "@deleteTheVideo": {},
+    "deleteVideoConfirmation": "Ziur zaude bideo hau ezabatu nahi duzula? Ekintza hau ezin da desegin.",
+    "@deleteVideoConfirmation": {},
+    "editChapter": "Editatu atala",
+    "@editChapter": {},
+    "editors": "Editoreak",
+    "@editors": {},
+    "editorsCan": "Honakoa egin dezakete editoreak:",
+    "@editorsCan": {},
+    "editTitle": "{title} editatu",
+    "@editTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "exceededDailyQuotaMessage": "Fitxategi hau {filesize} da, baina gaur {storageRemaining} baino ez zaizkizu geratzen.",
+    "@exceededDailyQuotaMessage": {
+        "placeholders": {
+            "filesize": {
+                "type": "String"
+            },
+            "storageRemaining": {
+                "type": "String"
+            }
+        }
+    },
+    "exceededQuotaMessage": "Fitxategi hau {filesize} da, baina {storageRemaining} baino ez zaizkizu geratzen.",
+    "@exceededQuotaMessage": {
+        "placeholders": {
+            "filesize": {
+                "type": "String"
+            },
+            "storageRemaining": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToUploadBanner": "Ezin izan da bannerra igo: {error}",
+    "@failedToUploadBanner": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "featureUnavailable": "Ezaugarria ez dago erabilgarri",
+    "@featureUnavailable": {},
+    "fileTooLarge": "Fitxategia handiegia da: {fileSize}.",
+    "@fileTooLarge": {
+        "placeholders": {
+            "fileSize": {
+                "type": "String"
+            }
+        }
+    },
+    "imageDeletedSuccessfully": "Irudia behar bezala ezabatu da",
+    "@imageDeletedSuccessfully": {},
+    "imageDeletionFailed": "Irudiaren ezabatzeak huts egin du",
+    "@imageDeletionFailed": {},
+    "importFromUrl": "URL-tik inportatu",
+    "@importFromUrl": {},
+    "informations": "Informazioak",
+    "@informations": {},
+    "lastChannelDeletionError": "Ezinezkoa da zure azken kanala ezabatzea.",
+    "@lastChannelDeletionError": {},
+    "changeOwnership": "Aldatu jabetza",
+    "@changeOwnership": {},
+    "chapters": "Atalak",
+    "@chapters": {},
+    "exampleMyChannel": "Adibidea: nire_kanala",
+    "@exampleMyChannel": {},
+    "goLive": "Hasi zuzenekoa",
+    "@goLive": {},
+    "images": "Irudiak",
+    "@images": {},
+    "invalidFormatVideoChannelName": "Izenak letra xeheak izan behar ditu eta alfazenbakizkoa izan. Puntuak eta azpimarrak onartzen dira.",
+    "@invalidFormatVideoChannelName": {}
+}

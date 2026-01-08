@@ -1,0 +1,1476 @@
+{
+    "abkhazian": "Abkhazian",
+    "@abkhazian": {},
+    "about": "Hakkında",
+    "@about": {},
+    "aboutInstanceName": "Hakkında {instanceName}",
+    "@aboutInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "aboutPeertube": "PeerTube Hakkında",
+    "@aboutPeertube": {},
+    "accessAccountSettings": "Hesap ayarlarına erişim",
+    "@accessAccountSettings": {},
+    "accountAlreadyLoggedIn": "Bu hesap bu cihazda zaten oturum açmış durumda.",
+    "@accountAlreadyLoggedIn": {},
+    "accountManagement": "Hesap yönetimi",
+    "@accountManagement": {},
+    "activeAccount": "Aktif hesap",
+    "@activeAccount": {},
+    "activePlatform": "Aktif platform",
+    "@activePlatform": {},
+    "activism": "Aktivizm",
+    "@activism": {},
+    "addAnAccount": "Bir hesap ekleyin",
+    "@addAnAccount": {},
+    "addAnotherPlatform": "Başka bir platform ekleyin",
+    "@addAnotherPlatform": {},
+    "addAPlatform": "Bir platform ekleyin",
+    "@addAPlatform": {},
+    "addAPlatformWithItsUrl": "Bir platformu URL'siyle birlikte ekleyin",
+    "@addAPlatformWithItsUrl": {},
+    "afar": "Afar",
+    "@afar": {},
+    "afrikaans": "Afrikaans",
+    "@afrikaans": {},
+    "akan": "Akan",
+    "@akan": {},
+    "amharic": "Amharic",
+    "@amharic": {},
+    "animals": "Hayvanlar",
+    "@animals": {},
+    "apply": "Başvur",
+    "@apply": {},
+    "arabic": "Arabic",
+    "@arabic": {},
+    "armenian": "Armenian",
+    "@armenian": {},
+    "art": "Sanat",
+    "@art": {},
+    "assamese": "Assamese",
+    "@assamese": {},
+    "austrianSignLanguage": "Austrian Sign Language",
+    "@austrianSignLanguage": {},
+    "automaticallyPlayVideos": "Videoları otomatik olarak oynat",
+    "@automaticallyPlayVideos": {},
+    "avaric": "Avaric",
+    "@avaric": {},
+    "aymara": "Aymara",
+    "@aymara": {},
+    "azerbaijani": "Azerbaycan Türkçesi (;",
+    "@azerbaijani": {},
+    "back": "Geri",
+    "@back": {},
+    "backToExplore": "Keşfet'e Geri Dön",
+    "@backToExplore": {},
+    "bambara": "Bambara",
+    "@bambara": {},
+    "bashkir": "Başkurtça",
+    "@bashkir": {},
+    "basque": "Basque",
+    "@basque": {},
+    "bengali": "Bengali",
+    "@bengali": {},
+    "bestMatch": "En İyi Eşleşme",
+    "@bestMatch": {},
+    "bislama": "Bislama",
+    "@bislama": {},
+    "bosnian": "Boşnakça",
+    "@bosnian": {},
+    "breaksServerRules": "Sunucu kurallarını ihlal eder",
+    "@breaksServerRules": {},
+    "breton": "Breton",
+    "@breton": {},
+    "bulgarian": "Bulgarian",
+    "@bulgarian": {},
+    "captions": "Başlıklar",
+    "@captions": {},
+    "catalan": "Catalan",
+    "@catalan": {},
+    "categories": "Kategoriler",
+    "@categories": {},
+    "chamorro": "Chamorro",
+    "@chamorro": {},
+    "channelName": "Kanal adı",
+    "@channelName": {},
+    "channels": "Kanallar",
+    "@channels": {},
+    "chechen": "Çeçen Dili",
+    "@chechen": {},
+    "chinese": "Chinese",
+    "@chinese": {},
+    "chineseSignLanguage": "Chinese Sign Language",
+    "@chineseSignLanguage": {},
+    "chuvash": "Çuvaşça",
+    "@chuvash": {},
+    "closeVideo": "Videoyu kapat",
+    "@closeVideo": {},
+    "comedy": "Komedi",
+    "@comedy": {},
+    "comment": "Yorum",
+    "@comment": {},
+    "comments": "Yorumlar",
+    "@comments": {},
+    "confirm": "Onayla",
+    "@confirm": {},
+    "confirmation": "Onaylamak",
+    "@confirmation": {},
+    "connect": "Bağlan",
+    "@connect": {},
+    "content": "İçerik",
+    "@content": {},
+    "contentLanguages": "İçerik dilleri",
+    "@contentLanguages": {},
+    "contentLanguagesDescription": "Videoları yalnızca aşağıdaki dillerde/altyazılarda görüntüleyin",
+    "@contentLanguagesDescription": {},
+    "copyright": "Telif Hakkı",
+    "@copyright": {},
+    "cornish": "Cornish",
+    "@cornish": {},
+    "corsican": "Corsican",
+    "@corsican": {},
+    "createAPlaylist": "Bir çalma listesi oluşturun",
+    "@createAPlaylist": {},
+    "cree": "Cree",
+    "@cree": {},
+    "croatian": "Croatian",
+    "@croatian": {},
+    "currentLives": "Güncel yaşamlar",
+    "@currentLives": {},
+    "czech": "Czech",
+    "@czech": {},
+    "czechSignLanguage": "Czech Sign Language",
+    "@czechSignLanguage": {},
+    "danish": "Danish",
+    "@danish": {},
+    "danishSignLanguage": "Danish Sign Language",
+    "@danishSignLanguage": {},
+    "darkTheme": "Karanlık",
+    "@darkTheme": {},
+    "daysAgo": "{number} gün önce",
+    "@daysAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "defineMyInterests": "İlgi alanlarımı tanımla",
+    "@defineMyInterests": {},
+    "delete": "Sil",
+    "@delete": {},
+    "deleteAccount": "Hesabı sil",
+    "@deleteAccount": {},
+    "deleteAll": "Hepsi silinsin mi?",
+    "@deleteAll": {},
+    "deleted": "Silindi",
+    "@deleted": {},
+    "deleteElement": "{elementName} silinsin mi?",
+    "@deleteElement": {
+        "placeholders": {
+            "elementName": {
+                "type": "String"
+            }
+        }
+    },
+    "deleteElementConfirmation": "Bu öğeyi gerçekten silmek istiyor musunuz?",
+    "@deleteElementConfirmation": {},
+    "deleteFromHistory": "Geçmişten sil",
+    "@deleteFromHistory": {},
+    "deletePlaylist": "Çalma listesini sil",
+    "@deletePlaylist": {},
+    "deletePlaylistConfirmation": "Bu çalma listesini gerçekten silmek istiyor musunuz?",
+    "@deletePlaylistConfirmation": {},
+    "deleteThisAccount": "Bu hesabı sil",
+    "@deleteThisAccount": {},
+    "description": "Açıklama",
+    "@description": {},
+    "descriptionIsRequired": "Açıklama gereklidir",
+    "@descriptionIsRequired": {},
+    "deselectAll": "Tümünün Seçimini Kaldır",
+    "@deselectAll": {},
+    "dhivehi": "Dhivehi",
+    "@dhivehi": {},
+    "discoverContent": "İçeriği keşfedin",
+    "@discoverContent": {},
+    "display": "Görüntüleme",
+    "@display": {},
+    "displayName": "Görünen Ad",
+    "@displayName": {},
+    "displayOnly": "Yalnızca görüntüle:",
+    "@displayOnly": {},
+    "done": "Bitti",
+    "@done": {},
+    "doYouReallyWantToDeleteThisComment": "Bu yorumu gerçekten silmek istiyor musunuz?",
+    "@doYouReallyWantToDeleteThisComment": {},
+    "duration": "Süre",
+    "@duration": {},
+    "dutch": "Dutch",
+    "@dutch": {},
+    "dzongkha": "Dzongkha",
+    "@dzongkha": {},
+    "edit": "Düzenle",
+    "@edit": {},
+    "education": "Eğitim",
+    "@education": {},
+    "email": "E-posta",
+    "@email": {},
+    "enableClosedCaptions": "Altyazıları etkinleştirin",
+    "@enableClosedCaptions": {},
+    "endOfPlaylist": "Çalma listesinin sonu",
+    "@endOfPlaylist": {},
+    "english": "English",
+    "@english": {},
+    "enterAUrl": "Bir ana bilgisayar veya url girin (örn. peertube.example.com veya https://peertube.example.com)",
+    "@enterAUrl": {},
+    "enterFullScreen": "Tam ekrana gir",
+    "@enterFullScreen": {},
+    "entertainment": "Eğlence",
+    "@entertainment": {},
+    "entitynameFederatedFromThisPlatform": "{entityname} bu platformdan federasyonlaştırıldı:",
+    "@entitynameFederatedFromThisPlatform": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            }
+        }
+    },
+    "error": "Hata",
+    "@error": {
+        "placeholders": {
+            "errorContent": {
+                "type": "String"
+            }
+        }
+    },
+    "errorCommentNotPublished": "Hata. Yorum yayınlanmadı: {error}",
+    "@errorCommentNotPublished": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "errorCommentNotRemoved": "Hata. Yorum kaldırılmadı: {error}",
+    "@errorCommentNotRemoved": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "errorWhileLoadingPlaylist": "Çalma listesi yüklenirken hata oluştu.",
+    "@errorWhileLoadingPlaylist": {},
+    "errorWord": "Hata",
+    "@errorWord": {},
+    "esperanto": "Esperanto",
+    "@esperanto": {},
+    "estonian": "Estonian",
+    "@estonian": {},
+    "ewe": "Ewe",
+    "@ewe": {},
+    "explore": "Keşfet",
+    "@explore": {},
+    "explorePeertube": "PeerTube'u keşfedin",
+    "@explorePeertube": {},
+    "failedToSubscribe": "Abone olunamadı. Lütfen tekrar deneyin.",
+    "@failedToSubscribe": {},
+    "failedToUnsubscribe": "Abonelikten çıkılamadı. Lütfen tekrar deneyin.",
+    "@failedToUnsubscribe": {},
+    "faroese": "Faroese",
+    "@faroese": {},
+    "favoriteAccount": "Favori hesap",
+    "@favoriteAccount": {},
+    "featuresFoundOnThisPlatform": "Bu platformda bulunan özellikler",
+    "@featuresFoundOnThisPlatform": {},
+    "federationInformationTitle": "Federasyon bilgileri",
+    "@federationInformationTitle": {},
+    "fewestViews": "En Az Görüntüleme",
+    "@fewestViews": {},
+    "fewestLikes": "En Az Beğeni",
+    "@fewestLikes": {},
+    "fieldRequired": "Bu alan zorunludur",
+    "@fieldRequired": {},
+    "fijian": "Fijian",
+    "@fijian": {},
+    "films": "Filmler",
+    "@films": {},
+    "filterByMyInterests": "\"İlgi alanlarıma\" göre filtrele",
+    "@filterByMyInterests": {},
+    "finnish": "Finnish",
+    "@finnish": {},
+    "finnishSignLanguage": "Finnish Sign Language",
+    "@finnishSignLanguage": {},
+    "food": "Yemek",
+    "@food": {},
+    "forgotMyPassword": "Şifremi unuttum",
+    "@forgotMyPassword": {},
+    "french": "French",
+    "@french": {},
+    "frenchSignLanguage": "French Sign Language",
+    "@frenchSignLanguage": {},
+    "fulah": "Fulah",
+    "@fulah": {},
+    "galician": "Galician",
+    "@galician": {},
+    "gaming": "Oyun",
+    "@gaming": {},
+    "ganda": "Ganda",
+    "@ganda": {},
+    "georgian": "Georgian",
+    "@georgian": {},
+    "german": "German",
+    "@german": {},
+    "germanSignLanguage": "German Sign Language",
+    "@germanSignLanguage": {},
+    "greek": "Greek",
+    "@greek": {},
+    "guadeloupeanCreoleFrench": "Guadeloupean Creole French",
+    "@guadeloupeanCreoleFrench": {},
+    "guarani": "Guarani",
+    "@guarani": {},
+    "gujarati": "Gujarati",
+    "@gujarati": {},
+    "haitian": "Haitian",
+    "@haitian": {},
+    "hatefulOrAbusive": "Nefret veya küfürlü",
+    "@hatefulOrAbusive": {},
+    "hatefulOrAbusiveDescription": "Küfürlü, ırkçı veya cinsiyetçi dil veya ikonografi içerir.",
+    "@hatefulOrAbusiveDescription": {},
+    "hausa": "Hausa",
+    "@hausa": {},
+    "hebrew": "Hebrew",
+    "@hebrew": {},
+    "helperTextLogin": "veya e-posta adresi. örnek: posta@ornek.com",
+    "@helperTextLogin": {},
+    "herero": "Herero",
+    "@herero": {},
+    "hide": "Gizle",
+    "@hide": {},
+    "hindi": "Hindi",
+    "@hindi": {},
+    "hiriMotu": "Hiri Motu",
+    "@hiriMotu": {},
+    "history": "Geçmiş",
+    "@history": {},
+    "hoursAgo": "{number} saat önce",
+    "@hoursAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "howTo": "Nasıl Yapılır",
+    "@howTo": {},
+    "hungarian": "Hungarian",
+    "@hungarian": {},
+    "icelandic": "Icelandic",
+    "@icelandic": {},
+    "igbo": "Igbo",
+    "@igbo": {},
+    "iKnowWhereToGo": "Nereye gideceğimi biliyorum",
+    "@iKnowWhereToGo": {},
+    "incorrectUsernameOrPassword": "Yanlış kullanıcı adı veya şifre.",
+    "@incorrectUsernameOrPassword": {},
+    "indonesian": "Indonesian",
+    "@indonesian": {},
+    "infiniteScrollingTitle": "Uygulamamız neden sonsuz kaydırma kullanmıyor",
+    "@infiniteScrollingTitle": {},
+    "inuktitut": "Inuktitut",
+    "@inuktitut": {},
+    "inupiaq": "Inupiaq",
+    "@inupiaq": {},
+    "irish": "Irish",
+    "@irish": {},
+    "italian": "Italian",
+    "@italian": {},
+    "japanese": "Japanese",
+    "@japanese": {},
+    "japaneseSignLanguage": "Japanese Sign Language",
+    "@japaneseSignLanguage": {},
+    "javanese": "Javanese",
+    "@javanese": {},
+    "justNow": "Şimdi",
+    "@justNow": {},
+    "kabyle": "Kabyle",
+    "@kabyle": {},
+    "kalaallisut": "Kalaallisut",
+    "@kalaallisut": {},
+    "kannada": "Kannada",
+    "@kannada": {},
+    "kanuri": "Kanuri",
+    "@kanuri": {},
+    "kashmiri": "Kashmiri",
+    "@kashmiri": {},
+    "kazakh": "Kazakça",
+    "@kazakh": {},
+    "khmer": "Khmer",
+    "@khmer": {},
+    "kids": "Çocuklar",
+    "@kids": {},
+    "kikuyu": "Kikuyu",
+    "@kikuyu": {},
+    "kirghiz": "Kırgızca",
+    "@kirghiz": {},
+    "klingon": "Klingon",
+    "@klingon": {},
+    "komi": "Komi",
+    "@komi": {},
+    "kongo": "Kongo",
+    "@kongo": {},
+    "korean": "Korean",
+    "@korean": {},
+    "kuanyama": "Kuanyama",
+    "@kuanyama": {},
+    "kurdish": "Kürtçe",
+    "@kurdish": {},
+    "languageOfTheApp": "Uygulamanın dili",
+    "@languageOfTheApp": {},
+    "languagesSettings": "Dil ayarları",
+    "@languagesSettings": {},
+    "lao": "Lao",
+    "@lao": {},
+    "latin": "Latin",
+    "@latin": {},
+    "latvian": "Latvian",
+    "@latvian": {},
+    "leastRecent": "En Son",
+    "@leastRecent": {},
+    "leastRelevant": "En Az İlgili",
+    "@leastRelevant": {},
+    "library": "Kütüphane",
+    "@library": {},
+    "lightTheme": "Açık",
+    "@lightTheme": {},
+    "limburgan": "Limburgan",
+    "@limburgan": {},
+    "lingala": "Lingala",
+    "@lingala": {},
+    "linkedToAccountAccountName": "hesaba bağlı : {accountName}",
+    "@linkedToAccountAccountName": {
+        "placeholders": {
+            "accountName": {
+                "type": "String"
+            }
+        }
+    },
+    "linkedToThePlatform": "{platformHost} platformuna bağlı",
+    "@linkedToThePlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "linkedToThisDevice": "Bu cihaza bağlı",
+    "@linkedToThisDevice": {},
+    "lithuanian": "Lithuanian",
+    "@lithuanian": {},
+    "live": "Canlı",
+    "@live": {},
+    "localAccount": "Yerel Hesap",
+    "@localAccount": {},
+    "localAccountShortDescription": "Yerel hesabınız, geçmişinizi ve ‘daha sonra izle’ çalma listenizi telefonunuzdan yönetmenize olanak tanır.",
+    "@localAccountShortDescription": {},
+    "localVideos": "Yerel videolar",
+    "@localVideos": {},
+    "login": "Giriş",
+    "@login": {},
+    "loginFailedPleaseCheckYourCredentialsAndTryAgain": "Giriş başarısız oldu. Lütfen kimlik bilgilerinizi kontrol edin ve tekrar deneyin.",
+    "@loginFailedPleaseCheckYourCredentialsAndTryAgain": {},
+    "logOut": "Çıkış",
+    "@logOut": {},
+    "lojban": "Lojban",
+    "@lojban": {},
+    "longestDuration": "En Uzun Süre",
+    "@longestDuration": {},
+    "lubaKatanga": "Luba-Katanga",
+    "@lubaKatanga": {},
+    "macedonian": "Makedonca",
+    "@macedonian": {},
+    "malayalam": "Malayalam",
+    "@malayalam": {},
+    "maltese": "Maltese",
+    "@maltese": {},
+    "manx": "Manx",
+    "@manx": {},
+    "maori": "Maori",
+    "@maori": {},
+    "marathi": "Marathi",
+    "@marathi": {},
+    "marshallese": "Marshallese",
+    "@marshallese": {},
+    "mfaToken": "İki faktörlü kimlik doğrulama belirteci",
+    "@mfaToken": {},
+    "mfaTokenDescription": "Telefon uygulamanız tarafından oluşturulan iki faktörlü kodu girin",
+    "@mfaTokenDescription": {},
+    "minAgo": "{number} dakika önce",
+    "@minAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "monthsAgo": "{number} ay önce",
+    "@monthsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "moreFilters": "Daha fazla filtre",
+    "@moreFilters": {},
+    "mostLikes": "En Çok Beğenilenler",
+    "@mostLikes": {},
+    "mostRecent": "En Son",
+    "@mostRecent": {},
+    "music": "Müzik",
+    "@music": {},
+    "myAccounts": "Hesaplarım",
+    "@myAccounts": {},
+    "myOtherPlatforms": "Diğer platformlarım",
+    "@myOtherPlatforms": {},
+    "myPlatforms": "Benim platformlarım",
+    "@myPlatforms": {},
+    "myPlaylists": "Çalma listelerim",
+    "@myPlaylists": {},
+    "mySubscriptions": "Aboneliklerim",
+    "@mySubscriptions": {},
+    "name": "Ad",
+    "@name": {},
+    "nameAZ": "Ad (A-Z)",
+    "@nameAZ": {},
+    "navajo": "Navajo",
+    "@navajo": {},
+    "newest": "En Yeni",
+    "@newest": {},
+    "newPlaylist": "Yeni çalma listesi",
+    "@newPlaylist": {},
+    "newsPolitics": "Haberler ve Politika",
+    "@newsPolitics": {},
+    "next": "Sonraki",
+    "@next": {},
+    "noComments": "Yorum yok.",
+    "@noComments": {},
+    "noDataAvailable": "Veri mevcut değil.",
+    "@noDataAvailable": {},
+    "nolinguisticcontent": "Dilsel içerik yok",
+    "@nolinguisticcontent": {},
+    "noPlatformsFound": "Platform bulunamadı",
+    "@noPlatformsFound": {},
+    "noResult": "Sonuç yok.",
+    "@noResult": {},
+    "northernSami": "Northern Sami",
+    "@northernSami": {},
+    "northNdebele": "North Ndebele",
+    "@northNdebele": {},
+    "norwegian": "Norwegian",
+    "@norwegian": {},
+    "norwegianBokmal": "Norwegian Bokmål",
+    "@norwegianBokmal": {},
+    "notNow": "Şimdi değil",
+    "@notNow": {},
+    "noVideoSelected": "Seçili video yok",
+    "@noVideoSelected": {},
+    "noVideosInHistoryYet": "Geçmişte henüz video yok",
+    "@noVideosInHistoryYet": {},
+    "noVideosInWatchLaterPlaylist": "Daha Sonra İzle oynatma listesinde video yok",
+    "@noVideosInWatchLaterPlaylist": {},
+    "nyanja": "Nyanja",
+    "@nyanja": {},
+    "occitan": "Occitan",
+    "@occitan": {},
+    "off": "Kapalı",
+    "@off": {},
+    "ojibwa": "Ojibwa",
+    "@ojibwa": {},
+    "oldest": "En eski",
+    "@oldest": {},
+    "oneDayAgo": "1 gün önce",
+    "@oneDayAgo": {},
+    "oneHourAgo": "1 saat önce",
+    "@oneHourAgo": {},
+    "oneMonthAgo": "1 ay önce",
+    "@oneMonthAgo": {},
+    "onePlaylist": "1 çalma listesi",
+    "@onePlaylist": {},
+    "oneReply": "1 cevap",
+    "@oneReply": {},
+    "oneWeekAgo": "1 hafta önce",
+    "@oneWeekAgo": {},
+    "oneYearAgo": "1 yıl önce",
+    "@oneYearAgo": {},
+    "onlineVideos": "Çevrimiçi videolar",
+    "@onlineVideos": {},
+    "onThePlatform": "Platform üzerinde {instanceName}",
+    "@onThePlatform": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "oriyamacrolanguage": "Oriya (macrolanguage)",
+    "@oriyamacrolanguage": {},
+    "oromo": "Oromo",
+    "@oromo": {},
+    "ossetian": "Ossetian",
+    "@ossetian": {},
+    "pakistanSignLanguage": "Pakistan Sign Language",
+    "@pakistanSignLanguage": {},
+    "panjabi": "Panjabi",
+    "@panjabi": {},
+    "password": "Şifre",
+    "@password": {},
+    "pauseVideo": "Videoyu duraklat",
+    "@pauseVideo": {},
+    "peertubeOnBoardingDescription": "PeerTube, bağımsız platformların bağlanıp içerik paylaştığı merkezi olmayan bir video paylaşım ağıdır. Bu açık kaynaklı sistem, büyük merkezi platformlara bir alternatif sunarken videolarınızın kontrolünü elinizde tutmanızı sağlar!",
+    "@peertubeOnBoardingDescription": {},
+    "peertubePlatforms": "PeerTube platformları",
+    "@peertubePlatforms": {},
+    "people": "İnsan",
+    "@people": {},
+    "persian": "Persian",
+    "@persian": {},
+    "phoneSettings": "Telefon ayarları",
+    "@phoneSettings": {},
+    "pin": "Pin",
+    "@pin": {},
+    "plateformsHistory": "Platformların geçmişi",
+    "@plateformsHistory": {},
+    "platformDoesNotAllowRemoteContent": "Platformunuz diğer platformlardan içerik izlemenize izin vermiyor.",
+    "@platformDoesNotAllowRemoteContent": {},
+    "platformHistory": "Platform geçmişi",
+    "@platformHistory": {},
+    "platformInstanceName": "Platform {platformName}",
+    "@platformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformIsNotResponding": "Platform {platformName} yanıt vermiyor, lütfen daha sonra tekrar deneyin.",
+    "@platformIsNotResponding": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformKeepItInMyList": "Hayır, listemde kalsın",
+    "@platformKeepItInMyList": {},
+    "platformRemove": "Evet, platformu kaldırın",
+    "@platformRemove": {},
+    "platforms": "Platformlar",
+    "@platforms": {},
+    "platformUrl": "Platform ana bilgisayarı(host) veya URL",
+    "@platformUrl": {},
+    "playAll": "Hepsini oynat",
+    "@playAll": {},
+    "playbackSettings": "Oynatma ayarları",
+    "@playbackSettings": {},
+    "playlists": "Çalma listeleri",
+    "@playlists": {},
+    "playVideo": "Video oynat",
+    "@playVideo": {},
+    "pleaseDescribeTheIssue": "Lütfen sorunu açıklayın...",
+    "@pleaseDescribeTheIssue": {},
+    "pleaseEnterAUrl": "Lütfen bir URL veya ana bilgisayar(host) girin",
+    "@pleaseEnterAUrl": {},
+    "pleaseEnterYourPassword": "Lütfen şifrenizi giriniz.",
+    "@pleaseEnterYourPassword": {},
+    "pleaseEnterYourUsername": "Lütfen kullanıcı adınızı girin.",
+    "@pleaseEnterYourUsername": {},
+    "polish": "Polish",
+    "@polish": {},
+    "portugueseBrazilian": "Portuguese (Brazilian)",
+    "@portugueseBrazilian": {},
+    "portuguesePortugal": "Portuguese (Portugal)",
+    "@portuguesePortugal": {},
+    "presentation": "Sunum",
+    "@presentation": {},
+    "privacy": "Gizlilik",
+    "@privacy": {},
+    "privacyBreachOrDoxxing": "Gizlilik ihlali veya doxxing",
+    "@privacyBreachOrDoxxing": {},
+    "private": "Özel",
+    "@private": {},
+    "public": "Herkese açık",
+    "@public": {},
+    "pushto": "Pushto",
+    "@pushto": {},
+    "quechua": "Quechua",
+    "@quechua": {},
+    "recentlyAdded": "Yakın zamanda eklendi",
+    "@recentlyAdded": {},
+    "redirection": "{platformName} Platformuna Erişiliyor",
+    "@redirection": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "refreshList": "Listeyi yenile",
+    "@refreshList": {},
+    "relevance": "Alaka düzeyi",
+    "@relevance": {},
+    "removeInstanceDialogCancel": "İptal et ve listeme geri dön",
+    "@removeInstanceDialogCancel": {},
+    "removeInstanceDialogConfirm": "Evet, platformu kaldırın",
+    "@removeInstanceDialogConfirm": {},
+    "removeInstanceDialogHeader": "Onaylama",
+    "@removeInstanceDialogHeader": {},
+    "report": "Rapor",
+    "@report": {},
+    "reportAComment": "Yorum bildir",
+    "@reportAComment": {},
+    "reportAnAccount": "Bir hesap bildirin",
+    "@reportAnAccount": {},
+    "reportAVideo": "Bir video bildirin",
+    "@reportAVideo": {},
+    "reportBug": "Hata bildir",
+    "@reportBug": {},
+    "reportVideo": "Video bildir \"{videoName}\"",
+    "@reportVideo": {
+        "placeholders": {
+            "videoName": {
+                "type": "String"
+            }
+        }
+    },
+    "reset": "Sıfırla",
+    "@reset": {},
+    "resetFilters": "Filtreleri sıfırla",
+    "@resetFilters": {},
+    "returnToHome": "Eve Dön",
+    "@returnToHome": {},
+    "romanian": "Romanian",
+    "@romanian": {},
+    "romansh": "Romansh",
+    "@romansh": {},
+    "rundi": "Rundi",
+    "@rundi": {},
+    "runningPlatform": "Koşu platformu",
+    "@runningPlatform": {},
+    "russian": "Russian",
+    "@russian": {},
+    "russianSignLanguage": "Russian Sign Language",
+    "@russianSignLanguage": {},
+    "samoan": "Samoan",
+    "@samoan": {},
+    "sango": "Sango",
+    "@sango": {},
+    "sardinian": "Sardinian",
+    "@sardinian": {},
+    "saudiArabianSignLanguage": "Saudi Arabian Sign Language",
+    "@saudiArabianSignLanguage": {},
+    "saveToPlaylist": "Çalma listesine kaydet",
+    "@saveToPlaylist": {},
+    "saveVideoTo": "Videoyu şuraya kaydet...",
+    "@saveVideoTo": {},
+    "scienceTechnology": "Bilim ve Teknoloji",
+    "@scienceTechnology": {},
+    "scottishGaelic": "Scottish Gaelic",
+    "@scottishGaelic": {},
+    "search": "Arama",
+    "@search": {},
+    "searchLanguage": "Arama dili",
+    "@searchLanguage": {},
+    "searchPeertubeContent": "PeerTube içeriğinde arama yapın",
+    "@searchPeertubeContent": {},
+    "searchPeertubePlatforms": "PeerTube platformlarında arama yapın",
+    "@searchPeertubePlatforms": {},
+    "seeAll": "Bkz.\nHepsi",
+    "@seeAll": {},
+    "selectAll": "Hepsini seç",
+    "@selectAll": {},
+    "selectionOfPopularContent": "İşte çeşitli PeerTube platformlarından popüler içeriklerden bir seçki.",
+    "@selectionOfPopularContent": {},
+    "selectLanguage": "Dil Seçiniz",
+    "@selectLanguage": {},
+    "selectTheme": "Tema seçin",
+    "@selectTheme": {},
+    "sepiaDefeated": "Sepia yenildi",
+    "@sepiaDefeated": {},
+    "sepiaPeertubeMascot": "Sepia, PeerTube'un maskotu",
+    "@sepiaPeertubeMascot": {},
+    "sepiaTheCuttlefish": "Mürekkep balığı Sepia",
+    "@sepiaTheCuttlefish": {},
+    "serbian": "Serbian",
+    "@serbian": {},
+    "serboCroatian": "Serbo-Croatian",
+    "@serboCroatian": {},
+    "setAsFavoriteAccount": "Favori hesap olarak ayarla",
+    "@setAsFavoriteAccount": {},
+    "settings": "Ayarlar",
+    "@settings": {},
+    "share": "Paylaş",
+    "@share": {},
+    "shona": "Shona",
+    "@shona": {},
+    "shortestDuration": "En Kısa Süre",
+    "@shortestDuration": {},
+    "showFullHistory": "Tüm geçmişi göster",
+    "@showFullHistory": {},
+    "showInformation": "Bilgileri göster",
+    "@showInformation": {},
+    "showLess": "Daha Az Göster",
+    "@showLess": {},
+    "showMeThisAgain": "Bana bunu tekrar göster",
+    "@showMeThisAgain": {},
+    "showMore": "Daha fazla göster",
+    "@showMore": {},
+    "showMorePlatforms": "Daha fazla platform göster",
+    "@showMorePlatforms": {},
+    "showMoreVideos": "Daha fazla video göster",
+    "@showMoreVideos": {},
+    "showPlatformFeatures": "Platform özelliklerini göster",
+    "@showPlatformFeatures": {},
+    "sichuanYi": "Sichuan Yi",
+    "@sichuanYi": {},
+    "similarVideos": "Benzer videolar",
+    "@similarVideos": {},
+    "simplifiedChinese": "Simplified Chinese",
+    "@simplifiedChinese": {},
+    "sindhi": "Sindhi",
+    "@sindhi": {},
+    "sinhala": "Sinhala",
+    "@sinhala": {},
+    "slovak": "Slovak",
+    "@slovak": {},
+    "slovenian": "Slovenian",
+    "@slovenian": {},
+    "somali": "Somali",
+    "@somali": {},
+    "southAfricanSignLanguage": "South African Sign Language",
+    "@southAfricanSignLanguage": {},
+    "southernSotho": "Southern Sotho",
+    "@southernSotho": {},
+    "southNdebele": "South Ndebele",
+    "@southNdebele": {},
+    "spanishLatinAmerica": "Spanish (Latin America)",
+    "@spanishLatinAmerica": {},
+    "spanishSpain": "Spanish (Spain)",
+    "@spanishSpain": {},
+    "speed": "Hız",
+    "@speed": {},
+    "sports": "Spor",
+    "@sports": {},
+    "startAt": "Başla",
+    "@startAt": {},
+    "britishSignLanguage": "British Sign Language",
+    "@britishSignLanguage": {},
+    "burmese": "Burmese",
+    "@burmese": {},
+    "accountsDescription": "Platformunuza da bağlanabilirsiniz. Bağlı hesaplar, diğer cihazlar ve web ile senkronize olmanızı sağlayarak içeriğinize tutarlı erişim sağlar. Dahası, bir platforma bağlanabilir ve abonelik yönetimi ve yorum bırakma gibi diğer özelliklerden yararlanabilirsiniz.",
+    "@accountsDescription": {},
+    "addComment": "Yorum ekle...",
+    "@addComment": {},
+    "albanian": "Albanian",
+    "@albanian": {},
+    "americanSignLanguage": "American Sign Language",
+    "@americanSignLanguage": {},
+    "aragonese": "Aragonese",
+    "@aragonese": {},
+    "automaticallyPlayVideosDescription": "Bir video sayfasındayken, doğrudan videoyu oynatmaya başlayın.",
+    "@automaticallyPlayVideosDescription": {},
+    "belarusian": "Belarusian",
+    "@belarusian": {},
+    "bookmarkedPlatforms": "Yer imli platformlar",
+    "@bookmarkedPlatforms": {},
+    "brazilianSignLanguage": "Brazilian Sign Language",
+    "@brazilianSignLanguage": {},
+    "breaksServerRulesDescription": "Yukarıdakilere dahil olmayan ve hizmet şartlarını, davranış kurallarını veya sunucuda yürürlükte olan genel kuralları ihlal eden her şey.",
+    "@breaksServerRulesDescription": {},
+    "cancel": "İptal",
+    "@cancel": {},
+    "captionReportDescription": "Yukarıdakiler yalnızca başlıklarda görülebilir (lütfen hangileri olduğunu açıklayın).",
+    "@captionReportDescription": {},
+    "copyrightDescription": "Sunucunun uyması gereken bölgesel yasalara göre telif hakkınızı ihlal eder.",
+    "@copyrightDescription": {},
+    "deleteAllConfirmation": "Gerçekten tüm öğeleri silmek istiyor musunuz?",
+    "@deleteAllConfirmation": {},
+    "exitFullScreen": "Tam ekrandan çık",
+    "@exitFullScreen": {},
+    "favoriteAccountDescription": "Favori hesap, uygulamayı başlattığınızda varsayılan olarak açılan hesaptır.",
+    "@favoriteAccountDescription": {},
+    "giveMyOpinion": "Uygulama hakkında fikrimi bildiriyorum",
+    "@giveMyOpinion": {},
+    "goToThisPlatform": "Bu platforma gidin",
+    "@goToThisPlatform": {},
+    "federationInformationDescription": "Bu {entityname}, PeerTube ağı içindeki başka bir platformdan ({instanceName1}) federasyonlaştırılmıştır. İçeriği, federasyonlu platformlar arasında paylaşılır ve böylece merkeziyetsizlik ilkelerine saygı gösterilerek mevcut örnek {instanceName2} üzerinden erişilebilir hale gelir.",
+    "@federationInformationDescription": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            },
+            "instanceName1": {
+                "type": "String"
+            },
+            "instanceName2": {
+                "type": "String"
+            }
+        }
+    },
+    "infiniteScrollingDescription1": "Şeffaf ve saygılı bir kullanıcı deneyimi sunmaya inandığımız için uygulamamızda sonsuz kaydırma kullanmamayı tercih ettik. Sonsuz kaydırma, kullanıcıları amaçlanandan daha fazla içerik tüketmeye yönlendiren bir tasarım tekniği olan karanlık bir model olarak kabul edilir.",
+    "@infiniteScrollingDescription1": {},
+    "kinyarwanda": "Kinyarwanda",
+    "@kinyarwanda": {},
+    "loginToPlatformName": "{platformName}'e giriş yapın",
+    "@loginToPlatformName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "myInterests": "İlgi alanlarım",
+    "@myInterests": {},
+    "nauru": "Nauru",
+    "@nauru": {},
+    "navigateToAccount": "Hesaba git",
+    "@navigateToAccount": {},
+    "navigateToChannel": "Kanala git",
+    "@navigateToChannel": {},
+    "infiniteScrollingDescription2": "Net sayfalandırma, tarama deneyiminizin kontrolünü size verir ve içeriği kendi hızınızda keşfetmenize olanak tanır. Bu yaklaşım, dikkatli kullanımı teşvik eder ve zamanınızı daha iyi yönetmenize yardımcı olur.",
+    "@infiniteScrollingDescription2": {},
+    "kotava": "Kotava",
+    "@kotava": {},
+    "language": "Bu, çevirisini yaptığınız dilin adıdır. Örneğin, İngilizce için \"English\", Fransızca için \"Français\" vb.",
+    "@language": {},
+    "liveVideos": "Canlı Videolar",
+    "@liveVideos": {},
+    "localAccountDescription": "Varsayılan olarak, sizin için yalnızca telefonunuzda veri depolayan yerel bir hesap oluşturulur. Bu yerel hesap, içerik keşfetmenize olanak tanır ve görüntüleme geçmişi ve Daha Sonra İzle oynatma listesi gibi özelliklere erişmenizi sağlar.",
+    "@localAccountDescription": {},
+    "luxembourgish": "Luxembourgish",
+    "@luxembourgish": {},
+    "malagasy": "Malagasy",
+    "@malagasy": {},
+    "malaymacrolanguage": "Malay (macrolanguage)",
+    "@malaymacrolanguage": {},
+    "manageAccounts": "Hesapları yönet",
+    "@manageAccounts": {},
+    "mongolian": "Moğolca",
+    "@mongolian": {},
+    "mostViews": "En Çok Görüntüleme",
+    "@mostViews": {},
+    "nameZA": "Ad (Z-A)",
+    "@nameZA": {},
+    "ndonga": "Ndonga",
+    "@ndonga": {},
+    "nepalimacrolanguage": "Nepali (macrolanguage)",
+    "@nepalimacrolanguage": {},
+    "nextInPlaylist": "Sonraki: {element}",
+    "@nextInPlaylist": {
+        "placeholders": {
+            "element": {
+                "type": "String"
+            }
+        }
+    },
+    "norwegianNynorsk": "Norwegian Nynorsk",
+    "@norwegianNynorsk": {},
+    "onDate": "{date} açık",
+    "@onDate": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
+    "onlyHttpsUrls": "Yalnızca HTTPS URL'lerine izin verilir.",
+    "@onlyHttpsUrls": {},
+    "platformDeletionConfirmation": "{instanceName}'i platform listenizden kaldırmak istediğinizden emin misiniz? Tekrar erişmek için uygulama üzerinden manuel olarak aramanız gerekecektir.",
+    "@platformDeletionConfirmation": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "pleaseContactYourPlatformAdministrator": "Mevcut seçenekler hakkında daha fazla bilgi için lütfen platform yöneticinizle iletişime geçin.",
+    "@pleaseContactYourPlatformAdministrator": {},
+    "privacyBreachOrDoxxingDescription": "Birini izlemek, tanımlamak, iletişim kurmak veya taklit etmek için kullanılabilecek kişisel bilgiler içerir (ör. ad, adres, telefon numarası, e-posta veya kredi kartı bilgileri).",
+    "@privacyBreachOrDoxxingDescription": {},
+    "redirectionPlatform": "{platformName} platform sayfasına erişecek ve Keşfet'ten çıkacaksınız.",
+    "@redirectionPlatform": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "removeInstanceDialog": "Platform listenizden {instanceName} öğesini kaldırmak istediğinizden emin misiniz? Geçmişinizde görünmeye devam edecektir.",
+    "@removeInstanceDialog": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "searchForAnotherPlatform": "Başka bir platform arayın",
+    "@searchForAnotherPlatform": {},
+    "selectContentLanguages": "İçerik dillerini seçin",
+    "@selectContentLanguages": {},
+    "sentryIsNotActivatedPleaseTryAgainLater": "Sentry aktif değil. Lütfen daha sonra tekrar deneyin.",
+    "@sentryIsNotActivatedPleaseTryAgainLater": {},
+    "sepiaPointing": "Peertube'un maskotu, Sepia, işaret ediyor",
+    "@sepiaPointing": {},
+    "setYourPreferences": "Zevklerinize uygun içeriği görüntülemek için tercihlerinizi ayarlayın!",
+    "@setYourPreferences": {},
+    "spamAdOrFalseNews": "Spam, reklam veya yanlış haberler",
+    "@spamAdOrFalseNews": {},
+    "spamAdOrFalseNewsDescription": "Pazarlama, spam, kasıtlı olarak aldatıcı haberler veya başka şekilde yanıltıcı küçük resim/metin/etiketler içerir. Sahtekarlıkları bildirmek için lütfen saygın kaynaklar sağlayın.",
+    "@spamAdOrFalseNewsDescription": {},
+    "startsAt": "{duration}'da başlıyor",
+    "@startsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "startsAtAndStopsAt": "{startDuration}'da başlar ve {stopTime}'da durur",
+    "@startsAtAndStopsAt": {
+        "placeholders": {
+            "startDuration": {
+                "type": "String"
+            },
+            "stopTime": {
+                "type": "String"
+            }
+        }
+    },
+    "stopAt": "Durdur",
+    "@stopAt": {},
+    "stopsAt": "{duration}'da durur",
+    "@stopsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "submit": "Gönder",
+    "@submit": {},
+    "subscribe": "Abone",
+    "@subscribe": {},
+    "subtitlesCc": "Altyazılar/CC",
+    "@subtitlesCc": {},
+    "sundanese": "Sundanese",
+    "@sundanese": {},
+    "success": "Başarılı",
+    "@success": {},
+    "support": "Destek",
+    "@support": {},
+    "swahilimacrolanguage": "Swahili (macrolanguage)",
+    "@swahilimacrolanguage": {},
+    "swati": "Swati",
+    "@swati": {},
+    "swedish": "Swedish",
+    "@swedish": {},
+    "swedishSignLanguage": "Swedish Sign Language",
+    "@swedishSignLanguage": {},
+    "systemTheme": "Sistem",
+    "@systemTheme": {},
+    "tagalog": "Tagalog",
+    "@tagalog": {},
+    "tags": "Etiketler",
+    "@tags": {},
+    "tahitian": "Tahitian",
+    "@tahitian": {},
+    "tajik": "Tajik",
+    "@tajik": {},
+    "tamil": "Tamil",
+    "@tamil": {},
+    "tatar": "Tatar",
+    "@tatar": {},
+    "thai": "Thai",
+    "@thai": {},
+    "thankYouForYourReport": "Raporunuz için teşekkür ederiz!",
+    "@thankYouForYourReport": {},
+    "theme": "Tema",
+    "@theme": {},
+    "thisChannelDoesNotHavePlaylists": "Bu kanalda çalma listesi yoktur.",
+    "@thisChannelDoesNotHavePlaylists": {},
+    "thisCommentHasBeenDeleted": "Bu yorum silinmiştir",
+    "@thisCommentHasBeenDeleted": {},
+    "thisUrlDoesNotWork": "Bu URL çalışmıyor : {error}",
+    "@thisUrlDoesNotWork": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "tibetan": "Tibetan",
+    "@tibetan": {},
+    "tokiPona": "Toki Pona",
+    "@tokiPona": {},
+    "tongaTongaIslands": "Tonga (Tonga Islands)",
+    "@tongaTongaIslands": {},
+    "totalChannels": "{channelscount} kanallar",
+    "@totalChannels": {
+        "placeholders": {
+            "channelscount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalComments": "{commentsCount} Yorumlar",
+    "@totalComments": {
+        "placeholders": {
+            "commentsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalFollowers": "{followerscount} takipçiler",
+    "@totalFollowers": {
+        "placeholders": {
+            "followerscount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalPlaylists": "{count} çalma listeleri",
+    "@totalPlaylists": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "totalReplies": "{count} yanıtlar",
+    "@totalReplies": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "totalUsers": "{usersCount} kullanıcılar",
+    "@totalUsers": {
+        "placeholders": {
+            "usersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalVideosDisplayed": "{totalVideos} video görüntülendi",
+    "@totalVideosDisplayed": {
+        "placeholders": {
+            "totalVideos": {
+                "type": "String"
+            }
+        }
+    },
+    "totalViewers": "{viewers} görüntülenmeler",
+    "@totalViewers": {
+        "placeholders": {
+            "viewers": {
+                "type": "String"
+            }
+        }
+    },
+    "totalViews": "{viewsCount} görüntülenme",
+    "@totalViews": {
+        "placeholders": {
+            "viewsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "traditionalChinese": "Traditional Chinese",
+    "@traditionalChinese": {},
+    "travels": "Seyahatler",
+    "@travels": {},
+    "trending": "Popüler",
+    "@trending": {},
+    "tsonga": "Tsonga",
+    "@tsonga": {},
+    "tswana": "Tswana",
+    "@tswana": {},
+    "turkish": "TÜRKÇE",
+    "@turkish": {},
+    "turkmen": "Türkmence",
+    "@turkmen": {},
+    "twi": "Twi",
+    "@twi": {},
+    "uighur": "Uygurca",
+    "@uighur": {},
+    "ukrainian": "Ukrainian",
+    "@ukrainian": {},
+    "unbookmarkedPlatforms": "Yer işareti olmayan platformlar",
+    "@unbookmarkedPlatforms": {},
+    "unknownLanguage": "Bilinmeyen dil",
+    "@unknownLanguage": {},
+    "unlisted": "Listelenmemiş",
+    "@unlisted": {},
+    "unsubscribe": "Abonelikten çık",
+    "@unsubscribe": {},
+    "updatePlaylist": "Çalma listesini güncelle",
+    "@updatePlaylist": {},
+    "urdu": "Urduca",
+    "@urdu": {},
+    "username": "Kullanıcı adı",
+    "@username": {},
+    "uzbek": "Özbekçe",
+    "@uzbek": {},
+    "valencian": "Valencian",
+    "@valencian": {},
+    "vehicles": "Araçlar",
+    "@vehicles": {},
+    "venda": "Venda",
+    "@venda": {},
+    "version": "Sürüm",
+    "@version": {},
+    "videoAddedInPlaylist": "{displayname}'e video eklendi",
+    "@videoAddedInPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "videoChannel": "Video kanalı",
+    "@videoChannel": {},
+    "videoChannelBanner": "Video kanal afişi",
+    "@videoChannelBanner": {},
+    "videochannelFollowersCount": "{followersCount} takipçiler",
+    "@videochannelFollowersCount": {
+        "placeholders": {
+            "followersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "videoChannelManagedBy": "Video kanalı tarafından yönetiliyor",
+    "@videoChannelManagedBy": {},
+    "videoFilters": "Video Filtreleri",
+    "@videoFilters": {},
+    "videoItem": "Video öğesi",
+    "@videoItem": {},
+    "videoList": "Video listesi",
+    "@videoList": {},
+    "videos": "Videolar",
+    "@videos": {},
+    "videoSettings": "Video ayarları",
+    "@videoSettings": {},
+    "vietnamese": "Vietnamese",
+    "@vietnamese": {},
+    "views": "görüntülemeler",
+    "@views": {},
+    "violentOrRepulsive": "Şiddet içeren veya itici",
+    "@violentOrRepulsive": {},
+    "violentOrRepulsiveDescription": "Saldırgan, şiddet içeren veya hakaret veya ikonografi içerir.",
+    "@violentOrRepulsiveDescription": {},
+    "vodVideos": "VOD videoları",
+    "@vodVideos": {},
+    "walloon": "Walloon",
+    "@walloon": {},
+    "watchLater": "Daha sonra izle",
+    "@watchLater": {},
+    "watchThisVideo": "Bu videoyu izle",
+    "@watchThisVideo": {},
+    "weeksAgo": "{number} hafta önce",
+    "@weeksAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "welcomeOnPeertube": "PeerTube'a hoş geldiniz!",
+    "@welcomeOnPeertube": {},
+    "welsh": "Welsh",
+    "@welsh": {},
+    "westernFrisian": "Western Frisian",
+    "@westernFrisian": {},
+    "wolof": "Wolof",
+    "@wolof": {},
+    "wordSeparator": " ",
+    "@wordSeparator": {},
+    "worstMatch": "Uyumsuz",
+    "@worstMatch": {},
+    "xhosa": "Xhosa",
+    "@xhosa": {},
+    "yearsAgo": "{number} yıl önce",
+    "@yearsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "yiddish": "Yiddish",
+    "@yiddish": {},
+    "yoruba": "Yoruba",
+    "@yoruba": {},
+    "youAreAboutToDeleteThisAccount": "Bu hesabı silmek üzeresiniz. Bu, bu hesap için oturumu sonlandıracaktır.",
+    "@youAreAboutToDeleteThisAccount": {},
+    "youAreAboutToLogOut": "Çıkış yapmak üzeresiniz. Bu, bu hesap için oturumu sonlandıracaktır.",
+    "@youAreAboutToLogOut": {},
+    "youAreCurrentlyOnThePlatform": "Şu anda platformdasınız:",
+    "@youAreCurrentlyOnThePlatform": {},
+    "yourOtherAccounts": "Diğer hesaplarınız",
+    "@yourOtherAccounts": {},
+    "yourReportWillBeSentToModeratorsOfCurrenthost": "Raporunuz {currenthost} moderatörlerine gönderilecektir.",
+    "@yourReportWillBeSentToModeratorsOfCurrenthost": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            }
+        }
+    },
+    "yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": "Raporunuz {currenthost} moderatörlerine gönderilecek ve videonun kaynağına ({otherHost}) da iletilecektir.",
+    "@yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            },
+            "otherHost": {
+                "type": "String"
+            }
+        }
+    },
+    "zhuang": "Zhuang",
+    "@zhuang": {},
+    "zulu": "Zulu",
+    "@zulu": {},
+    "switchToPlatformInstanceName": "{platformName} platformuna geçin",
+    "@switchToPlatformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "telugu": "Telugu",
+    "@telugu": {},
+    "themeMode": "Temanızı seçin",
+    "@themeMode": {},
+    "totalVideos": "{total} videolar",
+    "@totalVideos": {
+        "placeholders": {
+            "total": {
+                "type": "String"
+            }
+        }
+    },
+    "unableToConnect": "Bağlanılamıyor",
+    "@unableToConnect": {},
+    "unauthorizedAction": "İzinsiz eylem",
+    "@unauthorizedAction": {},
+    "unknownVersion": "Bilinmeyen versiyon",
+    "@unknownVersion": {},
+    "unpin": "Sabitlemeyi kaldır",
+    "@unpin": {},
+    "updateMyInterests": "İlgi alanlarımı güncelle",
+    "@updateMyInterests": {},
+    "versionTooOld": "Bu platformun sürümü çok eski.",
+    "@versionTooOld": {},
+    "videoRemovedFromPlaylist": "Video {displayname} adresinden kaldırıldı",
+    "@videoRemovedFromPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "tigrinya": "Tigrinya",
+    "@tigrinya": {},
+    "toInstanceName": "{instanceName}'e",
+    "@toInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "switchToThisAccount": "Bu hesaba geç",
+    "@switchToThisAccount": {},
+    "thumbnails": "Küçük Resimler",
+    "@thumbnails": {},
+    "thumbnailsReportDescription": "Yukarıdakiler yalnızca küçük resimlerde görülebilir.",
+    "@thumbnailsReportDescription": {},
+    "accountFederatedFromThisPlatform": "Bu platformdan federasyon yoluyla bağlanan hesap:",
+    "@accountFederatedFromThisPlatform": {},
+    "advancedSettings": "Gelişmiş Ayarlar",
+    "@advancedSettings": {},
+    "cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": "Bir kanala atanmayan bir çalma listesi \"kamuoyunu\" veya \"listelemeden\" koyamaz.",
+    "@cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": {},
+    "emailIsAwaitingEmailVerification": "{email} e-posta doğrulamasını bekliyor",
+    "@emailIsAwaitingEmailVerification": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToUpdateAutoPlayVideoSetting": "Otomatik oynatma video ayarını güncellemedi",
+    "@failedToUpdateAutoPlayVideoSetting": {},
+    "autoPlayVideoSettingUpdated": "Otomatik oynat video ayarı güncellendi",
+    "@autoPlayVideoSettingUpdated": {},
+    "avatarUploadedSuccessfully": "Avatar başarılı bir şekilde yüklendi!",
+    "@avatarUploadedSuccessfully": {},
+    "currentPassword": "Mevcut şifre",
+    "@currentPassword": {},
+    "anEmailHasBeenSent": "Şifrenizi sıfırlamak için talimatlar içeren {email} e-posta gönderildi.",
+    "@anEmailHasBeenSent": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "changeEmail": "E-posta değiştir",
+    "@changeEmail": {},
+    "changePassword": "Şifre değiştir",
+    "@changePassword": {},
+    "chooseFromGallery": "Galeri arasından seçim yapın",
+    "@chooseFromGallery": {},
+    "enterYourCurrentPassword": "Geçerli şifrenizi girin",
+    "@enterYourCurrentPassword": {},
+    "enterYourDisplayName": "Görünecek adınızı girin",
+    "@enterYourDisplayName": {},
+    "enterYourNewEmail": "Yeni e-posta adresinizi girin",
+    "@enterYourNewEmail": {},
+    "enterYourNewPassword": "Yeni şifrenizi girin",
+    "@enterYourNewPassword": {},
+    "failedToCaptureImage": "Görüntü yakalama başarısız oldu: {error}",
+    "@failedToCaptureImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "confirmNewPassword": "Yeni şifreyi onaylayın",
+    "@confirmNewPassword": {},
+    "connectionSettings": "Bağlantı ayarları",
+    "@connectionSettings": {},
+    "contentSettings": "İçerik ayarları",
+    "@contentSettings": {},
+    "emailUpdatedSuccessfully": "E-posta başarılı bir şekilde güncellendi: Yeni e-postanızı doğrulamak için lütfen e-postalarınızı kontrol edin.",
+    "@emailUpdatedSuccessfully": {},
+    "enterADescriptionAboutYourself": "Kendiniz hakkında bir açıklama girin",
+    "@enterADescriptionAboutYourself": {},
+    "failedToPickImage": "Görüntü seçilemedi: {error}",
+    "@failedToPickImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    }
+}

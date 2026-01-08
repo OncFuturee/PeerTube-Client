@@ -1,0 +1,12 @@
+Fonctionnalités
+- Possibilité de télécharger des vidéos
+- Amélioration du lecteur :
+    - Lecteur audio uniquement pour les fichiers audio téléchargés
+    - Geste pour modifier le volume
+    - Geste pour modifier la luminosité
+    - Plein écran automatique lors de la rotation de l'écran
+
+Corrections
+- Accessibilité : meilleur affichage lorsque la taille d'affichage du smartphone (paramètres système) est réglée sur grande
+- Affichage d'un message lorsque la connexion à deux facteurs échoue
+- Meilleure gestion du mode hors ligne

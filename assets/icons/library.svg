@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"
+   xmlns:penpot="https://penpot.app/xmlns">
+   <defs>
+      <clipPath id="a" class="frame-clip frame-clip-def">
+         <rect x="-287" y="949" width="22" height="22" rx="0" ry="0" />
+      </clipPath>
+   </defs>
+   <g transform="matrix(1.4545 0 0 1.4545 417.45 -1380.4)">
+      <penpot:shape penpot:center-x="-276" penpot:center-y="960" penpot:hide-fill-on-export="false"
+         penpot:hide-in-viewer="true" penpot:name="Board" penpot:proportion="1"
+         penpot:proportion-lock="true" penpot:rotation="0"
+         penpot:transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)"
+         penpot:transform-inverse="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)"
+         penpot:type="frame">
+         <penpot:export penpot:scale="1" penpot:suffix="" penpot:type="svg" />
+      </penpot:shape>
+      <g clip-path="url(#a)" fill="none">
+         <g class="fills">
+            <rect class="frame-background" x="-287" y="949" width="22" height="22" rx="0" ry="0" />
+         </g>
+         <g class="frame-children">
+            <penpot:shape penpot:center-x="-276" penpot:center-y="954.5004166666666"
+               penpot:constraints-h="scale" penpot:constraints-v="scale" penpot:hidden="false"
+               penpot:name="Path" penpot:proportion="1" penpot:proportion-lock="false"
+               penpot:rotation="0"
+               penpot:transform="matrix(1.000000, 0.000000, 0.000000, 0.916667, 0.000000, -0.000382)"
+               penpot:transform-inverse="matrix(1.000000, -0.000000, 0.000000, 1.090909, -0.000000, 0.000417)"
+               penpot:type="path">
+               <penpot:strokes>
+                  <penpot:stroke penpot:stroke-alignment="center" penpot:stroke-color="#f4f4f5"
+                     penpot:stroke-opacity="1" penpot:stroke-style="solid" penpot:stroke-width="1" />
+                  <penpot:stroke penpot:stroke-alignment="center" penpot:stroke-cap-end="round"
+                     penpot:stroke-cap-start="round" penpot:stroke-color="#f4f4f5"
+                     penpot:stroke-opacity="1" penpot:stroke-style="solid" penpot:stroke-width="2" />
+               </penpot:strokes>
+            </penpot:shape>
+            <g class="fills">
+               <path d="m-282.88 954.5h13.75" />
+            </g>
+            <g class="strokes">
+               <g class="stroke-shape">
+                  <path d="m-282.88 954.5h13.75" fill="none" stroke="#f4f4f5" stroke-linecap="round"
+                     stroke-width="2" />
+               </g>
+               <g class="stroke-shape">
+                  <path d="m-282.88 954.5h13.75" fill="none" stroke="#f4f4f5" />
+               </g>
+            </g>
+            <penpot:shape penpot:center-x="-276" penpot:center-y="950.8337500000001"
+               penpot:constraints-h="scale" penpot:constraints-v="scale" penpot:hidden="false"
+               penpot:name="Path" penpot:proportion="1" penpot:proportion-lock="false"
+               penpot:rotation="0"
+               penpot:transform="matrix(1.000000, 0.000000, 0.000000, 0.916667, 0.000000, -0.000382)"
+               penpot:transform-inverse="matrix(1.000000, -0.000000, 0.000000, 1.090909, -0.000000, 0.000417)"
+               penpot:type="path">
+               <penpot:strokes>
+                  <penpot:stroke penpot:stroke-alignment="center" penpot:stroke-color="#f4f4f5"
+                     penpot:stroke-opacity="1" penpot:stroke-style="solid" penpot:stroke-width="1" />
+                  <penpot:stroke penpot:stroke-alignment="center" penpot:stroke-cap-end="round"
+                     penpot:stroke-cap-start="round" penpot:stroke-color="#f4f4f5"
+                     penpot:stroke-opacity="1" penpot:stroke-style="solid" penpot:stroke-width="2" />
+               </penpot:strokes>
+            </penpot:shape>
+            <g class="fills">
+               <path d="m-281.04 950.83h10.084" />
+            </g>
+            <g class="strokes">
+               <g class="stroke-shape">
+                  <path d="m-281.04 950.83h10.084" fill="none" stroke="#f4f4f5"
+                     stroke-linecap="round" stroke-width="2" />
+               </g>
+               <g class="stroke-shape">
+                  <path d="m-281.04 950.83h10.084" fill="none" stroke="#f4f4f5" />
+               </g>
+            </g>
+            <penpot:shape penpot:center-x="-276" penpot:center-y="963.2083333333333"
+               penpot:constraints-h="scale" penpot:constraints-v="scale" penpot:hidden="false"
+               penpot:name="Rectangle" penpot:proportion="1.5833333333333357"
+               penpot:proportion-lock="false" penpot:rotation="0"
+               penpot:transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)"
+               penpot:transform-inverse="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)"
+               penpot:type="rect">
+               <penpot:strokes>
+                  <penpot:stroke penpot:stroke-alignment="center" penpot:stroke-color="#f4f4f5"
+                     penpot:stroke-opacity="1" penpot:stroke-style="solid" penpot:stroke-width="1" />
+                  <penpot:stroke penpot:stroke-alignment="center" penpot:stroke-color="#f4f4f5"
+                     penpot:stroke-opacity="1" penpot:stroke-style="solid" penpot:stroke-width="2" />
+               </penpot:strokes>
+               <penpot:layout-item penpot:layout-item-v-sizing="fix" />
+            </penpot:shape>
+            <g class="fills">
+               <rect x="-283.79" y="958.17" width="15.583" height="10.083" rx="2" ry="2" />
+            </g>
+            <g class="strokes">
+               <g class="stroke-shape">
+                  <rect x="-283.79" y="958.17" width="15.583" height="10.083" rx="2" ry="2"
+                     fill="none" stroke="#f4f4f5" stroke-width="2" />
+               </g>
+               <g class="stroke-shape">
+                  <rect x="-283.79" y="958.17" width="15.583" height="10.083" rx="2" ry="2"
+                     fill="none" stroke="#f4f4f5" />
+               </g>
+            </g>
+            <penpot:shape penpot:center-x="-276.0833333333335" penpot:center-y="963.1319444444443"
+               penpot:constraints-h="scale" penpot:constraints-v="scale" penpot:name="Path"
+               penpot:proportion="0.8571428571428571" penpot:proportion-lock="true"
+               penpot:rotation="0"
+               penpot:transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)"
+               penpot:transform-inverse="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)"
+               penpot:type="path">
+               <penpot:fills>
+                  <penpot:fill penpot:fill-color="#f4f4f5" penpot:fill-opacity="1" />
+               </penpot:fills>
+            </penpot:shape>
+            <g class="fills">
+               <path d="m-278.38 960.46v5.348l4.583-2.674z" fill="#f4f4f5" />
+            </g>
+         </g>
+      </g>
+   </g>
+</svg>

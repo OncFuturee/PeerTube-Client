@@ -1,0 +1,33 @@
+<svg width="24" xmlns="http://www.w3.org/2000/svg" height="24"
+    id="screenshot-a0bd4302-77a3-80a8-8004-37b99e2b07e8" viewBox="0 0 24 24"
+    xmlns:xlink="http://www.w3.org/1999/xlink" fill="none" version="1.1">
+    <g id="shape-a0bd4302-77a3-80a8-8004-37b99e2b07e8" width="24"
+        class="feather feather-fast-forward" height="24" rx="0" ry="0" style="fill: rgb(0, 0, 0);">
+        <g id="shape-a0bd4302-77a3-80a8-8004-37b99e2b07ea">
+            <g class="fills" id="fills-a0bd4302-77a3-80a8-8004-37b99e2b07ea">
+                <path d="M13.000,19.000L22.000,12.000L13.000,5.000L13.000,19.000ZZ" fill="none"
+                    stroke-linecap="round" stroke-linejoin="round" style="fill: none;" />
+            </g>
+            <g fill="none" stroke-linecap="round" stroke-linejoin="round"
+                id="strokes-a0bd4302-77a3-80a8-8004-37b99e2b07ea" class="strokes">
+                <g class="stroke-shape">
+                    <path d="M13.000,19.000L22.000,12.000L13.000,5.000L13.000,19.000ZZ"
+                        style="fill: none; stroke-width: 2; stroke: #f4f4f5; stroke-opacity: 1;" />
+                </g>
+            </g>
+        </g>
+        <g id="shape-a0bd4302-77a3-80a8-8004-37b99e2b07eb">
+            <g class="fills" id="fills-a0bd4302-77a3-80a8-8004-37b99e2b07eb">
+                <path d="M2.000,19.000L11.000,12.000L2.000,5.000L2.000,19.000ZZ" fill="none"
+                    stroke-linecap="round" stroke-linejoin="round" style="fill: none;" />
+            </g>
+            <g fill="none" stroke-linecap="round" stroke-linejoin="round"
+                id="strokes-a0bd4302-77a3-80a8-8004-37b99e2b07eb" class="strokes">
+                <g class="stroke-shape">
+                    <path d="M2.000,19.000L11.000,12.000L2.000,5.000L2.000,19.000ZZ"
+                        style="fill: none; stroke-width: 2; stroke: #f4f4f5; stroke-opacity: 1;" />
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,15 @@
+- Fonctionnalité de connexion
+- Authentification à deux facteurs (2FA)
+- Abonnements
+- Commentaires :
+  * Affichage
+  * Ajouter et répondre aux commentaires
+- Bulles de notification
+- Gestion des listes de lecture :
+  * créer, éditer, supprimer, afficher
+  * Prise en charge de la lecture
+- Historique des visionnages de l'utilisateur⋅rice
+- Système d'évaluation des vidéos
+- Signaler une vidéo, un commentaire, un compte
+- Gestion du compte et paramètres de l'utilisateur⋅rice
+- Deep links

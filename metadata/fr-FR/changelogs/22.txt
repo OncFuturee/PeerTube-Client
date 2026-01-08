@@ -1,0 +1,3 @@
+- Correction de divers problèmes liés à l'interface utilisateur et à l'expérience utilisateur.
+- Correction du chargement des sous-titre qui bloquaient l'écran du lecteur vidéo.
+- Correction des problèmes de déconnexion.

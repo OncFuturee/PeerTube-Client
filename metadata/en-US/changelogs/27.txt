@@ -1,0 +1,10 @@
+Features
+- Section for creators
+  - Manage videos
+    - Publish a video file
+    - Publish a recorded video
+    - Update a video
+  - Manage channels
+    - Create, modify, and delete channels
+Fixes
+- Infinite loading issue on video screen

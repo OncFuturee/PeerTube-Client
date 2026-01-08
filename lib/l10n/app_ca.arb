@@ -1,0 +1,2167 @@
+{
+    "about": "Quant a",
+    "@about": {},
+    "aboutInstanceName": "Sobre {instanceName}",
+    "@aboutInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "aboutPeertube": "Sobre PeerTube",
+    "@aboutPeertube": {},
+    "accessAccountSettings": "Accediu a la configuració del compte",
+    "@accessAccountSettings": {},
+    "accountManagement": "Gestió del compte",
+    "@accountManagement": {},
+    "activeAccount": "Compte actiu",
+    "@activeAccount": {},
+    "activePlatform": "Plataforma activa",
+    "@activePlatform": {},
+    "abkhazian": "Abkhàs",
+    "@abkhazian": {},
+    "activism": "Activisme",
+    "@activism": {},
+    "addAnotherPlatform": "Afegir una altra plataforma",
+    "@addAnotherPlatform": {},
+    "addAPlatform": "Afegir una plataforma",
+    "@addAPlatform": {},
+    "addAPlatformWithItsUrl": "Afegir una plataforma amb la seva URL",
+    "@addAPlatformWithItsUrl": {},
+    "afrikaans": "Afrikaans",
+    "@afrikaans": {},
+    "afar": "Àfar",
+    "@afar": {},
+    "akan": "Àkan",
+    "@akan": {},
+    "albanian": "Albanès",
+    "@albanian": {},
+    "americanSignLanguage": "Llengua de signes nord-americana",
+    "@americanSignLanguage": {},
+    "amharic": "Amhàric",
+    "@amharic": {},
+    "animals": "Animals",
+    "@animals": {},
+    "apply": "Aplicar",
+    "@apply": {},
+    "arabic": "Àrab",
+    "@arabic": {},
+    "aragonese": "Aragonès",
+    "@aragonese": {},
+    "armenian": "Armeni",
+    "@armenian": {},
+    "art": "Art",
+    "@art": {},
+    "austrianSignLanguage": "Llengua de signes austríaca",
+    "@austrianSignLanguage": {},
+    "avaric": "Àvar",
+    "@avaric": {},
+    "aymara": "Aimara",
+    "@aymara": {},
+    "azerbaijani": "Àzeri",
+    "@azerbaijani": {},
+    "back": "Enrere",
+    "@back": {},
+    "bambara": "Bambara",
+    "@bambara": {},
+    "bashkir": "Baixkir",
+    "@bashkir": {},
+    "basque": "Èuscar",
+    "@basque": {},
+    "belarusian": "Bielorús",
+    "@belarusian": {},
+    "bengali": "Bengalí",
+    "@bengali": {},
+    "bislama": "Bislama",
+    "@bislama": {},
+    "bookmarkedPlatforms": "Plataformes marcades",
+    "@bookmarkedPlatforms": {},
+    "bosnian": "Bosnià",
+    "@bosnian": {},
+    "bestMatch": "Millor coincidència",
+    "@bestMatch": {},
+    "brazilianSignLanguage": "Llengua de signes brasilera",
+    "@brazilianSignLanguage": {},
+    "breaksServerRules": "Trenca les regles del servidor",
+    "@breaksServerRules": {},
+    "breaksServerRulesDescription": "Qualsevol cosa no inclosa a l'anterior que infringeixi els termes del servei, el codi de conducta o les normes generals vigents al servidor.",
+    "@breaksServerRulesDescription": {},
+    "breton": "Bretó",
+    "@breton": {},
+    "britishSignLanguage": "Llengua de signes britànica",
+    "@britishSignLanguage": {},
+    "bulgarian": "Búlgar",
+    "@bulgarian": {},
+    "burmese": "Birmà",
+    "@burmese": {},
+    "cancel": "Cancel·lar",
+    "@cancel": {},
+    "captionReportDescription": "L'anterior només es pot veure en subtítols (descriu quins).",
+    "@captionReportDescription": {},
+    "captions": "Subtítols",
+    "@captions": {},
+    "catalan": "Català",
+    "@catalan": {},
+    "categories": "Categories",
+    "@categories": {},
+    "chamorro": "Chamorro",
+    "@chamorro": {},
+    "channelName": "Nom del canal",
+    "@channelName": {},
+    "channels": "Canals",
+    "@channels": {},
+    "chechen": "Txetxè",
+    "@chechen": {},
+    "chinese": "Xinès",
+    "@chinese": {},
+    "chineseSignLanguage": "Llengua de signes xinesa",
+    "@chineseSignLanguage": {},
+    "chuvash": "Txuvaix",
+    "@chuvash": {},
+    "closeVideo": "Tancar vídeo",
+    "@closeVideo": {},
+    "comedy": "Comèdia",
+    "@comedy": {},
+    "comments": "Comentaris",
+    "@comments": {},
+    "confirm": "Confirmar",
+    "@confirm": {},
+    "connect": "Connectar",
+    "@connect": {},
+    "copyright": "Copyright",
+    "@copyright": {},
+    "cornish": "Còrnic",
+    "@cornish": {},
+    "corsican": "Cors",
+    "@corsican": {},
+    "cree": "Cree",
+    "@cree": {},
+    "croatian": "Croat",
+    "@croatian": {},
+    "czech": "Txec",
+    "@czech": {},
+    "czechSignLanguage": "Llengua de signes txeca",
+    "@czechSignLanguage": {},
+    "danish": "Danès",
+    "@danish": {},
+    "danishSignLanguage": "Llengua de signes danesa",
+    "@danishSignLanguage": {},
+    "darkTheme": "Fosc",
+    "@darkTheme": {},
+    "daysAgo": "fa {number} dies",
+    "@daysAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "defineMyInterests": "Definir els meus interessos",
+    "@defineMyInterests": {},
+    "delete": "Suprimir",
+    "@delete": {},
+    "deleteAll": "Suprimir tot?",
+    "@deleteAll": {},
+    "deleteAllConfirmation": "Realment voleu suprimir tots els elements?",
+    "@deleteAllConfirmation": {},
+    "deleteElement": "Suprimir {elementName}?",
+    "@deleteElement": {
+        "placeholders": {
+            "elementName": {
+                "type": "String"
+            }
+        }
+    },
+    "descriptionIsRequired": "La descripció és necessària",
+    "@descriptionIsRequired": {},
+    "deselectAll": "Desseleccionar tot",
+    "@deselectAll": {},
+    "dhivehi": "Divehi",
+    "@dhivehi": {},
+    "discoverContent": "Descobrir contingut",
+    "@discoverContent": {},
+    "display": "Mostra",
+    "@display": {},
+    "displayOnly": "Sols mostrar:",
+    "@displayOnly": {},
+    "duration": "Durada",
+    "@duration": {},
+    "dutch": "Neerlandès",
+    "@dutch": {},
+    "dzongkha": "Dzongkha",
+    "@dzongkha": {},
+    "edit": "Editar",
+    "@edit": {},
+    "education": "Educació",
+    "@education": {},
+    "email": "Adreça electrònica",
+    "@email": {},
+    "enableClosedCaptions": "Activar els subtítols",
+    "@enableClosedCaptions": {},
+    "english": "Anglès",
+    "@english": {},
+    "enterAUrl": "Introduïu un host o un URL (p. ex. peertube.exemple.cat o https://peertube.exemple.cat)",
+    "@enterAUrl": {},
+    "enterFullScreen": "Entra a pantalla completa",
+    "@enterFullScreen": {},
+    "entertainment": "Entreteniment",
+    "@entertainment": {},
+    "esperanto": "Esperanto",
+    "@esperanto": {},
+    "estonian": "Estonià",
+    "@estonian": {},
+    "ewe": "Ewe",
+    "@ewe": {},
+    "exitFullScreen": "Sortir de pantalla completa",
+    "@exitFullScreen": {},
+    "explore": "Explorar",
+    "@explore": {},
+    "explorePeertube": "Explorar PeerTube",
+    "@explorePeertube": {},
+    "faroese": "Feroès",
+    "@faroese": {},
+    "featuresFoundOnThisPlatform": "Funcionalitats trobades en aquesta plataforma",
+    "@featuresFoundOnThisPlatform": {},
+    "federationInformationTitle": "Informació de la Federació",
+    "@federationInformationTitle": {},
+    "fewestLikes": "Amb menys «m'agrada»",
+    "@fewestLikes": {},
+    "fewestViews": "Amb menys visualitzacions",
+    "@fewestViews": {},
+    "fieldRequired": "Aquest camp és obligatori",
+    "@fieldRequired": {},
+    "fijian": "Fijià",
+    "@fijian": {},
+    "films": "Pel·lícules",
+    "@films": {},
+    "food": "Aliments",
+    "@food": {},
+    "forgotMyPassword": "He oblidat la contrasenya",
+    "@forgotMyPassword": {},
+    "french": "Francès",
+    "@french": {},
+    "filterByMyInterests": "Filtrar per «els meus interessos»",
+    "@filterByMyInterests": {},
+    "finnish": "Finès",
+    "@finnish": {},
+    "finnishSignLanguage": "Llengua de signes finesa",
+    "@finnishSignLanguage": {},
+    "frenchSignLanguage": "Llengua de signes francesa",
+    "@frenchSignLanguage": {},
+    "fulah": "Ful",
+    "@fulah": {},
+    "galician": "Gallec",
+    "@galician": {},
+    "gaming": "Videojocs",
+    "@gaming": {},
+    "ganda": "Ganda",
+    "@ganda": {},
+    "georgian": "Georgià",
+    "@georgian": {},
+    "german": "Alemany",
+    "@german": {},
+    "germanSignLanguage": "Llengua de signes alemanya",
+    "@germanSignLanguage": {},
+    "giveMyOpinion": "Dono la meva opinió sobre l'aplicació",
+    "@giveMyOpinion": {},
+    "goToThisPlatform": "Anar a aquesta plataforma",
+    "@goToThisPlatform": {},
+    "greek": "Grec",
+    "@greek": {},
+    "guadeloupeanCreoleFrench": "Francès crioll de Guadalupe",
+    "@guadeloupeanCreoleFrench": {},
+    "guarani": "Guaraní",
+    "@guarani": {},
+    "gujarati": "Gujarati",
+    "@gujarati": {},
+    "haitian": "Haitià",
+    "@haitian": {},
+    "hatefulOrAbusive": "Odiós o abusiu",
+    "@hatefulOrAbusive": {},
+    "hebrew": "Hebreu",
+    "@hebrew": {},
+    "herero": "Herero",
+    "@herero": {},
+    "hide": "Amagar",
+    "@hide": {},
+    "hindi": "Hindi",
+    "@hindi": {},
+    "hiriMotu": "Hiri Motu",
+    "@hiriMotu": {},
+    "history": "Historial",
+    "@history": {},
+    "hoursAgo": "fa {number} hores",
+    "@hoursAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "howTo": "Instruccions d'ús",
+    "@howTo": {},
+    "hungarian": "Hongarès",
+    "@hungarian": {},
+    "icelandic": "Islandès",
+    "@icelandic": {},
+    "igbo": "Igbo",
+    "@igbo": {},
+    "iKnowWhereToGo": "Sé on anar",
+    "@iKnowWhereToGo": {},
+    "indonesian": "Indonesi",
+    "@indonesian": {},
+    "infiniteScrollingDescription2": "Hem substituït aquest \"patró fosc\" (\"interfície complicada\") per una paginació clara. Això fa que el nombre de vídeos que ja es mostren sigui més visible. Us ajuda a deixar d'utilitzar l'aplicació si preferiu fer una altra cosa.",
+    "@infiniteScrollingDescription2": {},
+    "infiniteScrollingTitle": "PeerTube respecta la vostra atenció",
+    "@infiniteScrollingTitle": {},
+    "inuktitut": "Inuktitut",
+    "@inuktitut": {},
+    "inupiaq": "Inupiaq",
+    "@inupiaq": {},
+    "irish": "Irlandès",
+    "@irish": {},
+    "italian": "Italià",
+    "@italian": {},
+    "japanese": "Japonès",
+    "@japanese": {},
+    "japaneseSignLanguage": "Llengua de signes japonesa",
+    "@japaneseSignLanguage": {},
+    "javanese": "Javanès",
+    "@javanese": {},
+    "justNow": "ara mateix",
+    "@justNow": {},
+    "kabyle": "Cabilenc",
+    "@kabyle": {},
+    "kalaallisut": "Groenlandès",
+    "@kalaallisut": {},
+    "kannada": "Kanarès",
+    "@kannada": {},
+    "kanuri": "Kanuri",
+    "@kanuri": {},
+    "kashmiri": "Caixmiri",
+    "@kashmiri": {},
+    "kazakh": "Kazakh",
+    "@kazakh": {},
+    "khmer": "Khmer",
+    "@khmer": {},
+    "kids": "Infantil",
+    "@kids": {},
+    "kikuyu": "Kikuiu",
+    "@kikuyu": {},
+    "kinyarwanda": "Ruandès",
+    "@kinyarwanda": {},
+    "kirghiz": "Kirguís",
+    "@kirghiz": {},
+    "klingon": "Klingon",
+    "@klingon": {},
+    "komi": "Komi",
+    "@komi": {},
+    "kongo": "Kongo",
+    "@kongo": {},
+    "korean": "Coreà",
+    "@korean": {},
+    "kotava": "Kotava",
+    "@kotava": {},
+    "kuanyama": "Kwanyama",
+    "@kuanyama": {},
+    "kurdish": "Kurd",
+    "@kurdish": {},
+    "language": "Català",
+    "@language": {},
+    "languagesSettings": "Configuració d'idiomes",
+    "@languagesSettings": {},
+    "lao": "Laosià",
+    "@lao": {},
+    "latin": "Llatí",
+    "@latin": {},
+    "leastRecent": "El menys recent",
+    "@leastRecent": {},
+    "library": "Biblioteca",
+    "@library": {},
+    "lightTheme": "Clar",
+    "@lightTheme": {},
+    "limburgan": "Limburguès",
+    "@limburgan": {},
+    "lingala": "Lingala",
+    "@lingala": {},
+    "lithuanian": "Lituà",
+    "@lithuanian": {},
+    "live": "Difusió en directe",
+    "@live": {},
+    "liveVideos": "Vídeos en directe",
+    "@liveVideos": {},
+    "localAccount": "Compte local",
+    "@localAccount": {},
+    "localAccountShortDescription": "El vostre compte local us permet gestionar el vostre historial i la vostra llista de reproducció «Mirar més tard» des del vostre telèfon.",
+    "@localAccountShortDescription": {},
+    "localVideos": "Vídeos locals",
+    "@localVideos": {},
+    "login": "Connexió",
+    "@login": {},
+    "lojban": "Lojban",
+    "@lojban": {},
+    "longestDuration": "Durada més llarga",
+    "@longestDuration": {},
+    "lubaKatanga": "Luba",
+    "@lubaKatanga": {},
+    "luxembourgish": "Luxemburguès",
+    "@luxembourgish": {},
+    "macedonian": "Macedoni",
+    "@macedonian": {},
+    "malagasy": "Malgaix",
+    "@malagasy": {},
+    "malayalam": "Malaiàlam",
+    "@malayalam": {},
+    "malaymacrolanguage": "Malai (macrollengua)",
+    "@malaymacrolanguage": {},
+    "maltese": "Maltès",
+    "@maltese": {},
+    "manx": "Manx",
+    "@manx": {},
+    "maori": "Maori",
+    "@maori": {},
+    "marathi": "Marathi",
+    "@marathi": {},
+    "marshallese": "Marshallès",
+    "@marshallese": {},
+    "minAgo": "fa {number} minuts",
+    "@minAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "mongolian": "Mongol",
+    "@mongolian": {},
+    "monthsAgo": "fa {number} mesos",
+    "@monthsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "moreFilters": "Més filtres",
+    "@moreFilters": {},
+    "mostLikes": "Amb més «m'agrada»",
+    "@mostLikes": {},
+    "mostRecent": "El més recent",
+    "@mostRecent": {},
+    "mostViews": "Amb més visualitzacions",
+    "@mostViews": {},
+    "music": "Música",
+    "@music": {},
+    "myAccounts": "Els meus comptes",
+    "@myAccounts": {},
+    "myInterests": "Els meus interessos",
+    "@myInterests": {},
+    "myOtherPlatforms": "Les meves altres plataformes",
+    "@myOtherPlatforms": {},
+    "myPlatforms": "Les meves plataformes",
+    "@myPlatforms": {},
+    "myPlaylists": "Les meves llistes de reproducció",
+    "@myPlaylists": {},
+    "name": "Nom",
+    "@name": {},
+    "nameAZ": "Nom (A-Z)",
+    "@nameAZ": {},
+    "nameZA": "Nom (Z-A)",
+    "@nameZA": {},
+    "nauru": "Nauruà",
+    "@nauru": {},
+    "navajo": "Navaho",
+    "@navajo": {},
+    "navigateToAccount": "Navegar al compte",
+    "@navigateToAccount": {},
+    "navigateToChannel": "Navegar al canal",
+    "@navigateToChannel": {},
+    "ndonga": "Ndonga",
+    "@ndonga": {},
+    "newest": "El més recent",
+    "@newest": {},
+    "newsPolitics": "Actualitat i Política",
+    "@newsPolitics": {},
+    "next": "Següent",
+    "@next": {},
+    "nolinguisticcontent": "Sense contingut lingüístic",
+    "@nolinguisticcontent": {},
+    "noPlatformsFound": "No s'han trobat plataformes",
+    "@noPlatformsFound": {},
+    "northernSami": "Sami septentrional",
+    "@northernSami": {},
+    "northNdebele": "Ndebele septentrional",
+    "@northNdebele": {},
+    "norwegian": "Noruec",
+    "@norwegian": {},
+    "norwegianBokmal": "Noruec bokmål",
+    "@norwegianBokmal": {},
+    "norwegianNynorsk": "Noruec nynorsk",
+    "@norwegianNynorsk": {},
+    "notNow": "Ara no",
+    "@notNow": {},
+    "noVideosInHistoryYet": "Encara no hi ha cap vídeo a l'historial",
+    "@noVideosInHistoryYet": {},
+    "assamese": "Assamès",
+    "@assamese": {},
+    "confirmation": "Confirmació",
+    "@confirmation": {},
+    "copyrightDescription": "Infringeix els teus drets d'autor amb relació les lleis regionals que ha de complir el servidor.",
+    "@copyrightDescription": {},
+    "content": "Contingut",
+    "@content": {},
+    "accountsDescription": "També pots connectar-te a la teva plataforma. Els comptes connectats us permeten sincronitzar-vos amb altres dispositius i amb el web, garantint un accés coherent al vostre contingut. A més, podeu connectar-vos a una plataforma i beneficiar-vos d'altres funcions, com ara la gestió de subscripcions i la possibilitat de deixar comentaris.",
+    "@accountsDescription": {},
+    "hausa": "Haussa",
+    "@hausa": {},
+    "latvian": "Letó",
+    "@latvian": {},
+    "deleteElementConfirmation": "Realment voleu eliminar aquest element?",
+    "@deleteElementConfirmation": {},
+    "entitynameFederatedFromThisPlatform": "{entityname} federada des d'aquesta plataforma:",
+    "@entitynameFederatedFromThisPlatform": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            }
+        }
+    },
+    "federationInformationDescription": "{entityname} està federat amb la plataforma ({instanceName1} mitjançant la xarxa PeerTube. El seu contingut es comparteix entre totes les plataformes federades, fent-lo accessible a la instància actual, {instanceName2}, tot respectant els principis de descentralització.",
+    "@federationInformationDescription": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            },
+            "instanceName1": {
+                "type": "String"
+            },
+            "instanceName2": {
+                "type": "String"
+            }
+        }
+    },
+    "hatefulOrAbusiveDescription": "Conté llenguatge o iconografia abusiva, racista o sexista.",
+    "@hatefulOrAbusiveDescription": {},
+    "helperTextLogin": "O adreça de correu electrònic. Exemple: correu@exemple.cat",
+    "@helperTextLogin": {},
+    "infiniteScrollingDescription1": "Algunes aplicacions utilitzen el desplaçament infinit per mantenir-vos a la pantalla més temps. ",
+    "@infiniteScrollingDescription1": {},
+    "linkedToAccountAccountName": "Enllaçat al compte: {accountName}",
+    "@linkedToAccountAccountName": {
+        "placeholders": {
+            "accountName": {
+                "type": "String"
+            }
+        }
+    },
+    "manageAccounts": "Gestionar comptes",
+    "@manageAccounts": {},
+    "localAccountDescription": "De manera predeterminada es crea un compte local per a tu, que emmagatzema dades només al teu telèfon. Aquest compte local et permet descobrir contingut i et permet accedir a funcions com ara l'historial de visualitzacions i la llista de reproducció «Mirar més tard».",
+    "@localAccountDescription": {},
+    "nepalimacrolanguage": "Nepalès (macrollengua)",
+    "@nepalimacrolanguage": {},
+    "noVideosInWatchLaterPlaylist": "Cap vídeo a la llista de reproducció «Mirar més tard»",
+    "@noVideosInWatchLaterPlaylist": {},
+    "nyanja": "Nyanja",
+    "@nyanja": {},
+    "occitan": "Occità",
+    "@occitan": {},
+    "ojibwa": "Ojibwa",
+    "@ojibwa": {},
+    "oldest": "El més vell",
+    "@oldest": {},
+    "onDate": "El {date}",
+    "@onDate": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
+    "oneDayAgo": "fa un dia",
+    "@oneDayAgo": {},
+    "oneHourAgo": "fa una hora",
+    "@oneHourAgo": {},
+    "oneMonthAgo": "fa un mes",
+    "@oneMonthAgo": {},
+    "oneWeekAgo": "fa una setmana",
+    "@oneWeekAgo": {},
+    "onlineVideos": "Vídeos en línia",
+    "@onlineVideos": {},
+    "onThePlatform": "A la plataforma {instanceName}",
+    "@onThePlatform": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "oriyamacrolanguage": "Oriya (macrollengua)",
+    "@oriyamacrolanguage": {},
+    "oromo": "Oromo",
+    "@oromo": {},
+    "pakistanSignLanguage": "Llengua de signes paquistanesa",
+    "@pakistanSignLanguage": {},
+    "panjabi": "Panjabi",
+    "@panjabi": {},
+    "pauseVideo": "Pausar vídeo",
+    "@pauseVideo": {},
+    "peertubePlatforms": "Plataformes PeerTube",
+    "@peertubePlatforms": {},
+    "people": "Personalitats",
+    "@people": {},
+    "persian": "Persa",
+    "@persian": {},
+    "phoneSettings": "Configuració del telèfon",
+    "@phoneSettings": {},
+    "pin": "Fixar",
+    "@pin": {},
+    "platformHistory": "Historial de la plataforma",
+    "@platformHistory": {},
+    "platformInstanceName": "Plataforma {platformName}",
+    "@platformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformKeepItInMyList": "No, mantindre a la meva llista",
+    "@platformKeepItInMyList": {},
+    "platformRemove": "Sí, elimina la plataforma",
+    "@platformRemove": {},
+    "platforms": "Plataformes",
+    "@platforms": {},
+    "platformUrl": "Host o URL de la plataforma",
+    "@platformUrl": {},
+    "playbackSettings": "Configuració de reproducció",
+    "@playbackSettings": {},
+    "playVideo": "Reproduir vídeo",
+    "@playVideo": {},
+    "pleaseDescribeTheIssue": "Descriviu el problema…",
+    "@pleaseDescribeTheIssue": {},
+    "pleaseEnterAUrl": "Introduïu un URL o un host",
+    "@pleaseEnterAUrl": {},
+    "polish": "Polonès",
+    "@polish": {},
+    "portugueseBrazilian": "Portuguès (brasiler)",
+    "@portugueseBrazilian": {},
+    "portuguesePortugal": "Portuguès (Portugal)",
+    "@portuguesePortugal": {},
+    "presentation": "Presentació",
+    "@presentation": {},
+    "privacyBreachOrDoxxing": "Violació de privadesa o doxxing",
+    "@privacyBreachOrDoxxing": {},
+    "privacyBreachOrDoxxingDescription": "Conté informació personal que es podria utilitzar per rastrejar, identificar, contactar o suplantar la identitat d'algú (per exemple, nom, adreça, número de telèfon, correu electrònic o dades de la targeta de crèdit).",
+    "@privacyBreachOrDoxxingDescription": {},
+    "pushto": "Paixtu",
+    "@pushto": {},
+    "quechua": "Quítxua",
+    "@quechua": {},
+    "redirectionPlatform": "Accedireu a la pàgina de la plataforma {platformName} i sortireu d'Explorar.",
+    "@redirectionPlatform": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "refreshList": "Actualitza la llista",
+    "@refreshList": {},
+    "removeInstanceDialog": "Confirmeu la supressió de la vostra llista de plataformes {instanceName}? Encara apareixerà a l'historial.",
+    "@removeInstanceDialog": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "removeInstanceDialogCancel": "Cancel·la i torna a la meva llista",
+    "@removeInstanceDialogCancel": {},
+    "removeInstanceDialogConfirm": "Sí, elimina la plataforma",
+    "@removeInstanceDialogConfirm": {},
+    "report": "Denunciar",
+    "@report": {},
+    "reportBug": "Informar d'un error",
+    "@reportBug": {},
+    "reportVideo": "Denunciar el vídeo «{videoName}»",
+    "@reportVideo": {
+        "placeholders": {
+            "videoName": {
+                "type": "String"
+            }
+        }
+    },
+    "reset": "Restablir",
+    "@reset": {},
+    "resetFilters": "Restablir els filtres",
+    "@resetFilters": {},
+    "returnToHome": "Tornar a l'Inici",
+    "@returnToHome": {},
+    "romanian": "Romanès",
+    "@romanian": {},
+    "romansh": "Romanx",
+    "@romansh": {},
+    "rundi": "Kirundi",
+    "@rundi": {},
+    "russian": "Rus",
+    "@russian": {},
+    "russianSignLanguage": "Llengua de signes russa",
+    "@russianSignLanguage": {},
+    "samoan": "Samoà",
+    "@samoan": {},
+    "sango": "Sango",
+    "@sango": {},
+    "sardinian": "Sard",
+    "@sardinian": {},
+    "saudiArabianSignLanguage": "Llengua de signes de l'Aràbia Saudita",
+    "@saudiArabianSignLanguage": {},
+    "scienceTechnology": "Ciència i Tecnologia",
+    "@scienceTechnology": {},
+    "scottishGaelic": "Gaèlic escocès",
+    "@scottishGaelic": {},
+    "searchPeertubeContent": "Cerca contingut de PeerTube",
+    "@searchPeertubeContent": {},
+    "searchPeertubePlatforms": "Cercar plataformes PeerTube",
+    "@searchPeertubePlatforms": {},
+    "selectAll": "Seleccionar-ho tot",
+    "@selectAll": {},
+    "selectContentLanguages": "Seleccioneu els idiomes del contingut",
+    "@selectContentLanguages": {},
+    "selectTheme": "Seleccioneu tema",
+    "@selectTheme": {},
+    "sepiaPeertubeMascot": "Sèpia, la mascota de PeerTube",
+    "@sepiaPeertubeMascot": {},
+    "sepiaPointing": "La mascota de PeerTube, Sèpia, assenyalant",
+    "@sepiaPointing": {},
+    "serbian": "Serbi",
+    "@serbian": {},
+    "serboCroatian": "Serbocroat",
+    "@serboCroatian": {},
+    "settings": "Configuració",
+    "@settings": {},
+    "share": "Compartir",
+    "@share": {},
+    "shona": "Shona",
+    "@shona": {},
+    "shortestDuration": "La duració més curta",
+    "@shortestDuration": {},
+    "showFullHistory": "Mostra l'historial complet",
+    "@showFullHistory": {},
+    "showInformation": "Mostrar informació",
+    "@showInformation": {},
+    "showMorePlatforms": "Mostra més plataformes",
+    "@showMorePlatforms": {},
+    "showMoreVideos": "Mostra més vídeos",
+    "@showMoreVideos": {},
+    "showPlatformFeatures": "Mostra les característiques de la plataforma",
+    "@showPlatformFeatures": {},
+    "simplifiedChinese": "Xinès simplificat",
+    "@simplifiedChinese": {},
+    "sindhi": "Sindhi",
+    "@sindhi": {},
+    "sinhala": "Singalès",
+    "@sinhala": {},
+    "slovak": "Eslovac",
+    "@slovak": {},
+    "slovenian": "Eslovè",
+    "@slovenian": {},
+    "somali": "Somali",
+    "@somali": {},
+    "southAfricanSignLanguage": "Llengua de signes sud-africana",
+    "@southAfricanSignLanguage": {},
+    "southernSotho": "Sotho",
+    "@southernSotho": {},
+    "southNdebele": "Ndebele meridional",
+    "@southNdebele": {},
+    "spamAdOrFalseNews": "Spam, anuncis o notícies falses",
+    "@spamAdOrFalseNews": {},
+    "spamAdOrFalseNewsDescription": "Conté màrqueting, correu brossa, notícies intencionadament enganyoses o miniatures/text/etiquetes enganyoses. Si us plau, proporcioneu fonts de confiança per informar d'enganys.",
+    "@spamAdOrFalseNewsDescription": {},
+    "spanishLatinAmerica": "Espanyol (Amèrica Llatina)",
+    "@spanishLatinAmerica": {},
+    "spanishSpain": "Espanyol (Espanya)",
+    "@spanishSpain": {},
+    "sports": "Esports",
+    "@sports": {},
+    "startAt": "Iniciar a",
+    "@startAt": {},
+    "stopAt": "Aturar a",
+    "@stopAt": {},
+    "submit": "Enviar",
+    "@submit": {},
+    "subscribe": "Subscriure's",
+    "@subscribe": {},
+    "sundanese": "Sundanès",
+    "@sundanese": {},
+    "support": "Mantenir",
+    "@support": {},
+    "swahilimacrolanguage": "Suahili (macrollengua)",
+    "@swahilimacrolanguage": {},
+    "swati": "Siswati",
+    "@swati": {},
+    "swedish": "Suec",
+    "@swedish": {},
+    "swedishSignLanguage": "Llengua de signes sueca",
+    "@swedishSignLanguage": {},
+    "switchToPlatformInstanceName": "Canvia a la plataforma {platformName}",
+    "@switchToPlatformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "systemTheme": "Sistema",
+    "@systemTheme": {},
+    "tagalog": "Tagal",
+    "@tagalog": {},
+    "tags": "Etiquetes",
+    "@tags": {},
+    "tahitian": "Tahitià",
+    "@tahitian": {},
+    "tajik": "Tadjik",
+    "@tajik": {},
+    "tamil": "Tàmil",
+    "@tamil": {},
+    "tatar": "Tàtar",
+    "@tatar": {},
+    "telugu": "Telugu",
+    "@telugu": {},
+    "theme": "Tema",
+    "@theme": {},
+    "themeMode": "Trieu tema",
+    "@themeMode": {},
+    "thisUrlDoesNotWork": "Aquest URL no funciona: {error}",
+    "@thisUrlDoesNotWork": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "thumbnails": "Miniatures",
+    "@thumbnails": {},
+    "thumbnailsReportDescription": "L'anterior només es pot veure en miniatures.",
+    "@thumbnailsReportDescription": {},
+    "tibetan": "Tibetà",
+    "@tibetan": {},
+    "tigrinya": "Tigrinya",
+    "@tigrinya": {},
+    "toInstanceName": "a {instanceName}",
+    "@toInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "tokiPona": "Toki pona",
+    "@tokiPona": {},
+    "tongaTongaIslands": "Tonga",
+    "@tongaTongaIslands": {},
+    "totalChannels": "{channelscount} canals",
+    "@totalChannels": {
+        "placeholders": {
+            "channelscount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalUsers": "{usersCount} usuaris",
+    "@totalUsers": {
+        "placeholders": {
+            "usersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalVideos": "{total} vídeos",
+    "@totalVideos": {
+        "placeholders": {
+            "total": {
+                "type": "String"
+            }
+        }
+    },
+    "totalVideosDisplayed": "{totalVideos} vídeos mostrats",
+    "@totalVideosDisplayed": {
+        "placeholders": {
+            "totalVideos": {
+                "type": "String"
+            }
+        }
+    },
+    "totalViewers": "{viewers} espectadors",
+    "@totalViewers": {
+        "placeholders": {
+            "viewers": {
+                "type": "String"
+            }
+        }
+    },
+    "totalViews": "{viewsCount} visualitzacions",
+    "@totalViews": {
+        "placeholders": {
+            "viewsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "traditionalChinese": "Xinès tradicional",
+    "@traditionalChinese": {},
+    "travels": "Viatges",
+    "@travels": {},
+    "trending": "Tendències",
+    "@trending": {},
+    "tsonga": "Tsonga",
+    "@tsonga": {},
+    "tswana": "Tswana",
+    "@tswana": {},
+    "turkmen": "Turcman",
+    "@turkmen": {},
+    "uighur": "Uigur",
+    "@uighur": {},
+    "unableToConnect": "No es pot connectar",
+    "@unableToConnect": {},
+    "unbookmarkedPlatforms": "Plataformes no marcades",
+    "@unbookmarkedPlatforms": {},
+    "unknownLanguage": "Llengua desconeguda",
+    "@unknownLanguage": {},
+    "unpin": "Deixa de fixar",
+    "@unpin": {},
+    "updateMyInterests": "Actualitzar els meus interessos",
+    "@updateMyInterests": {},
+    "urdu": "Urdú",
+    "@urdu": {},
+    "username": "Nom d'usuari",
+    "@username": {},
+    "vehicles": "Vehicles",
+    "@vehicles": {},
+    "venda": "Venda",
+    "@venda": {},
+    "version": "Versió",
+    "@version": {},
+    "versionTooOld": "La versió d'aquesta plataforma és massa antiga.",
+    "@versionTooOld": {},
+    "videochannelFollowersCount": "{followersCount} seguidors",
+    "@videochannelFollowersCount": {
+        "placeholders": {
+            "followersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "videoChannelManagedBy": "Canal de vídeo gestionat per",
+    "@videoChannelManagedBy": {},
+    "videoFilters": "Filtres de(l) vídeo",
+    "@videoFilters": {},
+    "videoItem": "Element de vídeo",
+    "@videoItem": {},
+    "videoList": "Llista de vídeos",
+    "@videoList": {},
+    "videoSettings": "Configuració de vídeo",
+    "@videoSettings": {},
+    "vietnamese": "Vietnamita",
+    "@vietnamese": {},
+    "violentOrRepulsive": "Violent, repugnant o repulsiu",
+    "@violentOrRepulsive": {},
+    "violentOrRepulsiveDescription": "Conté llenguatge o iconografia ofensius, violents o grossos.",
+    "@violentOrRepulsiveDescription": {},
+    "vodVideos": "Vídeos sota demanda",
+    "@vodVideos": {},
+    "walloon": "Való",
+    "@walloon": {},
+    "watchLater": "Mirar més tard",
+    "@watchLater": {},
+    "watchThisVideo": "Mira aquest vídeo",
+    "@watchThisVideo": {},
+    "weeksAgo": "Fa {number} setmanes",
+    "@weeksAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "welcomeOnPeertube": "Benvingut a PeerTube!",
+    "@welcomeOnPeertube": {},
+    "welsh": "Gal·lès",
+    "@welsh": {},
+    "wolof": "Wòlof",
+    "@wolof": {},
+    "wordSeparator": " ",
+    "@wordSeparator": {},
+    "worstMatch": "La pitjor coincidència",
+    "@worstMatch": {},
+    "yearsAgo": "fa {number} anys",
+    "@yearsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "yiddish": "Jiddisch",
+    "@yiddish": {},
+    "yoruba": "Ioruba",
+    "@yoruba": {},
+    "zhuang": "Zhuang",
+    "@zhuang": {},
+    "zulu": "Zulu",
+    "@zulu": {},
+    "onlyHttpsUrls": "Només es permeten els URL HTTPS.",
+    "@onlyHttpsUrls": {},
+    "ossetian": "Osset",
+    "@ossetian": {},
+    "oneYearAgo": "fa un any",
+    "@oneYearAgo": {},
+    "plateformsHistory": "Historial de les plataformes",
+    "@plateformsHistory": {},
+    "removeInstanceDialogHeader": "Confirmació",
+    "@removeInstanceDialogHeader": {},
+    "selectLanguage": "Trieu la llengua",
+    "@selectLanguage": {},
+    "sentryIsNotActivatedPleaseTryAgainLater": "Sentry no està activat. Si us plau, torneu-ho a provar més tard.",
+    "@sentryIsNotActivatedPleaseTryAgainLater": {},
+    "setYourPreferences": "Definiu les vostres preferències per mostrar contingut que s'adapta als vostres gustos!",
+    "@setYourPreferences": {},
+    "peertubeOnBoardingDescription": "Amb PeerTube heu triat la independència de les grans tecnològiques! Més de 1.700 plataformes de vídeo independents us esperen.",
+    "@peertubeOnBoardingDescription": {},
+    "platformDeletionConfirmation": "Confirmeu la supressió de la vostra llista de plataformes {instanceName}? Per tornar-hi a accedir, haureu de cercar-la manualment a través de l'aplicació.",
+    "@platformDeletionConfirmation": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "recentlyAdded": "Afegit recentment",
+    "@recentlyAdded": {},
+    "redirection": "Accedint a la plataforma {platformName}",
+    "@redirection": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "selectionOfPopularContent": "Aquí teniu una selecció de contingut popular.",
+    "@selectionOfPopularContent": {},
+    "sichuanYi": "Nusu",
+    "@sichuanYi": {},
+    "turkish": "Turc",
+    "@turkish": {},
+    "ukrainian": "Ucraïnès",
+    "@ukrainian": {},
+    "totalFollowers": "{followerscount} seguidors",
+    "@totalFollowers": {
+        "placeholders": {
+            "followerscount": {
+                "type": "String"
+            }
+        }
+    },
+    "thai": "Tailandès",
+    "@thai": {},
+    "thankYouForYourReport": "Gràcies per l'informe!",
+    "@thankYouForYourReport": {},
+    "twi": "Twi",
+    "@twi": {},
+    "uzbek": "Uzbek",
+    "@uzbek": {},
+    "videoChannelBanner": "Pancarta del canal de vídeo",
+    "@videoChannelBanner": {},
+    "views": "visualitzacions",
+    "@views": {},
+    "westernFrisian": "Frisó occidental",
+    "@westernFrisian": {},
+    "xhosa": "Xosa",
+    "@xhosa": {},
+    "unknownVersion": "Versió desconeguda",
+    "@unknownVersion": {},
+    "valencian": "Català (valencià)",
+    "@valencian": {},
+    "videos": "Vídeos",
+    "@videos": {},
+    "yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": "El vostre informe s'enviarà als moderadors de {currenthost} i també s'enviarà a l'origen del vídeo ({otherHost}).",
+    "@yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            },
+            "otherHost": {
+                "type": "String"
+            }
+        }
+    },
+    "yourReportWillBeSentToModeratorsOfCurrenthost": "El vostre informe s'enviarà als moderadors de {currenthost}.",
+    "@yourReportWillBeSentToModeratorsOfCurrenthost": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            }
+        }
+    },
+    "contentLanguages": "Llengües del contingut",
+    "@contentLanguages": {},
+    "currentLives": "Difusions en curs",
+    "@currentLives": {},
+    "runningPlatform": "Plataforma en funcionament",
+    "@runningPlatform": {},
+    "sepiaDefeated": "Sèpia vençut",
+    "@sepiaDefeated": {},
+    "platformIsNotResponding": "La plataforma {platformName} no respon, si us plau, torna-ho a provar més tard.",
+    "@platformIsNotResponding": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "reportAComment": "Denunciar un comentari",
+    "@reportAComment": {},
+    "reportAnAccount": "Denunciar un compte",
+    "@reportAnAccount": {},
+    "reportAVideo": "Denunciar un vídeo",
+    "@reportAVideo": {},
+    "similarVideos": "Vídeos similars",
+    "@similarVideos": {},
+    "totalComments": "{commentsCount} Comentaris",
+    "@totalComments": {
+        "placeholders": {
+            "commentsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "accountAlreadyLoggedIn": "Aquest compte ja ha iniciat sessió en aquest dispositiu.",
+    "@accountAlreadyLoggedIn": {},
+    "deleteThisAccount": "Suprimir aquest compte",
+    "@deleteThisAccount": {},
+    "favoriteAccount": "Compte preferit",
+    "@favoriteAccount": {},
+    "incorrectUsernameOrPassword": "Nom d'usuari/a o contrasenya incorrectes.",
+    "@incorrectUsernameOrPassword": {},
+    "linkedToThisDevice": "Enllaçat a aquest dispositiu",
+    "@linkedToThisDevice": {},
+    "loginToPlatformName": "Iniciar la sessió a {platformName}",
+    "@loginToPlatformName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "logOut": "Tancar la sessió",
+    "@logOut": {},
+    "pleaseEnterYourPassword": "Introduïu la vostra contrasenya.",
+    "@pleaseEnterYourPassword": {},
+    "pleaseEnterYourUsername": "Introduïu el vostre compte.",
+    "@pleaseEnterYourUsername": {},
+    "searchForAnotherPlatform": "Cercar una altra plataforma",
+    "@searchForAnotherPlatform": {},
+    "sepiaTheCuttlefish": "Sepia la sípia",
+    "@sepiaTheCuttlefish": {},
+    "setAsFavoriteAccount": "Establir com a compte preferit",
+    "@setAsFavoriteAccount": {},
+    "unauthorizedAction": "Acció no autoritzada",
+    "@unauthorizedAction": {},
+    "youAreCurrentlyOnThePlatform": "Actualment esteu a la plataforma:",
+    "@youAreCurrentlyOnThePlatform": {},
+    "yourOtherAccounts": "Els vostres altres comptes",
+    "@yourOtherAccounts": {},
+    "favoriteAccountDescription": "El compte preferit és el que s'obre per defecte quan inicieu l'aplicació.",
+    "@favoriteAccountDescription": {},
+    "platformDoesNotAllowRemoteContent": "La vostra plataforma no us permet veure contingut d'altres plataformes.",
+    "@platformDoesNotAllowRemoteContent": {},
+    "addAnAccount": "Afegir un compte",
+    "@addAnAccount": {},
+    "deleteAccount": "Suprimir compte",
+    "@deleteAccount": {},
+    "linkedToThePlatform": "Enllaçat a la plataforma {platformHost}",
+    "@linkedToThePlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "pleaseContactYourPlatformAdministrator": "Poseu-vos en contacte amb l'administració de la vostra plataforma per obtenir més informació sobre les opcions disponibles.",
+    "@pleaseContactYourPlatformAdministrator": {},
+    "youAreAboutToDeleteThisAccount": "Esteu a punt d'eliminar aquest compte, això en finalitzarà la sessió.",
+    "@youAreAboutToDeleteThisAccount": {},
+    "loginFailedPleaseCheckYourCredentialsAndTryAgain": "No s'ha pogut iniciar la sessió. Comproveu les vostres credencials i torneu-ho a provar.",
+    "@loginFailedPleaseCheckYourCredentialsAndTryAgain": {},
+    "youAreAboutToLogOut": "Esteu a punt de tancar la sessió d'aquest compte.",
+    "@youAreAboutToLogOut": {},
+    "addComment": "Afegir un comentari…",
+    "@addComment": {},
+    "comment": "Comentari",
+    "@comment": {},
+    "deleted": "Esborrat",
+    "@deleted": {},
+    "doYouReallyWantToDeleteThisComment": "Confirmeu la supressió d'aquest comentari?",
+    "@doYouReallyWantToDeleteThisComment": {},
+    "errorCommentNotPublished": "Error. El comentari no s'ha publicat: {error}",
+    "@errorCommentNotPublished": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "errorCommentNotRemoved": "Error. El comentari no s'ha eliminat: {error}",
+    "@errorCommentNotRemoved": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "oneReply": "1 resposta",
+    "@oneReply": {},
+    "thisCommentHasBeenDeleted": "Aquest comentari s'ha suprimit",
+    "@thisCommentHasBeenDeleted": {},
+    "totalReplies": "{count} respostes",
+    "@totalReplies": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "leastRelevant": "El menys rellevant",
+    "@leastRelevant": {},
+    "relevance": "Rellevància",
+    "@relevance": {},
+    "failedToSubscribe": "No s'ha pogut subscriure; torneu-ho a provar.",
+    "@failedToSubscribe": {},
+    "mySubscriptions": "Les meves subscripcions",
+    "@mySubscriptions": {},
+    "unsubscribe": "Cancel·lar la subscripció",
+    "@unsubscribe": {},
+    "error": "Error",
+    "@error": {
+        "placeholders": {
+            "errorContent": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToUnsubscribe": "No s'ha pogut cancel·lar la subscripció; torneu-ho a provar.",
+    "@failedToUnsubscribe": {},
+    "seeAll": "Veure-ho\nTot",
+    "@seeAll": {},
+    "deleteFromHistory": "Esborrar de l'historial",
+    "@deleteFromHistory": {},
+    "deletePlaylist": "Suprimir llista de reproducció",
+    "@deletePlaylist": {},
+    "deletePlaylistConfirmation": "Confirmeu la supressió d'aquesta llista de reproducció?",
+    "@deletePlaylistConfirmation": {},
+    "done": "Fet",
+    "@done": {},
+    "onePlaylist": "1 llista de reproducció",
+    "@onePlaylist": {},
+    "playlists": "Llistes de reproducció",
+    "@playlists": {},
+    "saveToPlaylist": "Desar a llista de reproducció",
+    "@saveToPlaylist": {},
+    "saveVideoTo": "Desar vídeo a…",
+    "@saveVideoTo": {},
+    "thisChannelDoesNotHavePlaylists": "Aquest canal no té llistes de reproducció.",
+    "@thisChannelDoesNotHavePlaylists": {},
+    "videoAddedInPlaylist": "Vídeo afegit a {displayname}",
+    "@videoAddedInPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "videoRemovedFromPlaylist": "Vídeo eliminat de {displayname}",
+    "@videoRemovedFromPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "newPlaylist": "Nova llista de reproducció",
+    "@newPlaylist": {},
+    "totalPlaylists": "{count} llistes de reproducció",
+    "@totalPlaylists": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "stopsAt": "Acaba a {duration}",
+    "@stopsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "startsAt": "Comença a {duration}",
+    "@startsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "startsAtAndStopsAt": "Comença a {startDuration} i acaba a {stopTime}",
+    "@startsAtAndStopsAt": {
+        "placeholders": {
+            "startDuration": {
+                "type": "String"
+            },
+            "stopTime": {
+                "type": "String"
+            }
+        }
+    },
+    "automaticallyPlayVideosDescription": "Quan estigueu en una pàgina de vídeo, començar directament a reproduir-lo.",
+    "@automaticallyPlayVideosDescription": {},
+    "backToExplore": "Tornar a Explorar",
+    "@backToExplore": {},
+    "contentLanguagesDescription": "Mostrar només vídeos en els idiomes/subtítols següents",
+    "@contentLanguagesDescription": {},
+    "createAPlaylist": "Crear una llista de reproducció",
+    "@createAPlaylist": {},
+    "description": "Descripció",
+    "@description": {},
+    "displayName": "Nom per mostrar",
+    "@displayName": {},
+    "endOfPlaylist": "Final de la llista de reproducció",
+    "@endOfPlaylist": {},
+    "errorWhileLoadingPlaylist": "Error en carregar la llista de reproducció.",
+    "@errorWhileLoadingPlaylist": {},
+    "errorWord": "Error",
+    "@errorWord": {},
+    "languageOfTheApp": "Idioma de l'aplicació",
+    "@languageOfTheApp": {},
+    "mfaToken": "Fitxa d'autenticació de dos factors",
+    "@mfaToken": {},
+    "nextInPlaylist": "Següent: {element}",
+    "@nextInPlaylist": {
+        "placeholders": {
+            "element": {
+                "type": "String"
+            }
+        }
+    },
+    "noComments": "Cap comentari.",
+    "@noComments": {},
+    "noDataAvailable": "No hi ha dades disponibles.",
+    "@noDataAvailable": {},
+    "noResult": "Cap resultat.",
+    "@noResult": {},
+    "noVideoSelected": "Cap vídeo seleccionat",
+    "@noVideoSelected": {},
+    "off": "Apagat",
+    "@off": {},
+    "password": "Contrasenya",
+    "@password": {},
+    "playAll": "Reproduir-ho tot",
+    "@playAll": {},
+    "privacy": "Privacitat",
+    "@privacy": {},
+    "private": "Privat",
+    "@private": {},
+    "public": "Públic",
+    "@public": {},
+    "search": "Cercar",
+    "@search": {},
+    "searchLanguage": "Cercar idioma",
+    "@searchLanguage": {},
+    "showMeThisAgain": "Mostra'm això de nou",
+    "@showMeThisAgain": {},
+    "showMore": "Mostrar més",
+    "@showMore": {},
+    "speed": "Velocitat",
+    "@speed": {},
+    "subtitlesCc": "Subtítols/CC",
+    "@subtitlesCc": {},
+    "success": "Èxit",
+    "@success": {},
+    "switchToThisAccount": "Canviar a aquest compte",
+    "@switchToThisAccount": {},
+    "updatePlaylist": "Actualitzar la llista de reproducció",
+    "@updatePlaylist": {},
+    "videoChannel": "Canal de vídeo",
+    "@videoChannel": {},
+    "automaticallyPlayVideos": "Reproduir vídeos automàticament",
+    "@automaticallyPlayVideos": {},
+    "mfaTokenDescription": "Introduïu el codi de dos factors generat per l'aplicació del telèfon",
+    "@mfaTokenDescription": {},
+    "showLess": "Mostrar menys",
+    "@showLess": {},
+    "unlisted": "Eliminat de la llista",
+    "@unlisted": {},
+    "accountFederatedFromThisPlatform": "Compte federat des d'aquesta plataforma:",
+    "@accountFederatedFromThisPlatform": {},
+    "filterByMyInterestsWithCount": "Filtrar pels meus interessos ({count})",
+    "@filterByMyInterestsWithCount": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "videoChannelFederatedFromThisPlatform": "Canal de vídeo federat des d'aquesta plataforma:",
+    "@videoChannelFederatedFromThisPlatform": {},
+    "youHaveBeenDisconnectedFromYourAccountPleaseLogInAgain": "Heu estat desconnectat del vostre compte, torneu a iniciar sessió.",
+    "@youHaveBeenDisconnectedFromYourAccountPleaseLogInAgain": {},
+    "cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": "No es pot definir «pública» o «no llistada» una llista de reproducció que no està assignada a un canal.",
+    "@cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": {},
+    "noInterestsDescription": "Trieu almenys un interès a la configuració.",
+    "@noInterestsDescription": {},
+    "noInterestsTitle": "Encara no s'han definit interessos",
+    "@noInterestsTitle": {},
+    "noneChannel": "Cap",
+    "@noneChannel": {},
+    "indexUsedToDisplayTheListOfPeertubePlatforms": "Índex utilitzat per mostrar la llista de plataformes PeerTube.",
+    "@indexUsedToDisplayTheListOfPeertubePlatforms": {},
+    "platformIndex": "Índex de plataforma",
+    "@platformIndex": {},
+    "searchIndexUsedToDisplayVideosInTheExploreSectionOfTheLocalAccount": "Índex de cerca utilitzat per mostrar vídeos a la secció Explora del compte local.",
+    "@searchIndexUsedToDisplayVideosInTheExploreSectionOfTheLocalAccount": {},
+    "searchIndexHost": "Host de l'índex de cerca",
+    "@searchIndexHost": {},
+    "platformIndexHost": "Host d'índex de plataforma",
+    "@platformIndexHost": {},
+    "advancedSettings": "Configuració avançada",
+    "@advancedSettings": {},
+    "searchIndex": "Índex de cerca",
+    "@searchIndex": {},
+    "autoPlayVideoSettingUpdated": "Actualitzada la configuració de reproducció automàtica",
+    "@autoPlayVideoSettingUpdated": {},
+    "avatarUploadedSuccessfully": "L'avatar s'ha pujat correctament!",
+    "@avatarUploadedSuccessfully": {},
+    "changeEmail": "Canviar l'adreça electrònica",
+    "@changeEmail": {},
+    "changePassword": "Canviar contrasenya",
+    "@changePassword": {},
+    "chooseFromGallery": "Triar de la galeria",
+    "@chooseFromGallery": {},
+    "confirmNewPassword": "Confirmar nova contrasenya",
+    "@confirmNewPassword": {},
+    "connectionSettings": "Configuració de connexió",
+    "@connectionSettings": {},
+    "contentSettings": "Configuració de contingut",
+    "@contentSettings": {},
+    "currentPassword": "Contrasenya actual",
+    "@currentPassword": {},
+    "enterYourCurrentPassword": "Introduïu la vostra contrasenya actual",
+    "@enterYourCurrentPassword": {},
+    "enterYourDisplayName": "Introduïu el vostre nom per mostrar",
+    "@enterYourDisplayName": {},
+    "enterYourNewEmail": "Introduïu l'adreça electrònica nova",
+    "@enterYourNewEmail": {},
+    "enterYourNewPassword": "Introduïu la vostra nova contrasenya",
+    "@enterYourNewPassword": {},
+    "failedToCaptureImage": "No s'ha pogut capturar la imatge: {error}",
+    "@failedToCaptureImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToPickImage": "No s'ha pogut triar la imatge: {error}",
+    "@failedToPickImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToUpdateAutoPlayVideoSetting": "No s'ha pogut actualitzar la configuració de reproducció automàtica",
+    "@failedToUpdateAutoPlayVideoSetting": {},
+    "fileIsTooLarge": "El fitxer és massa gran: la mida màxima és de {size} KB",
+    "@fileIsTooLarge": {
+        "placeholders": {
+            "size": {
+                "type": "double",
+                "format": "compact"
+            }
+        }
+    },
+    "manageTwoFactorAuthentication": "Gestionar l'autenticació de dos factors",
+    "@manageTwoFactorAuthentication": {},
+    "newEmail": "Nova adreça electrònica",
+    "@newEmail": {},
+    "newPassword": "Contrasenya nova",
+    "@newPassword": {},
+    "noUserFound": "No s'ha trobat cap compte",
+    "@noUserFound": {},
+    "peopleCanFindYouUsingUsername": "La gent us pot trobar mitjançant @{username}@{host}",
+    "@peopleCanFindYouUsingUsername": {
+        "placeholders": {
+            "username": {
+                "type": "String"
+            },
+            "host": {
+                "type": "String"
+            }
+        }
+    },
+    "twoFactorAuthentication": "Autenticació de dos factors",
+    "@twoFactorAuthentication": {},
+    "failedToUploadAvatar": "No s'ha pogut pujar l'avatar: {error}",
+    "@failedToUploadAvatar": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "newPasswordsDoNotCorrespond": "La contrasenya nova i la confirmada no coincideixen.",
+    "@newPasswordsDoNotCorrespond": {},
+    "passwordUpdatedSuccessfully": "La contrasenya s'ha actualitzat correctament",
+    "@passwordUpdatedSuccessfully": {},
+    "profileSettings": "Configuració del perfil",
+    "@profileSettings": {},
+    "reEnterYourNewPassword": "Torneu a introduir la nova contrasenya",
+    "@reEnterYourNewPassword": {},
+    "emailIsAwaitingEmailVerification": "{email} està esperant la verificació de l'adreça electrònica",
+    "@emailIsAwaitingEmailVerification": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "emailUpdatedSuccessfully": "Adreça electrònica actualitzada correctament: comproveu la vostra bústia per verificar l'adreça nova.",
+    "@emailUpdatedSuccessfully": {},
+    "enterADescriptionAboutYourself": "Introdueix una descripció sobre tu",
+    "@enterADescriptionAboutYourself": {},
+    "saveProfile": "Desar perfil",
+    "@saveProfile": {},
+    "takeAPhoto": "Fer una foto",
+    "@takeAPhoto": {},
+    "yourCurrentEmailIs": "La vostra adreça electrònica actual és {userEmail}. Mai es mostra al públic.",
+    "@yourCurrentEmailIs": {
+        "placeholders": {
+            "userEmail": {
+                "type": "String"
+            }
+        }
+    },
+    "twoFactorAuthenticationDescription": "L'autenticació de dos factors afegeix una capa addicional de seguretat al vostre compte en requerir un codi numèric d'un altre dispositiu (el més habitual és telèfons mòbils) quan inicieu la sessió.",
+    "@twoFactorAuthenticationDescription": {},
+    "youCanTSelectMoreThan20Items": "No podeu seleccionar més de 20 elements tret que els seleccioneu tots.",
+    "@youCanTSelectMoreThan20Items": {},
+    "forgotYourPassword": "He oblidat la contrasenya",
+    "@forgotYourPassword": {},
+    "forgotYourPasswordDescription": "Introduiu l'adreça de correu electrònic i hi enviarem un enllaç per restablir la contrasenya.",
+    "@forgotYourPasswordDescription": {},
+    "anEmailHasBeenSent": "S'ha enviat un missatge a {email} amb instruccions per restablir la contrasenya.",
+    "@anEmailHasBeenSent": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "unsupportedVersion": "Versió no compatible",
+    "@unsupportedVersion": {},
+    "weRecommendUsingiOSMinVersion": "El vostre dispositiu executa una versió anterior d'iOS. Us recomanem que utilitzeu iOS {iosMinVersion} o superior per obtenir la millor experiència.",
+    "@weRecommendUsingiOSMinVersion": {
+        "placeholders": {
+            "iosMinVersion": {
+                "type": "String"
+            }
+        }
+    },
+    "weRecommendUsingAndroidMinVersion": "El teu dispositiu té una versió anterior d'Android. Us recomanem que utilitzeu Android {androidMinVersion} o superior per obtenir la millor experiència.",
+    "@weRecommendUsingAndroidMinVersion": {
+        "placeholders": {
+            "androidMinVersion": {
+                "type": "String"
+            }
+        }
+    },
+    "yourDeviceIsNotOfficiallySupported": "El vostre dispositiu no és compatible oficialment.",
+    "@yourDeviceIsNotOfficiallySupported": {},
+    "hottest": "Més popular",
+    "@hottest": {},
+    "noInternetConnection": "Sense connexió a Internet",
+    "@noInternetConnection": {},
+    "findNewVideos": "Trobar vídeos nous",
+    "@findNewVideos": {},
+    "pleaseChooseAPlatform": "Trieu una plataforma per accedir a la seva pàgina d'inici.",
+    "@pleaseChooseAPlatform": {},
+    "onHostPlatform": "A la plataforma {platformHost}",
+    "@onHostPlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "hidePassword": "Amagar contrasenya",
+    "@hidePassword": {},
+    "playlistThumbnail": "Miniatura de la llista de reproducció",
+    "@playlistThumbnail": {},
+    "showPassword": "Mostrar contrasenya",
+    "@showPassword": {},
+    "illustrationOfDifferentPeertubePlatforms": "Il·lustració de diferents plataformes peertube",
+    "@illustrationOfDifferentPeertubePlatforms": {},
+    "platformBanner": "Bàner de plataforma",
+    "@platformBanner": {},
+    "saveVideoToPlaylistDisplayname": "Desar el vídeo a {playlistDisplayname}",
+    "@saveVideoToPlaylistDisplayname": {
+        "placeholders": {
+            "playlistDisplayname": {
+                "type": "String"
+            }
+        }
+    },
+    "close": "Tancar",
+    "@close": {},
+    "downloading": "Baixant…",
+    "@downloading": {},
+    "downloadingWithProgress": "Baixant… {progress}%",
+    "@downloadingWithProgress": {
+        "placeholders": {
+            "progress": {
+                "type": "String"
+            }
+        }
+    },
+    "deleteFromDownloads": "Suprimir de les baixades",
+    "@deleteFromDownloads": {},
+    "downloads": "Baixades",
+    "@downloads": {},
+    "downloadTheVideo": "Baixar el vídeo",
+    "@downloadTheVideo": {},
+    "myAccount": "El meu compte",
+    "@myAccount": {},
+    "noFileFound": "No s'ha trobat cap fitxer",
+    "@noFileFound": {},
+    "downloadPath": "Ruta de baixada",
+    "@downloadPath": {},
+    "downloadSettings": "Configuració de baixades",
+    "@downloadSettings": {},
+    "selectDownloadDirectory": "Trieu el directori de baixades",
+    "@selectDownloadDirectory": {},
+    "show": "Mostrar",
+    "@show": {},
+    "startDownload": "Iniciar la baixada",
+    "@startDownload": {},
+    "videoDeletedFromDownloads": "Vídeo suprimit de les baixades",
+    "@videoDeletedFromDownloads": {},
+    "defaultPath": "Camí predeterminat",
+    "@defaultPath": {},
+    "downloadFailed": "La baixada ha fallat",
+    "@downloadFailed": {},
+    "downloadIsNotEnabledForThisVideo": "La baixada no està habilitada per a aquest vídeo.",
+    "@downloadIsNotEnabledForThisVideo": {},
+    "youWillNoLongerBeAbleToWatchThisVideoOffline": "Ja no podreu veure aquest vídeo fora de línia.",
+    "@youWillNoLongerBeAbleToWatchThisVideoOffline": {},
+    "auto": "Auto",
+    "@auto": {},
+    "brightness": "Brillantor",
+    "@brightness": {},
+    "disableClosedCaptions": "Desactivar els subtítols",
+    "@disableClosedCaptions": {},
+    "h1080p": "1080p",
+    "@h1080p": {},
+    "h1440p": "1440p",
+    "@h1440p": {},
+    "h144p": "144p",
+    "@h144p": {},
+    "h240p": "240p",
+    "@h240p": {},
+    "h360p": "360p",
+    "@h360p": {},
+    "h4k": "4k",
+    "@h4k": {},
+    "h720p": "720p",
+    "@h720p": {},
+    "normal": "Normal",
+    "@normal": {},
+    "selectPlaybackSpeed": "Triar velocitat de reproducció",
+    "@selectPlaybackSpeed": {},
+    "videoProgressIndicator": "Indicador de progrés del vídeo",
+    "@videoProgressIndicator": {},
+    "volume": "Volum",
+    "@volume": {},
+    "audioOnly": "Només àudio",
+    "@audioOnly": {},
+    "h480p": "480p",
+    "@h480p": {},
+    "theVerificationCodeIsNotValid": "El codi de verificació no és vàlid.",
+    "@theVerificationCodeIsNotValid": {},
+    "downloadHasCompletedSuccessfully": "La baixada de «{videoName}» s'ha completat correctament.",
+    "@downloadHasCompletedSuccessfully": {
+        "placeholders": {
+            "videoName": {
+                "type": "String"
+            }
+        }
+    },
+    "loginInProgress": "Inici de sessió en curs…",
+    "@loginInProgress": {},
+    "orSignInWith": "O inicia la sessió amb",
+    "@orSignInWith": {},
+    "connectedAccountDescriptionAppbarDialog": "Voleu subscriure-vos a un canal? Accediu al vostre historial des de l'ordinador? Creeu un compte a la plataforma PeerTube que trieu!",
+    "@connectedAccountDescriptionAppbarDialog": {},
+    "discoverPlatforms": "descobrir plataformes",
+    "@discoverPlatforms": {},
+    "keepControlOverYourVideos": "Mantingueu el control sobre els vostres vídeos",
+    "@keepControlOverYourVideos": {},
+    "thisDataIsOnlyStoredOnYourPhone": "Aquestes dades només s'emmagatzemen al telèfon.",
+    "@thisDataIsOnlyStoredOnYourPhone": {},
+    "whatIsALocalAccount": "Què és un compte local?",
+    "@whatIsALocalAccount": {},
+    "yourLocalAccountAllowsYouTo": "El vostre compte local us permet:",
+    "@yourLocalAccountAllowsYouTo": {},
+    "yourLocalAccountAllowsYouTo1": "descobrir vídeos nous",
+    "@yourLocalAccountAllowsYouTo1": {},
+    "yourLocalAccountAllowsYouTo2": "veure el vostre historial",
+    "@yourLocalAccountAllowsYouTo2": {},
+    "yourLocalAccountAllowsYouTo3": "afegir vídeos per veure més tard",
+    "@yourLocalAccountAllowsYouTo3": {},
+    "add": "Afegir",
+    "@add": {},
+    "addACaption": "Afegir un peu de foto",
+    "@addACaption": {},
+    "addAChapter": "Afegir un capítol",
+    "@addAChapter": {},
+    "addEditor": "Afegir un(a) editor(a)",
+    "@addEditor": {},
+    "allowedExtensions": "Extensions permeses: {authorizedExtensions}",
+    "@allowedExtensions": {
+        "placeholders": {
+            "authorizedExtensions": {
+                "type": "String"
+            }
+        }
+    },
+    "avatar": "Avatar",
+    "@avatar": {},
+    "avatarDeleted": "Avatar suprimit",
+    "@avatarDeleted": {},
+    "banner": "Bàner",
+    "@banner": {},
+    "bannerUploadedSuccessfully": "El bàner s'ha carregat correctament",
+    "@bannerUploadedSuccessfully": {},
+    "cancelUpload": "Cancel·lar la càrrega",
+    "@cancelUpload": {},
+    "cancelUploadDescription": "Això aturarà la càrrega i suprimirà tot el progrés.",
+    "@cancelUploadDescription": {},
+    "captionsCount": "{captionsLength} subtítols",
+    "@captionsCount": {
+        "placeholders": {
+            "captionsLength": {
+                "type": "int"
+            }
+        }
+    },
+    "changeOwnership": "Canviar-ne la propietat",
+    "@changeOwnership": {},
+    "channelCreatedSuccessfully": "Canal creat correctament",
+    "@channelCreatedSuccessfully": {},
+    "channelDeletionDescription": "Això eliminarà els vídeos penjats en aquest canal i no podreu crear cap altre canal o compte amb el mateix nom ({videochannelName})!",
+    "@channelDeletionDescription": {
+        "placeholders": {
+            "videochannelName": {
+                "type": "String"
+            }
+        }
+    },
+    "channelDeletionHint": "Si us plau, escriviu el nom del canal de vídeo ({channelName}) per confirmar",
+    "@channelDeletionHint": {
+        "placeholders": {
+            "channelName": {
+                "type": "String"
+            }
+        }
+    },
+    "channelNameAlreadyExistsOnThisPlatform": "El nom del canal \"{name}\" ja existeix en aquesta plataforma.",
+    "@channelNameAlreadyExistsOnThisPlatform": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "chapterDeletionDescription": "De veritat voleu suprimir el capítol \"{chapterTitle}\"?",
+    "@chapterDeletionDescription": {
+        "placeholders": {
+            "chapterTitle": {
+                "type": "String"
+            }
+        }
+    },
+    "chapters": "Capítols",
+    "@chapters": {},
+    "chaptersCount": "{chaptersLength} capítols",
+    "@chaptersCount": {
+        "placeholders": {
+            "chaptersLength": {
+                "type": "int"
+            }
+        }
+    },
+    "chooseAFile": "Trieu un fitxer",
+    "@chooseAFile": {},
+    "confirmDeleteCaption": "Confirmeu que voleu suprimir el peu de foto «{languagename}»",
+    "@confirmDeleteCaption": {
+        "placeholders": {
+            "languagename": {
+                "type": "String"
+            }
+        }
+    },
+    "create": "Crear",
+    "@create": {},
+    "createChannel": "Crear un canal",
+    "@createChannel": {},
+    "createVideosLocalAccountMessage": "Per crear vídeos a PeerTube, cal connectar-se a una plataforma.",
+    "@createVideosLocalAccountMessage": {},
+    "creator": "Creador(a)",
+    "@creator": {},
+    "currentEditors": "Editor(e)s actuals",
+    "@currentEditors": {},
+    "currentFile": "Fitxer actual",
+    "@currentFile": {},
+    "deleteTheChannel": "Suprimir el canal",
+    "@deleteTheChannel": {},
+    "deleteTheVideo": "Suprimir el vídeo",
+    "@deleteTheVideo": {},
+    "deleteVideoConfirmation": "Confirmeu que voleu suprimir aquest vídeo? Aquesta acció no es pot desfer.",
+    "@deleteVideoConfirmation": {},
+    "editChapter": "Editar el capítol",
+    "@editChapter": {},
+    "editors": "Editor(e)s",
+    "@editors": {},
+    "editorsCan": "Els(les) editor(e)s poden:",
+    "@editorsCan": {},
+    "editTitle": "Editar {title}",
+    "@editTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "exampleMyChannel": "Exemple: el_meu_canal",
+    "@exampleMyChannel": {},
+    "exceededDailyQuotaMessage": "Aquest fitxer té una mida de {filesize} però avui només us queda {storageRemaining}.",
+    "@exceededDailyQuotaMessage": {
+        "placeholders": {
+            "filesize": {
+                "type": "String"
+            },
+            "storageRemaining": {
+                "type": "String"
+            }
+        }
+    },
+    "exceededQuotaMessage": "Aquest fitxer té {filesize} però només us queda {storageRemaining}.",
+    "@exceededQuotaMessage": {
+        "placeholders": {
+            "filesize": {
+                "type": "String"
+            },
+            "storageRemaining": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToUploadBanner": "No s'ha pogut carregar el bàner: {error}",
+    "@failedToUploadBanner": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "featureUnavailable": "Funció no disponible",
+    "@featureUnavailable": {},
+    "fileTooLarge": "Fitxer massa gran: {fileSize}.",
+    "@fileTooLarge": {
+        "placeholders": {
+            "fileSize": {
+                "type": "String"
+            }
+        }
+    },
+    "goLive": "Fer un directe",
+    "@goLive": {},
+    "imageDeletedSuccessfully": "La imatge s'ha suprimit correctament",
+    "@imageDeletedSuccessfully": {},
+    "imageDeletionFailed": "No s'ha pogut eliminar la imatge",
+    "@imageDeletionFailed": {},
+    "images": "Imatges",
+    "@images": {},
+    "importFromUrl": "Importar des d'URL",
+    "@importFromUrl": {},
+    "informations": "Informacions",
+    "@informations": {},
+    "invalidFormatVideoChannelName": "El nom ha de ser alfanumèric en minúscules; es permeten punts i subratllats.",
+    "@invalidFormatVideoChannelName": {},
+    "lastChannelDeletionError": "No és possible suprimir el vostre darrer canal.",
+    "@lastChannelDeletionError": {},
+    "loginRequired": "Cal iniciar sessió",
+    "@loginRequired": {},
+    "logInToAPlatform": "Iniciar sessió a una plataforma",
+    "@logInToAPlatform": {},
+    "manage": "Gestionar",
+    "@manage": {},
+    "manageChannel": "Gestionar canal",
+    "@manageChannel": {},
+    "manageTheChannel": "Gestionar el canal",
+    "@manageTheChannel": {},
+    "maximumAllowedSize": "Mida màxima permesa: {maxSize}",
+    "@maximumAllowedSize": {
+        "placeholders": {
+            "maxSize": {
+                "type": "String"
+            }
+        }
+    },
+    "myChannels": "Els meus canals",
+    "@myChannels": {},
+    "myVideos": "Els meus vídeos",
+    "@myVideos": {},
+    "nameDoesNotMatch": "El nom no coincideix.",
+    "@nameDoesNotMatch": {},
+    "newVideo": "Nou vídeo",
+    "@newVideo": {},
+    "newVideoChannel": "Nou canal de vídeo",
+    "@newVideoChannel": {},
+    "noBannerSet": "No s'ha establert cap bàner",
+    "@noBannerSet": {},
+    "noCaptionAdded": "No s'ha afegit cap subtítol",
+    "@noCaptionAdded": {},
+    "noChaptersAdded": "No s'han afegit capítols",
+    "@noChaptersAdded": {},
+    "noEditorsAtTheMoment": "No hi ha editor(e)s en aquest moment",
+    "@noEditorsAtTheMoment": {},
+    "noPlatformSelected": "No s'ha seleccionat cap plataforma",
+    "@noPlatformSelected": {},
+    "notSet": "No definit",
+    "@notSet": {},
+    "noUploadLimits": "Sense límits de càrrega.",
+    "@noUploadLimits": {},
+    "noVideosHaveBeenUploadedYet": "Encara no s'ha penjat cap vídeo.",
+    "@noVideosHaveBeenUploadedYet": {},
+    "owner": "Propietari(a)",
+    "@owner": {},
+    "pauseUpload": "Pausar la càrrega",
+    "@pauseUpload": {},
+    "preview": "Vista prèvia",
+    "@preview": {},
+    "publish": "Publicar",
+    "@publish": {},
+    "publishVideosInThisChannel": "• Publicar vídeos en aquest canal",
+    "@publishVideosInThisChannel": {},
+    "quotaExceeded": "Quota superada",
+    "@quotaExceeded": {},
+    "recordAVideo": "Gravar un vídeo",
+    "@recordAVideo": {},
+    "removeAvatar": "Eliminar l'avatar",
+    "@removeAvatar": {},
+    "removeBanner": "Eliminar el bàner",
+    "@removeBanner": {},
+    "replace": "Substituir",
+    "@replace": {},
+    "resumeUpload": "Reprendre la càrrega",
+    "@resumeUpload": {},
+    "retry": "Tornar-ho a intentar",
+    "@retry": {},
+    "save": "Desar",
+    "@save": {},
+    "thisFeatureIsNotAvailableYet": "Aquesta funció encara no està disponible.",
+    "@thisFeatureIsNotAvailableYet": {},
+    "thisFileTypeIsNotAllowed": "Aquest tipus de fitxer no està permès.",
+    "@thisFileTypeIsNotAllowed": {},
+    "thisTimecodeAlreadyExists": "Aquest codi de temps ja existeix",
+    "@thisTimecodeAlreadyExists": {},
+    "timecodeExceedsVideoDuration": "El codi de temps supera la durada del vídeo",
+    "@timecodeExceedsVideoDuration": {},
+    "title": "Títol",
+    "@title": {},
+    "toUseThisFeatureGoToThePeertubeWebApplication": "Per utilitzar aquesta funció aneu a l'aplicació web de Peertube.",
+    "@toUseThisFeatureGoToThePeertubeWebApplication": {},
+    "update": "Actualització",
+    "@update": {},
+    "updateAvatar": "Actualitzar l'avatar",
+    "@updateAvatar": {},
+    "updateBanner": "Actualitzar el bàner",
+    "@updateBanner": {},
+    "uplaodANewBanner": "Pujar un bàner nou",
+    "@uplaodANewBanner": {},
+    "uploadANewAvatar": "Pujar un avatar nou",
+    "@uploadANewAvatar": {},
+    "uploadCanceled": "Pujada cancel·lada",
+    "@uploadCanceled": {},
+    "uploadFailed": "La pujada ha fallat",
+    "@uploadFailed": {},
+    "uploadFile": "Pujar fitxer",
+    "@uploadFile": {},
+    "uploadInProgress": "Pujada en curs ⋅ {progress}%",
+    "@uploadInProgress": {
+        "placeholders": {
+            "progress": {
+                "type": "String"
+            }
+        }
+    },
+    "uploadInProgressError": "Hi ha com a mínim una càrrega en curs al compte actual. No podeu canviar de compte fins que totes les càrregues s'hagin completat, pausat o cancel·lat.",
+    "@uploadInProgressError": {},
+    "uploadPaused": "Pujada en pausa",
+    "@uploadPaused": {},
+    "videoDeletedSuccessfully": "El vídeo s'ha suprimit correctament",
+    "@videoDeletedSuccessfully": {},
+    "viewAllMyChannels": "Veure tots els meus canals",
+    "@viewAllMyChannels": {},
+    "viewChannelActivity": "Veure l'activitat del canal",
+    "@viewChannelActivity": {},
+    "viewVideoActivity": "Veure l'activitat de vídeo",
+    "@viewVideoActivity": {},
+    "youHaveRemainingToday": "Us queden {storageInBytes} avui.",
+    "@youHaveRemainingToday": {
+        "placeholders": {
+            "storageInBytes": {
+                "type": "String"
+            }
+        }
+    },
+    "youHaveStorageRemaining": "Us queden {storageInBytes}.",
+    "@youHaveStorageRemaining": {
+        "placeholders": {
+            "storageInBytes": {
+                "type": "String"
+            }
+        }
+    },
+    "youHaveTotalRemainingIncludingDailyToday": "Us queden {totalStorageInBytes}, incloent-hi {dailyStorageInBytes} d'avui.",
+    "@youHaveTotalRemainingIncludingDailyToday": {
+        "placeholders": {
+            "totalStorageInBytes": {
+                "type": "String"
+            },
+            "dailyStorageInBytes": {
+                "type": "String"
+            }
+        }
+    },
+    "yourQuotaIsExhausted": "La vostra quota s'ha esgotat.",
+    "@yourQuotaIsExhausted": {},
+    "manageUpdateOrDeleteVideosCommentsPlaylistsOfThisChannel": "• Gestionar, actualitzar o suprimir vídeos, comentaris i llistes de reproducció d'aquest canal",
+    "@manageUpdateOrDeleteVideosCommentsPlaylistsOfThisChannel": {},
+    "addOrDeleteChannelSynchronization": "• Afegir o suprimir la sincronització de canals",
+    "@addOrDeleteChannelSynchronization": {},
+    "updateInformationOfThisChannelTitleDescriptionBanner": "• Actualitzar la informació d'aquest canal (títol, descripció, bàner…)",
+    "@updateInformationOfThisChannelTitleDescriptionBanner": {},
+    "butEditorsCannot": "Però els(les) editor(e)s no poden:",
+    "@butEditorsCannot": {},
+    "deleteTheChannelEditor": "• Eliminar el canal",
+    "@deleteTheChannelEditor": {},
+    "addOrRemoveOtherEditors": "• Afegir o eliminar altres editor(e)s",
+    "@addOrRemoveOtherEditors": {},
+    "selectAVideoChannel": "Seleccioneu un canal de vídeo",
+    "@selectAVideoChannel": {},
+    "startUpload": "Iniciar la càrrega",
+    "@startUpload": {},
+    "channelSelection": "Selecció de canals",
+    "@channelSelection": {},
+    "publishMyVideo": "Publicar el meu vídeo",
+    "@publishMyVideo": {},
+    "noThumbnailSet": "No s'ha definit cap miniatura",
+    "@noThumbnailSet": {},
+    "deleteImage": "Suprimir la imatge",
+    "@deleteImage": {},
+    "uploadImage": "Pujar una imatge",
+    "@uploadImage": {},
+    "changeImage": "Canviar la imatge",
+    "@changeImage": {},
+    "willBeCreatedOnSave": "Es crearà en desar",
+    "@willBeCreatedOnSave": {},
+    "willBeDeletedOnSave": "S'eliminarà en desar",
+    "@willBeDeletedOnSave": {},
+    "willBeUpdatedOnSave": "S'actualitzarà en desar",
+    "@willBeUpdatedOnSave": {},
+    "timecodeMmSsOrHhMmSs": "Codi de temps (MM:SS o HH:MM:SS)",
+    "@timecodeMmSsOrHhMmSs": {},
+    "updateVideo": "Actualitzar el vídeo",
+    "@updateVideo": {},
+    "noTags": "Cap etiqueta",
+    "@noTags": {},
+    "manageTags": "Gestionar les etiquetes",
+    "@manageTags": {},
+    "twoTo30Characters": "2-30 caràcters",
+    "@twoTo30Characters": {},
+    "maximumOf5TagsReached": "S'ha arribat al màxim de 5 etiquetes",
+    "@maximumOf5TagsReached": {},
+    "tagMustBeBetween2And30CharactersLong": "L'etiqueta ha de tenir entre 2 i 30 caràcters",
+    "@tagMustBeBetween2And30CharactersLong": {},
+    "thisTagHasAlreadyBeenAdded": "Aquesta etiqueta ja s'ha afegit",
+    "@thisTagHasAlreadyBeenAdded": {},
+    "addedTags": "Etiquetes afegides ({totalTags}/5):",
+    "@addedTags": {
+        "placeholders": {
+            "totalTags": {
+                "type": "int"
+            }
+        }
+    },
+    "videoPassword": "Contrasenya de vídeo",
+    "@videoPassword": {},
+    "enterAPasswordToProtectYourVideo": "Introduïu una contrasenya per protegir el vídeo",
+    "@enterAPasswordToProtectYourVideo": {},
+    "thePasswordMustContainAtLeast2Characters": "La contrasenya ha de tenir com a mínim 2 caràcters.",
+    "@thePasswordMustContainAtLeast2Characters": {},
+    "enterTheVideoTitle": "Introduïu el títol del vídeo",
+    "@enterTheVideoTitle": {},
+    "theTitleMustBeBetween3And120CharactersLong": "El títol ha de tenir entre 3 i 120 caràcters.",
+    "@theTitleMustBeBetween3And120CharactersLong": {},
+    "enterADescription": "Introduïu una descripció",
+    "@enterADescription": {},
+    "licence": "Llicència",
+    "@licence": {},
+    "noLicence": "Cap llicència",
+    "@noLicence": {},
+    "noPrivacy": "Sense privacitat",
+    "@noPrivacy": {},
+    "category": "Categoria",
+    "@category": {},
+    "noCategory": "Cap categoria",
+    "@noCategory": {},
+    "noLanguage": "Cap idioma",
+    "@noLanguage": {},
+    "theVideoFileNoLongerExists": "El fitxer de vídeo ja no existeix",
+    "@theVideoFileNoLongerExists": {},
+    "loadingVideo": "Carregant el vídeo…",
+    "@loadingVideo": {},
+    "unvailableStudioDescription": "Voleu retallar aquest vídeo? Afegir una introducció? Utilitzeu PeerTube al vostre navegador mentre aquestes funcions s'afegeixen a l'aplicació.",
+    "@unvailableStudioDescription": {},
+    "newEditor": "Nou(va) editor(a)",
+    "@newEditor": {},
+    "removeCollaborator": "Eliminar col·laborador(a)",
+    "@removeCollaborator": {},
+    "confirmColabDeletionPending": "Confirmeu que voleu eliminar {collaboratorName} com a col·laborador(a)?",
+    "@confirmColabDeletionPending": {
+        "placeholders": {
+            "collaboratorName": {
+                "type": "String"
+            }
+        }
+    },
+    "invitationSent": "Invitació enviada",
+    "@invitationSent": {},
+    "editor": "Editor(a)",
+    "@editor": {},
+    "languageWord": "Idioma",
+    "@languageWord": {}
+}
