@@ -33,7 +33,7 @@ class _AddPlatformScreenState extends ConsumerState<AddPlatformScreen> {
     }
     late Uri url;
     try {
-      if (!RegExp(r'^[a-zA-Z0-9.-]+$').hasMatch(input)) {
+      if (!RegExp(r'^[a-zA-Z0-9.-:]+$').hasMatch(input)) {
         throw Exception('Invalid URL');
       }
       url = Uri.https(input);
@@ -46,7 +46,9 @@ class _AddPlatformScreenState extends ConsumerState<AddPlatformScreen> {
     }
 
     try {
-      final config = await ref.read(configDatasourceProvider).config(url.host);
+      final config = await ref
+          .read(configDatasourceProvider)
+          .config(url.authority);
 
       if (context.mounted) {
         onTapPlatform(
@@ -54,7 +56,7 @@ class _AddPlatformScreenState extends ConsumerState<AddPlatformScreen> {
           ref,
           version: config.serverVersion,
           name: config.instance.name,
-          host: url.host,
+          host: url.authority,
           avatarUrl: (config.instance.avatars?.isNotEmpty ?? false)
               ? url.resolve(config.instance.avatars!.first.path).toString()
               : null,
