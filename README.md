@@ -26,9 +26,8 @@
 
 | 首页浏览 | 播放详情 | 个人中心 |
 | :----: | :----: | :----: |
-| <img src="screenshots/home.png" width="200"/> | <img src="screenshots/player.png" width="200"/> | <img src="screenshots/profile.png" width="200"/> |
+| <img src="doc/home.png" width="200"/> | <img src="doc/player.png" width="200"/> | <img src="doc/profile.png" width="200"/> |
 
-*(请替换上方图片链接为实际截图)*
 
 ## 📥 下载安装
 
@@ -39,7 +38,11 @@
 
 ## 🛠️ 本地构建与开发
 
-本项目基于 **React Native** 开发，构建前请确保环境已安装 Node.js, Yarn 和 React Native 环境。
+本项目基于 **Flutter** 开发，构建前请确保环境已安装 Flutter SDK 和相应的 Android/iOS 开发环境。
+
+**环境要求：**
+*   Flutter SDK: `>=3.38.4`
+*   Dart SDK: `>=3.8.1 <4.0.0`
 
 1.  **克隆仓库**
     ```bash
@@ -47,18 +50,26 @@
     cd your-repo-name
     ```
 
-2.  **安装依赖**
+2.  **获取依赖**
     ```bash
-    yarn install
+    flutter pub get
     ```
 
-3.  **运行项目**
+3.  **代码生成**
+    本项目使用了 `build_runner` 和 `freezed` 等代码生成工具，以及 `flutter_localizations`。
+    初次运行或修改了相关文件后，需要执行以下命令生成代码：
     ```bash
-    # Android
-    yarn android
+    flutter pub run build_runner build --delete-conflicting-outputs
+    flutter gen-l10n
+    ```
 
-    # iOS
-    yarn ios
+4.  **运行项目**
+    ```bash
+    # 运行在连接的设备或模拟器上
+    flutter run
+
+    # 构建 APK
+    flutter build apk
     ```
 
 ## 🤝 贡献指南
