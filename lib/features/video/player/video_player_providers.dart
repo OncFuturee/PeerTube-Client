@@ -268,6 +268,12 @@ class MyVideoPlayerController extends _$MyVideoPlayerController {
     }
   }
 
+  Future<void> setPlaybackSpeed(double speed) async {
+    if (state != null) {
+      await state!.setPlaybackSpeed(speed);
+    }
+  }
+
   Future<void> changeResolution(VideoResolution resolution, Uri url) async {
     Duration? currentPosition;
     bool wasPlaying = false;

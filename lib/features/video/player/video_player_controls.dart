@@ -37,6 +37,12 @@ class _CustomControlsState extends ConsumerState<CustomControls> {
   int _totalSeekSeconds = 0;
   double _playbackSpeed = 1.0;
 
+  bool _isDraggingSeek = false;
+  Duration _dragStartPos = Duration.zero;
+  Duration _dragTargetPos = Duration.zero;
+  bool _isLongPressingSpeed = false;
+  double _preLongPressSpeed = 1.0;
+
   late final Throttler _volumeThrottler;
   late final Throttler _brightnessThrottler;
 
@@ -81,6 +87,11 @@ class _CustomControlsState extends ConsumerState<CustomControls> {
     return GestureDetector(
       onTap: () => showControlsNotifier.showTemporarily(),
       onDoubleTapDown: _handleDoubleTap,
+      onHorizontalDragStart: _onHorizontalDragStart,
+      onHorizontalDragUpdate: _onHorizontalDragUpdate,
+      onHorizontalDragEnd: _onHorizontalDragEnd,
+      onLongPressStart: _onLongPressStart,
+      onLongPressEnd: _onLongPressEnd,
       onVerticalDragUpdate: widget.isFullScreen
           ? (details) => _onVerticalDragUpdate(details, context)
           : null,
@@ -125,6 +136,8 @@ class _CustomControlsState extends ConsumerState<CustomControls> {
           _buildSeekAnimation(),
           _buildBrightnessAnimation(),
           _buildVolumeAnimation(),
+          _buildDragSeekOverlay(),
+          _buildSpeedUpOverlay(),
         ],
       ),
     );
@@ -186,6 +199,111 @@ class _CustomControlsState extends ConsumerState<CustomControls> {
           : ref.read(myVideoPlayerControllerProvider.notifier).play();
       ref.read(showControlsProvider.notifier).showTemporarily();
     }
+  }
+
+  void _onHorizontalDragStart(DragStartDetails details) {
+    if (!widget.videoPlayerController.value.isInitialized) return;
+    _dragStartPos = widget.videoPlayerController.value.position;
+    _dragTargetPos = _dragStartPos;
+    setState(() {
+      _isDraggingSeek = true;
+    });
+  }
+
+  void _onHorizontalDragUpdate(DragUpdateDetails details) {
+    if (!_isDraggingSeek) return;
+    final totalDuration = widget.videoPlayerController.value.duration;
+    
+    // Sensitivity: 5px = 1s.
+    final deltaSeconds = (details.primaryDelta ?? 0) / 5;
+    
+    Duration newPos = _dragTargetPos + Duration(milliseconds: (deltaSeconds * 1000).toInt());
+    
+    if (newPos < Duration.zero) newPos = Duration.zero;
+    if (newPos > totalDuration) newPos = totalDuration;
+    
+    setState(() {
+      _dragTargetPos = newPos;
+    });
+  }
+
+  void _onHorizontalDragEnd(DragEndDetails details) {
+    if (!_isDraggingSeek) return;
+    ref.read(myVideoPlayerControllerProvider.notifier).seekTo(_dragTargetPos);
+    setState(() {
+      _isDraggingSeek = false;
+    });
+  }
+
+  void _onLongPressStart(LongPressStartDetails details) {
+    if (!widget.videoPlayerController.value.isPlaying) return;
+    _preLongPressSpeed = widget.videoPlayerController.value.playbackSpeed;
+    ref.read(myVideoPlayerControllerProvider.notifier).setPlaybackSpeed(2.0);
+    setState(() {
+      _isLongPressingSpeed = true;
+    });
+  }
+
+  void _onLongPressEnd(LongPressEndDetails details) {
+    if (!_isLongPressingSpeed) return;
+    ref.read(myVideoPlayerControllerProvider.notifier).setPlaybackSpeed(_preLongPressSpeed);
+    setState(() {
+      _isLongPressingSpeed = false;
+    });
+  }
+
+  Widget _buildDragSeekOverlay() {
+    return Positioned.fill(
+      child: IgnorePointer(
+        child: AnimatedOpacity(
+          opacity: _isDraggingSeek ? 1.0 : 0.0,
+          duration: const Duration(milliseconds: 200),
+          child: Container(
+            color: Colors.black45,
+            child: Center(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                   Text(
+                     '${formatDuration(_dragTargetPos)} / ${formatDuration(widget.videoPlayerController.value.duration)}',
+                     style: const TextStyle(
+                       color: Colors.white,
+                       fontSize: 24,
+                       fontWeight: FontWeight.bold,
+                     ),
+                   ),
+                   const SizedBox(height: 8),
+                   const Text(
+                     'Slide to seek',
+                     style: TextStyle(color: Colors.white70),
+                   ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _buildSpeedUpOverlay() {
+    return Positioned(
+      top: 50,
+      left: 0,
+      right: 0,
+      child: IgnorePointer(
+        child: AnimatedOpacity(
+          opacity: _isLongPressingSpeed ? 1.0 : 0.0,
+          duration: const Duration(milliseconds: 200),
+          child: Column(
+             children: [
+               const Icon(LucideIcons.fastForward, color: Colors.white, size: 30),
+               const Text("2X Speed", style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold)),
+             ],
+          ),
+        ),
+      ),
+    );
   }
 
   Widget _buildSeekAnimation() {
