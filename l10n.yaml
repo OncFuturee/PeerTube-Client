@@ -1,3 +1,4 @@
+# Use the command `flutter gen-l10n` to generate localization files.
 arb-dir: lib/l10n
 template-arb-file: app_en.arb
 output-localization-file: app_localizations.dart

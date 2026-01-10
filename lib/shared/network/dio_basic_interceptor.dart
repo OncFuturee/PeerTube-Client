@@ -50,6 +50,7 @@ class DioBasicInterceptor extends Interceptor {
           isSuccess: false,
         );
       }
+      return handler.next(err);
     } else if (err.response?.statusCode == HttpStatus.tooManyRequests) {
       CustomSnackbar.showWithoutContext(
         message:

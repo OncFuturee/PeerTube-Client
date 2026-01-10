@@ -51,7 +51,11 @@ class JoinpeertubeDatasource {
 
       if (response.statusCode == HttpStatus.ok) {
         List<dynamic> platformList = response.data['data'];
-        return PlatformJPT.fromJson(platformList.firstOrNull);
+        final platformData = platformList.firstOrNull;
+        if (platformData == null) {
+          return null;
+        }
+        return PlatformJPT.fromJson(platformData);
       } else {
         throw Exception(response.data['error']);
       }

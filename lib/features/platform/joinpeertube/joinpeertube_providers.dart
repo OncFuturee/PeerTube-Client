@@ -14,12 +14,16 @@ JoinpeertubeDatasource joinpeertubeDatasource(Ref ref) =>
 
 @riverpod
 Future<BasePlatform> platform(Ref ref, String host) async {
-  final platform = await ref
-      .read(joinpeertubeDatasourceProvider)
-      .getPlatform(host);
-  if (platform != null) {
-    return BasePlatform.fromPlatformJPT(platform);
+  try {
+    final config = await ref.read(configServerProvider(host: host).future);
+    return BasePlatform.fromConfigInstance(config.instance);
+  } catch (_) {
+    final platform = await ref
+        .read(joinpeertubeDatasourceProvider)
+        .getPlatform(host);
+    if (platform != null) {
+      return BasePlatform.fromPlatformJPT(platform);
+    }
+    rethrow;
   }
-  final config = await ref.read(configServerProvider(host: host).future);
-  return BasePlatform.fromConfigInstance(config.instance);
 }

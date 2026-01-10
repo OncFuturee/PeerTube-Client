@@ -114,7 +114,12 @@ class ConnectivityChanges extends _$ConnectivityChanges {
 
 typedef ConnectivityStatus = ({bool isOnline, AppLifecycleState? appState});
 
-final _internetCheckUris = [Uri.parse('https://joinpeertube.org/')];
+final _internetCheckUris = [
+  Uri.parse('https://www.baidu.com'),
+  Uri.parse('https://www.google.com'),
+  Uri.parse('https://1.1.1.1'),
+  Uri.parse('https://joinpeertube.org/')
+];
 
 /// Checks if the device is online by making a HEAD request to a list of URIs.
 Future<bool> isOnline(

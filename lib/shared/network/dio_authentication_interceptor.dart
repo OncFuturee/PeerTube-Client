@@ -33,7 +33,9 @@ class DioAuthenticationInterceptor extends Interceptor {
     final defaultHeaders = await getBasicHeaders(headers: headers);
 
     final account = await asyncAccount;
-    if (!account.isLocal && Uri.parse(url).host == account.host) {
+    final uri = Uri.parse(url);
+    if (!account.isLocal &&
+        (uri.host == account.host || uri.authority == account.host)) {
       final token = await auth.getAccessToken(account);
       if (token != null) {
         defaultHeaders[HttpHeaders.authorizationHeader] =

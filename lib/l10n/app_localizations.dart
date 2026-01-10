@@ -26,6 +26,7 @@ import 'app_localizations_sv.dart';
 import 'app_localizations_th.dart';
 import 'app_localizations_tr.dart';
 import 'app_localizations_vi.dart';
+import 'app_localizations_zh.dart';
 
 // ignore_for_file: type=lint
 
@@ -136,6 +137,7 @@ abstract class AppLocalizations {
     Locale('th'),
     Locale('tr'),
     Locale('vi'),
+    Locale('zh'),
   ];
 
   /// No description provided for @abkhazian.
@@ -5126,6 +5128,7 @@ class _AppLocalizationsDelegate
     'th',
     'tr',
     'vi',
+    'zh',
   ].contains(locale.languageCode);
 
   @override
@@ -5197,6 +5200,8 @@ AppLocalizations lookupAppLocalizations(Locale locale) {
       return AppLocalizationsTr();
     case 'vi':
       return AppLocalizationsVi();
+    case 'zh':
+      return AppLocalizationsZh();
   }
 
   throw FlutterError(

@@ -63,7 +63,10 @@ class SelectedVideoDetails extends _$SelectedVideoDetails {
     int? endTime,
   }) async {
     final account = await ref.read(currentConnectedAccountProvider.future);
-    if (url != null && !account.isLocal && url.host != account.host) {
+    if (url != null &&
+        !account.isLocal &&
+        url.host != account.host &&
+        url.authority != account.host) {
       final result = await ref
           .read(searchServiceProvider)
           .searchWithUri(account: account, uri: url);

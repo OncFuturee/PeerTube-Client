@@ -1,0 +1,2167 @@
+{
+    "abkhazian": "阿布哈兹语",
+    "@abkhazian": {},
+    "about": "关于",
+    "@about": {},
+    "aboutInstanceName": "关于 {instanceName}",
+    "@aboutInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "aboutPeertube": "关于 PeerTube",
+    "@aboutPeertube": {},
+    "accessAccountSettings": "访问账户设置",
+    "@accessAccountSettings": {},
+    "accountAlreadyLoggedIn": "此账户已在此设备上登录。",
+    "@accountAlreadyLoggedIn": {},
+    "accountFederatedFromThisPlatform": "联合自此平台的账户：",
+    "@accountFederatedFromThisPlatform": {},
+    "accountManagement": "账户管理",
+    "@accountManagement": {},
+    "accountsDescription": "您也可以连接到您的平台。连接账户允许您与其他设备和网页端同步，确保内容的一致访问。此外，连接到平台还能让您享受订阅管理和发表评论等功能。",
+    "@accountsDescription": {},
+    "activeAccount": "当前账户",
+    "@activeAccount": {},
+    "activePlatform": "当前平台",
+    "@activePlatform": {},
+    "activism": "行动主义",
+    "@activism": {},
+    "add": "添加",
+    "@add": {},
+    "addACaption": "添加字幕",
+    "@addACaption": {},
+    "addAChapter": "添加章节",
+    "@addAChapter": {},
+    "addAnAccount": "添加账户",
+    "@addAnAccount": {},
+    "addAnotherPlatform": "添加另一个平台",
+    "@addAnotherPlatform": {},
+    "addAPlatform": "添加平台",
+    "@addAPlatform": {},
+    "addAPlatformWithItsUrl": "使用 URL 添加平台",
+    "@addAPlatformWithItsUrl": {},
+    "addComment": "添加评论...",
+    "@addComment": {},
+    "addEditor": "添加编辑者",
+    "@addEditor": {},
+    "advancedSettings": "高级设置",
+    "@advancedSettings": {},
+    "afar": "阿法尔语",
+    "@afar": {},
+    "afrikaans": "南非荷兰语",
+    "@afrikaans": {},
+    "akan": "阿坎语",
+    "@akan": {},
+    "albanian": "阿尔巴尼亚语",
+    "@albanian": {},
+    "allowedExtensions": "允许的扩展名：{authorizedExtensions}",
+    "@allowedExtensions": {
+        "placeholders": {
+            "authorizedExtensions": {
+                "type": "String"
+            }
+        }
+    },
+    "americanSignLanguage": "美国手语",
+    "@americanSignLanguage": {},
+    "amharic": "阿姆哈拉语",
+    "@amharic": {},
+    "anEmailHasBeenSent": "已向 {email} 发送了一封包含重置密码说明的邮件。",
+    "@anEmailHasBeenSent": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "animals": "动物",
+    "@animals": {},
+    "apply": "应用",
+    "@apply": {},
+    "arabic": "阿拉伯语",
+    "@arabic": {},
+    "aragonese": "阿拉贡语",
+    "@aragonese": {},
+    "armenian": "亚美尼亚语",
+    "@armenian": {},
+    "art": "艺术",
+    "@art": {},
+    "assamese": "阿萨姆语",
+    "@assamese": {},
+    "audioOnly": "仅音频",
+    "@audioOnly": {},
+    "austrianSignLanguage": "奥地利手语",
+    "@austrianSignLanguage": {},
+    "auto": "自动",
+    "@auto": {},
+    "automaticallyPlayVideos": "自动播放视频",
+    "@automaticallyPlayVideos": {},
+    "automaticallyPlayVideosDescription": "进入视频页面时直接开始播放视频。",
+    "@automaticallyPlayVideosDescription": {},
+    "autoPlayVideoSettingUpdated": "自动播放设置已更新",
+    "@autoPlayVideoSettingUpdated": {},
+    "avaric": "阿瓦尔语",
+    "@avaric": {},
+    "avatar": "头像",
+    "@avatar": {},
+    "avatarDeleted": "头像已删除",
+    "@avatarDeleted": {},
+    "avatarUploadedSuccessfully": "头像上传成功！",
+    "@avatarUploadedSuccessfully": {},
+    "aymara": "艾马拉语",
+    "@aymara": {},
+    "azerbaijani": "阿塞拜疆语",
+    "@azerbaijani": {},
+    "back": "返回",
+    "@back": {},
+    "backToExplore": "返回探索",
+    "@backToExplore": {},
+    "bambara": "班巴拉语",
+    "@bambara": {},
+    "banner": "横幅",
+    "@banner": {},
+    "bannerUploadedSuccessfully": "横幅上传成功",
+    "@bannerUploadedSuccessfully": {},
+    "bashkir": "巴什基尔语",
+    "@bashkir": {},
+    "basque": "巴斯克语",
+    "@basque": {},
+    "belarusian": "白俄罗斯语",
+    "@belarusian": {},
+    "bengali": "孟加拉语",
+    "@bengali": {},
+    "bestMatch": "最佳匹配",
+    "@bestMatch": {},
+    "bislama": "比斯拉马语",
+    "@bislama": {},
+    "bookmarkedPlatforms": "已收藏的平台",
+    "@bookmarkedPlatforms": {},
+    "bosnian": "波斯尼亚语",
+    "@bosnian": {},
+    "brazilianSignLanguage": "巴西手语",
+    "@brazilianSignLanguage": {},
+    "breaksServerRules": "违反服务器规则",
+    "@breaksServerRules": {},
+    "breaksServerRulesDescription": "任何不包含在上述内容中，但违反了服务器服务条款、行为准则或一般规则的内容。",
+    "@breaksServerRulesDescription": {},
+    "breton": "布列塔尼语",
+    "@breton": {},
+    "brightness": "亮度",
+    "@brightness": {},
+    "britishSignLanguage": "英国手语",
+    "@britishSignLanguage": {},
+    "bulgarian": "保加利亚语",
+    "@bulgarian": {},
+    "burmese": "缅甸语",
+    "@burmese": {},
+    "cancel": "取消",
+    "@cancel": {},
+    "cancelUpload": "取消上传",
+    "@cancelUpload": {},
+    "cancelUploadDescription": "这将停止上传并删除所有进度。",
+    "@cancelUploadDescription": {},
+    "cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": "无法将未分配给频道的播放列表设置为“公开”或“不列出”。",
+    "@cannotSetPublicOrUnlistedAPlaylistThatIsNotAssignedToAChannel": {},
+    "captionReportDescription": "以上内容仅在字幕中可见（请描述具体情况）。",
+    "@captionReportDescription": {},
+    "captions": "字幕",
+    "@captions": {},
+    "captionsCount": "{captionsLength} 个字幕",
+    "@captionsCount": {
+        "placeholders": {
+            "captionsLength": {
+                "type": "int"
+            }
+        }
+    },
+    "catalan": "加泰罗尼亚语",
+    "@catalan": {},
+    "categories": "分类",
+    "@categories": {},
+    "chamorro": "查莫罗语",
+    "@chamorro": {},
+    "changeEmail": "更改邮箱",
+    "@changeEmail": {},
+    "changeOwnership": "转让所有权",
+    "@changeOwnership": {},
+    "changePassword": "更改密码",
+    "@changePassword": {},
+    "channelCreatedSuccessfully": "频道创建成功",
+    "@channelCreatedSuccessfully": {},
+    "channelDeletionDescription": "这将删除该频道上传的所有视频，且您将无法再创建同名 ({videochannelName}) 的频道或账户！",
+    "@channelDeletionDescription": {
+        "placeholders": {
+            "videochannelName": {
+                "type": "String"
+            }
+        }
+    },
+    "channelDeletionHint": "请输入视频频道名称 ({channelName}) 以确认",
+    "@channelDeletionHint": {
+        "placeholders": {
+            "channelName": {
+                "type": "String"
+            }
+        }
+    },
+    "channelName": "频道名称",
+    "@channelName": {},
+    "channelNameAlreadyExistsOnThisPlatform": "频道名称 \"{name}\" 已在此平台上存在。",
+    "@channelNameAlreadyExistsOnThisPlatform": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "channels": "频道",
+    "@channels": {},
+    "chapterDeletionDescription": "您确定要删除章节 \"{chapterTitle}\" 吗？",
+    "@chapterDeletionDescription": {
+        "placeholders": {
+            "chapterTitle": {
+                "type": "String"
+            }
+        }
+    },
+    "chapters": "章节",
+    "@chapters": {},
+    "chaptersCount": "{chaptersLength} 个章节",
+    "@chaptersCount": {
+        "placeholders": {
+            "chaptersLength": {
+                "type": "int"
+            }
+        }
+    },
+    "chechen": "车臣语",
+    "@chechen": {},
+    "chinese": "中文",
+    "@chinese": {},
+    "chineseSignLanguage": "中国手语",
+    "@chineseSignLanguage": {},
+    "chooseAFile": "选择文件",
+    "@chooseAFile": {},
+    "chooseFromGallery": "从相册选择",
+    "@chooseFromGallery": {},
+    "chuvash": "楚瓦什语",
+    "@chuvash": {},
+    "close": "关闭",
+    "@close": {},
+    "closeVideo": "关闭视频",
+    "@closeVideo": {},
+    "comedy": "喜剧",
+    "@comedy": {},
+    "comment": "评论",
+    "@comment": {},
+    "comments": "评论",
+    "@comments": {},
+    "confirm": "确认",
+    "@confirm": {},
+    "confirmation": "确认",
+    "@confirmation": {},
+    "confirmDeleteCaption": "您确定要删除字幕 '{languagename}' 吗",
+    "@confirmDeleteCaption": {
+        "placeholders": {
+            "languagename": {
+                "type": "String"
+            }
+        }
+    },
+    "confirmNewPassword": "确认新密码",
+    "@confirmNewPassword": {},
+    "connect": "连接",
+    "@connect": {},
+    "connectedAccountDescriptionAppbarDialog": "想订阅频道？想在电脑上访问历史记录？在您选择的 PeerTube 平台上创建一个账户吧！",
+    "@connectedAccountDescriptionAppbarDialog": {},
+    "connectionSettings": "连接设置",
+    "@connectionSettings": {},
+    "content": "内容",
+    "@content": {},
+    "contentLanguages": "内容语言",
+    "@contentLanguages": {},
+    "contentLanguagesDescription": "仅显示以下语言/字幕的视频",
+    "@contentLanguagesDescription": {},
+    "contentSettings": "内容设置",
+    "@contentSettings": {},
+    "copyright": "版权",
+    "@copyright": {},
+    "copyrightDescription": "违反服务器必须遵守的地区法律的版权。",
+    "@copyrightDescription": {},
+    "cornish": "康沃尔语",
+    "@cornish": {},
+    "corsican": "科西嘉语",
+    "@corsican": {},
+    "create": "创建",
+    "@create": {},
+    "createAPlaylist": "创建播放列表",
+    "@createAPlaylist": {},
+    "createChannel": "创建频道",
+    "@createChannel": {},
+    "createVideosLocalAccountMessage": "要在 PeerTube 上创作视频，您需要连接到一个平台。",
+    "@createVideosLocalAccountMessage": {},
+    "creator": "创作者",
+    "@creator": {},
+    "cree": "克里语",
+    "@cree": {},
+    "croatian": "克罗地亚语",
+    "@croatian": {},
+    "currentEditors": "当前编辑者",
+    "@currentEditors": {},
+    "currentFile": "当前文件",
+    "@currentFile": {},
+    "currentLives": "正在直播",
+    "@currentLives": {},
+    "currentPassword": "当前密码",
+    "@currentPassword": {},
+    "czech": "捷克语",
+    "@czech": {},
+    "czechSignLanguage": "捷克手语",
+    "@czechSignLanguage": {},
+    "danish": "丹麦语",
+    "@danish": {},
+    "danishSignLanguage": "丹麦手语",
+    "@danishSignLanguage": {},
+    "darkTheme": "深色主题",
+    "@darkTheme": {},
+    "daysAgo": "{number} 天前",
+    "@daysAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "defaultPath": "默认路径",
+    "@defaultPath": {},
+    "defineMyInterests": "定义我的兴趣",
+    "@defineMyInterests": {},
+    "delete": "删除",
+    "@delete": {},
+    "deleteAccount": "删除账户",
+    "@deleteAccount": {},
+    "deleteAll": "全部删除？",
+    "@deleteAll": {},
+    "deleteAllConfirmation": "您确定要删除所有项目吗？",
+    "@deleteAllConfirmation": {},
+    "deleted": "已删除",
+    "@deleted": {},
+    "deleteElement": "删除 {elementName}？",
+    "@deleteElement": {
+        "placeholders": {
+            "elementName": {
+                "type": "String"
+            }
+        }
+    },
+    "deleteElementConfirmation": "您确定要移除此项目吗？",
+    "@deleteElementConfirmation": {},
+    "deleteFromDownloads": "从下载中删除",
+    "@deleteFromDownloads": {},
+    "deleteFromHistory": "从历史记录中删除",
+    "@deleteFromHistory": {},
+    "deletePlaylist": "删除播放列表",
+    "@deletePlaylist": {},
+    "deletePlaylistConfirmation": "您确定要删除此播放列表吗？",
+    "@deletePlaylistConfirmation": {},
+    "deleteTheChannel": "删除频道",
+    "@deleteTheChannel": {},
+    "deleteTheVideo": "删除视频",
+    "@deleteTheVideo": {},
+    "deleteThisAccount": "删除此账户",
+    "@deleteThisAccount": {},
+    "deleteVideoConfirmation": "您确定要删除此视频吗？此操作无法撤销。",
+    "@deleteVideoConfirmation": {},
+    "description": "描述",
+    "@description": {},
+    "descriptionIsRequired": "必须填写描述",
+    "@descriptionIsRequired": {},
+    "deselectAll": "取消全选",
+    "@deselectAll": {},
+    "dhivehi": "迪维希语",
+    "@dhivehi": {},
+    "disableClosedCaptions": "禁用字幕",
+    "@disableClosedCaptions": {},
+    "discoverContent": "发现内容",
+    "@discoverContent": {},
+    "discoverPlatforms": "发现平台",
+    "@discoverPlatforms": {},
+    "display": "显示",
+    "@display": {},
+    "displayName": "显示名称",
+    "@displayName": {},
+    "displayOnly": "仅显示：",
+    "@displayOnly": {},
+    "done": "完成",
+    "@done": {},
+    "downloadFailed": "下载失败",
+    "@downloadFailed": {},
+    "downloadHasCompletedSuccessfully": "“{videoName}” 下载成功。",
+    "@downloadHasCompletedSuccessfully": {
+        "placeholders": {
+            "videoName": {
+                "type": "String"
+            }
+        }
+    },
+    "downloading": "下载中...",
+    "@downloading": {},
+    "downloadingWithProgress": "下载中... {progress}%",
+    "@downloadingWithProgress": {
+        "placeholders": {
+            "progress": {
+                "type": "String"
+            }
+        }
+    },
+    "downloadIsNotEnabledForThisVideo": "此视频未启用下载。",
+    "@downloadIsNotEnabledForThisVideo": {},
+    "downloadPath": "下载路径",
+    "@downloadPath": {},
+    "downloads": "下载",
+    "@downloads": {},
+    "downloadSettings": "下载设置",
+    "@downloadSettings": {},
+    "downloadTheVideo": "下载视频",
+    "@downloadTheVideo": {},
+    "doYouReallyWantToDeleteThisComment": "您确定要删除此评论吗？",
+    "@doYouReallyWantToDeleteThisComment": {},
+    "duration": "时长",
+    "@duration": {},
+    "dutch": "荷兰语",
+    "@dutch": {},
+    "dzongkha": "宗卡语",
+    "@dzongkha": {},
+    "edit": "编辑",
+    "@edit": {},
+    "editChapter": "编辑章节",
+    "@editChapter": {},
+    "editors": "编辑者",
+    "@editors": {},
+    "editorsCan": "编辑者可以：",
+    "@editorsCan": {},
+    "editTitle": "编辑 {title}",
+    "@editTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "education": "教育",
+    "@education": {},
+    "email": "邮箱",
+    "@email": {},
+    "emailIsAwaitingEmailVerification": "{email} 等待邮箱验证",
+    "@emailIsAwaitingEmailVerification": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "emailUpdatedSuccessfully": "邮箱更新成功：请查看邮件以验证您的新邮箱。",
+    "@emailUpdatedSuccessfully": {},
+    "enableClosedCaptions": "启用字幕",
+    "@enableClosedCaptions": {},
+    "endOfPlaylist": "播放列表结束",
+    "@endOfPlaylist": {},
+    "english": "英语",
+    "@english": {},
+    "enterADescriptionAboutYourself": "输入关于您的描述",
+    "@enterADescriptionAboutYourself": {},
+    "enterAUrl": "输入主机名或 URL（例如 peertube.example.com 或 https://peertube.example.com）",
+    "@enterAUrl": {},
+    "enterFullScreen": "进入全屏",
+    "@enterFullScreen": {},
+    "entertainment": "娱乐",
+    "@entertainment": {},
+    "enterYourCurrentPassword": "输入您的当前密码",
+    "@enterYourCurrentPassword": {},
+    "enterYourDisplayName": "输入您的显示名称",
+    "@enterYourDisplayName": {},
+    "enterYourNewEmail": "输入您的新邮箱",
+    "@enterYourNewEmail": {},
+    "enterYourNewPassword": "输入您的新密码",
+    "@enterYourNewPassword": {},
+    "entitynameFederatedFromThisPlatform": "{entityname} 联合自此平台：",
+    "@entitynameFederatedFromThisPlatform": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            }
+        }
+    },
+    "error": "错误",
+    "@error": {
+        "placeholders": {
+            "errorContent": {
+                "type": "String"
+            }
+        }
+    },
+    "errorCommentNotPublished": "错误。评论未发布：{error}",
+    "@errorCommentNotPublished": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "errorCommentNotRemoved": "错误。评论未移除：{error}",
+    "@errorCommentNotRemoved": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "errorWhileLoadingPlaylist": "加载播放列表时出错。",
+    "@errorWhileLoadingPlaylist": {},
+    "errorWord": "错误",
+    "@errorWord": {},
+    "esperanto": "世界语",
+    "@esperanto": {},
+    "estonian": "爱沙尼亚语",
+    "@estonian": {},
+    "ewe": "埃维语",
+    "@ewe": {},
+    "exampleMyChannel": "例如：my_channel",
+    "@exampleMyChannel": {},
+    "exceededDailyQuotaMessage": "此文件大小为 {filesize}，但您今日仅剩 {storageRemaining} 空间。",
+    "@exceededDailyQuotaMessage": {
+        "placeholders": {
+            "filesize": {
+                "type": "String"
+            },
+            "storageRemaining": {
+                "type": "String"
+            }
+        }
+    },
+    "exceededQuotaMessage": "此文件大小为 {filesize}，但您仅剩 {storageRemaining} 空间。",
+    "@exceededQuotaMessage": {
+        "placeholders": {
+            "filesize": {
+                "type": "String"
+            },
+            "storageRemaining": {
+                "type": "String"
+            }
+        }
+    },
+    "exitFullScreen": "退出全屏",
+    "@exitFullScreen": {},
+    "explore": "探索",
+    "@explore": {},
+    "explorePeertube": "探索 PeerTube",
+    "@explorePeertube": {},
+    "failedToCaptureImage": "无法捕获图像：{error}",
+    "@failedToCaptureImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToPickImage": "无法选择图像：{error}",
+    "@failedToPickImage": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToSubscribe": "订阅失败，请重试。",
+    "@failedToSubscribe": {},
+    "failedToUnsubscribe": "退订失败，请重试。",
+    "@failedToUnsubscribe": {},
+    "failedToUpdateAutoPlayVideoSetting": "无法更新自动播放视频设置",
+    "@failedToUpdateAutoPlayVideoSetting": {},
+    "failedToUploadAvatar": "头像上传失败：{error}",
+    "@failedToUploadAvatar": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToUploadBanner": "横幅上传失败：{error}",
+    "@failedToUploadBanner": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "faroese": "法罗语",
+    "@faroese": {},
+    "favoriteAccount": "收藏账户",
+    "@favoriteAccount": {},
+    "favoriteAccountDescription": "收藏账户是您启动应用时默认打开的账户。",
+    "@favoriteAccountDescription": {},
+    "featuresFoundOnThisPlatform": "此平台提供的功能",
+    "@featuresFoundOnThisPlatform": {},
+    "featureUnavailable": "功能不可用",
+    "@featureUnavailable": {},
+    "federationInformationDescription": "此 {entityname} 联合自 PeerTube 网络中的另一个平台（{instanceName1}）。其内容在联合平台间共享，使其在当前实例 {instanceName2} 上也可访问，同时遵循去中心化原则。",
+    "@federationInformationDescription": {
+        "placeholders": {
+            "entityname": {
+                "type": "String"
+            },
+            "instanceName1": {
+                "type": "String"
+            },
+            "instanceName2": {
+                "type": "String"
+            }
+        }
+    },
+    "federationInformationTitle": "联合信息",
+    "@federationInformationTitle": {},
+    "fewestLikes": "最少点赞",
+    "@fewestLikes": {},
+    "fewestViews": "最少观看",
+    "@fewestViews": {},
+    "fieldRequired": "此字段必填",
+    "@fieldRequired": {},
+    "fijian": "斐济语",
+    "@fijian": {},
+    "fileIsTooLarge": "文件过大：最大允许 {size} KB",
+    "@fileIsTooLarge": {
+        "placeholders": {
+            "size": {
+                "type": "double",
+                "format": "compact"
+            }
+        }
+    },
+    "fileTooLarge": "文件过大：{fileSize}。",
+    "@fileTooLarge": {
+        "placeholders": {
+            "fileSize": {
+                "type": "String"
+            }
+        }
+    },
+    "films": "电影",
+    "@films": {},
+    "filterByMyInterests": "按“我的兴趣”过滤",
+    "@filterByMyInterests": {},
+    "filterByMyInterestsWithCount": "按我的兴趣过滤 ({count})",
+    "@filterByMyInterestsWithCount": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "findNewVideos": "发现新视频",
+    "@findNewVideos": {},
+    "finnish": "芬兰语",
+    "@finnish": {},
+    "finnishSignLanguage": "芬兰手语",
+    "@finnishSignLanguage": {},
+    "food": "美食",
+    "@food": {},
+    "forgotMyPassword": "我忘记了密码",
+    "@forgotMyPassword": {},
+    "forgotYourPassword": "忘记密码",
+    "@forgotYourPassword": {},
+    "forgotYourPasswordDescription": "输入您的电子邮件地址，我们将发送重置密码的链接。",
+    "@forgotYourPasswordDescription": {},
+    "french": "法语",
+    "@french": {},
+    "frenchSignLanguage": "法国手语",
+    "@frenchSignLanguage": {},
+    "fulah": "富拉语",
+    "@fulah": {},
+    "galician": "加利西亚语",
+    "@galician": {},
+    "gaming": "游戏",
+    "@gaming": {},
+    "ganda": "干达语",
+    "@ganda": {},
+    "georgian": "格鲁吉亚语",
+    "@georgian": {},
+    "german": "德语",
+    "@german": {},
+    "germanSignLanguage": "德国手语",
+    "@germanSignLanguage": {},
+    "giveMyOpinion": "反馈意见",
+    "@giveMyOpinion": {},
+    "goLive": "开始直播",
+    "@goLive": {},
+    "goToThisPlatform": "前往此平台",
+    "@goToThisPlatform": {},
+    "greek": "希腊语",
+    "@greek": {},
+    "guadeloupeanCreoleFrench": "瓜德罗普克里奥尔法语",
+    "@guadeloupeanCreoleFrench": {},
+    "guarani": "瓜拉尼语",
+    "@guarani": {},
+    "gujarati": "古吉拉特语",
+    "@gujarati": {},
+    "h1080p": "1080p",
+    "@h1080p": {},
+    "h1440p": "1440p",
+    "@h1440p": {},
+    "h144p": "144p",
+    "@h144p": {},
+    "h240p": "240p",
+    "@h240p": {},
+    "h360p": "360p",
+    "@h360p": {},
+    "h480p": "480p",
+    "@h480p": {},
+    "h4k": "4k",
+    "@h4k": {},
+    "h720p": "720p",
+    "@h720p": {},
+    "haitian": "海地语",
+    "@haitian": {},
+    "hatefulOrAbusive": "仇恨或辱骂",
+    "@hatefulOrAbusive": {},
+    "hatefulOrAbusiveDescription": "包含辱骂性、种族主义或性别歧视的语言或图像。",
+    "@hatefulOrAbusiveDescription": {},
+    "hausa": "豪萨语",
+    "@hausa": {},
+    "hebrew": "希伯来语",
+    "@hebrew": {},
+    "helperTextLogin": "或电子邮件地址。例如：mail@example.fr",
+    "@helperTextLogin": {},
+    "herero": "赫雷罗语",
+    "@herero": {},
+    "hide": "隐藏",
+    "@hide": {},
+    "hidePassword": "隐藏密码",
+    "@hidePassword": {},
+    "hindi": "印地语",
+    "@hindi": {},
+    "hiriMotu": "希里摩图语",
+    "@hiriMotu": {},
+    "history": "历史记录",
+    "@history": {},
+    "hottest": "最热",
+    "@hottest": {},
+    "hoursAgo": "{number} 小时前",
+    "@hoursAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "howTo": "教程",
+    "@howTo": {},
+    "hungarian": "匈牙利语",
+    "@hungarian": {},
+    "icelandic": "冰岛语",
+    "@icelandic": {},
+    "igbo": "伊博语",
+    "@igbo": {},
+    "iKnowWhereToGo": "我知道要去哪",
+    "@iKnowWhereToGo": {},
+    "illustrationOfDifferentPeertubePlatforms": "不同 PeerTube 平台图示",
+    "@illustrationOfDifferentPeertubePlatforms": {},
+    "imageDeletedSuccessfully": "图片删除成功",
+    "@imageDeletedSuccessfully": {},
+    "imageDeletionFailed": "图片删除失败",
+    "@imageDeletionFailed": {},
+    "images": "图片",
+    "@images": {},
+    "importFromUrl": "从 URL 导入",
+    "@importFromUrl": {},
+    "incorrectUsernameOrPassword": "用户名或密码错误。",
+    "@incorrectUsernameOrPassword": {},
+    "indexUsedToDisplayTheListOfPeertubePlatforms": "用于显示 PeerTube 平台列表的索引。",
+    "@indexUsedToDisplayTheListOfPeertubePlatforms": {},
+    "indonesian": "印度尼西亚语",
+    "@indonesian": {},
+    "infiniteScrollingDescription1": "有些应用使用无限滚动来让您在屏幕前停留更久。",
+    "@infiniteScrollingDescription1": {},
+    "infiniteScrollingDescription2": "我们用清晰的分页代替了这种“黑暗模式”（“欺骗性界面”）。这使得已显示的视频数量更加直观。如果您想做别的事情，这有助于您停止使用应用。",
+    "@infiniteScrollingDescription2": {},
+    "infiniteScrollingTitle": "PeerTube 尊重您的注意力",
+    "@infiniteScrollingTitle": {},
+    "informations": "信息",
+    "@informations": {},
+    "inuktitut": "因纽特语",
+    "@inuktitut": {},
+    "inupiaq": "因纽皮雅特语",
+    "@inupiaq": {},
+    "invalidFormatVideoChannelName": "名称应为小写字母数字；允许使用点和下划线。",
+    "@invalidFormatVideoChannelName": {},
+    "irish": "爱尔兰语",
+    "@irish": {},
+    "italian": "意大利语",
+    "@italian": {},
+    "japanese": "日语",
+    "@japanese": {},
+    "japaneseSignLanguage": "日本手语",
+    "@japaneseSignLanguage": {},
+    "javanese": "爪哇语",
+    "@javanese": {},
+    "justNow": "刚刚",
+    "@justNow": {},
+    "kabyle": "卡拜尔语",
+    "@kabyle": {},
+    "kalaallisut": "格陵兰语",
+    "@kalaallisut": {},
+    "kannada": "卡纳达语",
+    "@kannada": {},
+    "kanuri": "卡努里语",
+    "@kanuri": {},
+    "kashmiri": "克什米尔语",
+    "@kashmiri": {},
+    "kazakh": "哈萨克语",
+    "@kazakh": {},
+    "keepControlOverYourVideos": "保持对您视频的控制权",
+    "@keepControlOverYourVideos": {},
+    "khmer": "高棉语",
+    "@khmer": {},
+    "kids": "儿童",
+    "@kids": {},
+    "kikuyu": "基库尤语",
+    "@kikuyu": {},
+    "kinyarwanda": "卢旺达语",
+    "@kinyarwanda": {},
+    "kirghiz": "吉尔吉斯语",
+    "@kirghiz": {},
+    "klingon": "克林贡语",
+    "@klingon": {},
+    "komi": "科米语",
+    "@komi": {},
+    "kongo": "刚果语",
+    "@kongo": {},
+    "korean": "韩语",
+    "@korean": {},
+    "kotava": "Kotava",
+    "@kotava": {},
+    "kuanyama": "宽亚玛语",
+    "@kuanyama": {},
+    "kurdish": "库尔德语",
+    "@kurdish": {},
+    "language": "简体中文",
+    "@language": {},
+    "languageOfTheApp": "应用语言",
+    "@languageOfTheApp": {},
+    "languagesSettings": "语言设置",
+    "@languagesSettings": {},
+    "lao": "老挝语",
+    "@lao": {},
+    "lastChannelDeletionError": "无法删除您的最后一个频道。",
+    "@lastChannelDeletionError": {},
+    "latin": "拉丁语",
+    "@latin": {},
+    "latvian": "拉脱维亚语",
+    "@latvian": {},
+    "leastRecent": "最早发布",
+    "@leastRecent": {},
+    "leastRelevant": "相关性最低",
+    "@leastRelevant": {},
+    "library": "媒体库",
+    "@library": {},
+    "lightTheme": "浅色主题",
+    "@lightTheme": {},
+    "limburgan": "林堡语",
+    "@limburgan": {},
+    "lingala": "林加拉语",
+    "@lingala": {},
+    "linkedToAccountAccountName": "已关联到账户：{accountName}",
+    "@linkedToAccountAccountName": {
+        "placeholders": {
+            "accountName": {
+                "type": "String"
+            }
+        }
+    },
+    "linkedToThePlatform": "已关联到 {platformHost} 平台",
+    "@linkedToThePlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "linkedToThisDevice": "已关联到此设备",
+    "@linkedToThisDevice": {},
+    "lithuanian": "立陶宛语",
+    "@lithuanian": {},
+    "live": "直播",
+    "@live": {},
+    "liveVideos": "直播视频",
+    "@liveVideos": {},
+    "localAccount": "本地账户",
+    "@localAccount": {},
+    "localAccountDescription": "默认情况下，系统为您创建了一个本地账户，数据仅存储在您的手机上。本地账户允许您发现内容，并使用查看历史记录和“稍后观看”播放列表等功能。",
+    "@localAccountDescription": {},
+    "localAccountShortDescription": "您的本地账户让您可以从手机管理您的历史记录和“稍后观看”播放列表。",
+    "@localAccountShortDescription": {},
+    "localVideos": "本地视频",
+    "@localVideos": {},
+    "login": "登录",
+    "@login": {},
+    "loginFailedPleaseCheckYourCredentialsAndTryAgain": "登录失败。请检查您的凭证并重试。",
+    "@loginFailedPleaseCheckYourCredentialsAndTryAgain": {},
+    "loginInProgress": "登录中...",
+    "@loginInProgress": {},
+    "loginRequired": "需要登录",
+    "@loginRequired": {},
+    "logInToAPlatform": "登录到一个平台",
+    "@logInToAPlatform": {},
+    "loginToPlatformName": "登录到 {platformName}",
+    "@loginToPlatformName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "logOut": "登出",
+    "@logOut": {},
+    "lojban": "逻辑语",
+    "@lojban": {},
+    "longestDuration": "最长时长",
+    "@longestDuration": {},
+    "lubaKatanga": "加丹加卢巴语",
+    "@lubaKatanga": {},
+    "luxembourgish": "卢森堡语",
+    "@luxembourgish": {},
+    "macedonian": "马其顿语",
+    "@macedonian": {},
+    "malagasy": "马达加斯加语",
+    "@malagasy": {},
+    "malayalam": "马拉雅拉姆语",
+    "@malayalam": {},
+    "malaymacrolanguage": "马来语（宏语言）",
+    "@malaymacrolanguage": {},
+    "maltese": "马耳他语",
+    "@maltese": {},
+    "manage": "管理",
+    "@manage": {},
+    "manageAccounts": "管理账户",
+    "@manageAccounts": {},
+    "manageChannel": "管理频道",
+    "@manageChannel": {},
+    "manageTheChannel": "管理该频道",
+    "@manageTheChannel": {},
+    "manageTwoFactorAuthentication": "管理双重认证",
+    "@manageTwoFactorAuthentication": {},
+    "manx": "曼岛语",
+    "@manx": {},
+    "maori": "毛利语",
+    "@maori": {},
+    "marathi": "马拉地语",
+    "@marathi": {},
+    "marshallese": "马绍尔语",
+    "@marshallese": {},
+    "maximumAllowedSize": "最大允许大小：{maxSize}",
+    "@maximumAllowedSize": {
+        "placeholders": {
+            "maxSize": {
+                "type": "String"
+            }
+        }
+    },
+    "mfaToken": "双重认证令牌",
+    "@mfaToken": {},
+    "mfaTokenDescription": "请输入手机应用生成的双重认证代码",
+    "@mfaTokenDescription": {},
+    "minAgo": "{number} 分钟前",
+    "@minAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "mongolian": "蒙古语",
+    "@mongolian": {},
+    "monthsAgo": "{number} 个月前",
+    "@monthsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "moreFilters": "更多过滤",
+    "@moreFilters": {},
+    "mostLikes": "最多点赞",
+    "@mostLikes": {},
+    "mostRecent": "最近更新",
+    "@mostRecent": {},
+    "mostViews": "最多观看",
+    "@mostViews": {},
+    "music": "音乐",
+    "@music": {},
+    "myAccount": "我的账户",
+    "@myAccount": {},
+    "myAccounts": "我的账户",
+    "@myAccounts": {},
+    "myChannels": "我的频道",
+    "@myChannels": {},
+    "myInterests": "我的兴趣",
+    "@myInterests": {},
+    "myOtherPlatforms": "我的其他平台",
+    "@myOtherPlatforms": {},
+    "myPlatforms": "我的平台",
+    "@myPlatforms": {},
+    "myPlaylists": "我的播放列表",
+    "@myPlaylists": {},
+    "mySubscriptions": "我的订阅",
+    "@mySubscriptions": {},
+    "myVideos": "我的视频",
+    "@myVideos": {},
+    "name": "名称",
+    "@name": {},
+    "nameAZ": "名称 (A-Z)",
+    "@nameAZ": {},
+    "nameDoesNotMatch": "名称不匹配。",
+    "@nameDoesNotMatch": {},
+    "nameZA": "名称 (Z-A)",
+    "@nameZA": {},
+    "nauru": "瑙鲁语",
+    "@nauru": {},
+    "navajo": "纳瓦霍语",
+    "@navajo": {},
+    "navigateToAccount": "跳转到账户",
+    "@navigateToAccount": {},
+    "navigateToChannel": "跳转到频道",
+    "@navigateToChannel": {},
+    "ndonga": "恩东加语",
+    "@ndonga": {},
+    "nepalimacrolanguage": "尼泊尔语（宏语言）",
+    "@nepalimacrolanguage": {},
+    "newEmail": "新邮箱",
+    "@newEmail": {},
+    "newest": "最新",
+    "@newest": {},
+    "newPassword": "新密码",
+    "@newPassword": {},
+    "newPasswordsDoNotCorrespond": "新密码与确认密码不一致。",
+    "@newPasswordsDoNotCorrespond": {},
+    "newPlaylist": "新建播放列表",
+    "@newPlaylist": {},
+    "newsPolitics": "新闻与政治",
+    "@newsPolitics": {},
+    "newVideo": "新视频",
+    "@newVideo": {},
+    "newVideoChannel": "新视频频道",
+    "@newVideoChannel": {},
+    "next": "下一步",
+    "@next": {},
+    "nextInPlaylist": "下一个：{element}",
+    "@nextInPlaylist": {
+        "placeholders": {
+            "element": {
+                "type": "String"
+            }
+        }
+    },
+    "noBannerSet": "未设置横幅",
+    "@noBannerSet": {},
+    "noCaptionAdded": "未添加字幕",
+    "@noCaptionAdded": {},
+    "noChaptersAdded": "未添加章节",
+    "@noChaptersAdded": {},
+    "noComments": "暂无评论。",
+    "@noComments": {},
+    "noDataAvailable": "无可用数据。",
+    "@noDataAvailable": {},
+    "noEditorsAtTheMoment": "暂无编辑者",
+    "@noEditorsAtTheMoment": {},
+    "noFileFound": "未找到文件",
+    "@noFileFound": {},
+    "noInterestsDescription": "请在设置中至少选择一个兴趣。",
+    "@noInterestsDescription": {},
+    "noInterestsTitle": "尚未设置兴趣",
+    "@noInterestsTitle": {},
+    "noInternetConnection": "无网络连接",
+    "@noInternetConnection": {},
+    "nolinguisticcontent": "无语言内容",
+    "@nolinguisticcontent": {},
+    "noneChannel": "无",
+    "@noneChannel": {},
+    "noPlatformSelected": "未选择平台",
+    "@noPlatformSelected": {},
+    "noPlatformsFound": "未找到平台",
+    "@noPlatformsFound": {},
+    "noResult": "无结果",
+    "@noResult": {},
+    "normal": "正常",
+    "@normal": {},
+    "northernSami": "北萨米语",
+    "@northernSami": {},
+    "northNdebele": "北恩德贝莱语",
+    "@northNdebele": {},
+    "norwegian": "挪威语",
+    "@norwegian": {},
+    "norwegianBokmal": "挪威博克马尔语",
+    "@norwegianBokmal": {},
+    "norwegianNynorsk": "挪威尼诺斯克语",
+    "@norwegianNynorsk": {},
+    "notNow": "暂不",
+    "@notNow": {},
+    "notSet": "未设置",
+    "@notSet": {},
+    "noUploadLimits": "无上传限制。",
+    "@noUploadLimits": {},
+    "noUserFound": "未找到用户",
+    "@noUserFound": {},
+    "noVideoSelected": "未选择视频",
+    "@noVideoSelected": {},
+    "noVideosHaveBeenUploadedYet": "尚未上传视频。",
+    "@noVideosHaveBeenUploadedYet": {},
+    "noVideosInHistoryYet": "历史记录中暂无视频",
+    "@noVideosInHistoryYet": {},
+    "noVideosInWatchLaterPlaylist": "“稍后观看”列表中暂无视频",
+    "@noVideosInWatchLaterPlaylist": {},
+    "nyanja": "尼扬贾语",
+    "@nyanja": {},
+    "occitan": "奥克语",
+    "@occitan": {},
+    "off": "关闭",
+    "@off": {},
+    "ojibwa": "奥吉布瓦语",
+    "@ojibwa": {},
+    "oldest": "最早",
+    "@oldest": {},
+    "onDate": "于 {date}",
+    "@onDate": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
+    "oneDayAgo": "1 天前",
+    "@oneDayAgo": {},
+    "oneHourAgo": "1 小时前",
+    "@oneHourAgo": {},
+    "oneMonthAgo": "1 个月前",
+    "@oneMonthAgo": {},
+    "onePlaylist": "1 个播放列表",
+    "@onePlaylist": {},
+    "oneReply": "1 条回复",
+    "@oneReply": {},
+    "oneWeekAgo": "1 周前",
+    "@oneWeekAgo": {},
+    "oneYearAgo": "1 年前",
+    "@oneYearAgo": {},
+    "onHostPlatform": "在 {platformHost} 平台上",
+    "@onHostPlatform": {
+        "placeholders": {
+            "platformHost": {
+                "type": "String"
+            }
+        }
+    },
+    "onlineVideos": "在线视频",
+    "@onlineVideos": {},
+    "onlyHttpsUrls": "仅允许 HTTPS URL。",
+    "@onlyHttpsUrls": {},
+    "onThePlatform": "在平台 {instanceName} 上",
+    "@onThePlatform": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "oriyamacrolanguage": "奥里亚语（宏语言）",
+    "@oriyamacrolanguage": {},
+    "oromo": "奥罗莫语",
+    "@oromo": {},
+    "orSignInWith": "或使用以下方式登录",
+    "@orSignInWith": {},
+    "ossetian": "奥塞梯语",
+    "@ossetian": {},
+    "owner": "所有者",
+    "@owner": {},
+    "pakistanSignLanguage": "巴基斯坦手语",
+    "@pakistanSignLanguage": {},
+    "panjabi": "旁遮普语",
+    "@panjabi": {},
+    "password": "密码",
+    "@password": {},
+    "passwordUpdatedSuccessfully": "密码更新成功",
+    "@passwordUpdatedSuccessfully": {},
+    "pauseUpload": "暂停上传",
+    "@pauseUpload": {},
+    "pauseVideo": "暂停视频",
+    "@pauseVideo": {},
+    "peertubeOnBoardingDescription": "选择 PeerTube，即选择了独立于科技巨头！超过 1700 个独立视频平台等着您。",
+    "@peertubeOnBoardingDescription": {},
+    "peertubePlatforms": "PeerTube 平台",
+    "@peertubePlatforms": {},
+    "people": "用户",
+    "@people": {},
+    "peopleCanFindYouUsingUsername": "人们可以通过 @{username}@{host} 找到您",
+    "@peopleCanFindYouUsingUsername": {
+        "placeholders": {
+            "username": {
+                "type": "String"
+            },
+            "host": {
+                "type": "String"
+            }
+        }
+    },
+    "persian": "波斯语",
+    "@persian": {},
+    "phoneSettings": "手机设置",
+    "@phoneSettings": {},
+    "pin": "置顶",
+    "@pin": {},
+    "plateformsHistory": "平台历史记录",
+    "@plateformsHistory": {},
+    "platformBanner": "平台横幅",
+    "@platformBanner": {},
+    "platformDeletionConfirmation": "您确定要从平台列表中移除 {instanceName} 吗？要再次访问，您需要在应用中手动搜索。",
+    "@platformDeletionConfirmation": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformDoesNotAllowRemoteContent": "您的平台不允许观看来自其他平台的内容。",
+    "@platformDoesNotAllowRemoteContent": {},
+    "platformHistory": "平台历史记录",
+    "@platformHistory": {},
+    "platformIndex": "平台索引",
+    "@platformIndex": {},
+    "platformIndexHost": "平台索引主机",
+    "@platformIndexHost": {},
+    "platformInstanceName": "平台 {platformName}",
+    "@platformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformIsNotResponding": "平台 {platformName} 无响应，请稍后重试。",
+    "@platformIsNotResponding": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "platformKeepItInMyList": "不，保留在列表中",
+    "@platformKeepItInMyList": {},
+    "platformRemove": "是，移除该平台",
+    "@platformRemove": {},
+    "platforms": "平台",
+    "@platforms": {},
+    "platformUrl": "平台主机或 URL",
+    "@platformUrl": {},
+    "playAll": "播放全部",
+    "@playAll": {},
+    "playbackSettings": "播放设置",
+    "@playbackSettings": {},
+    "playlists": "播放列表",
+    "@playlists": {},
+    "playlistThumbnail": "播放列表缩略图",
+    "@playlistThumbnail": {},
+    "playVideo": "播放视频",
+    "@playVideo": {},
+    "pleaseChooseAPlatform": "请选择一个平台以访问其主页。",
+    "@pleaseChooseAPlatform": {},
+    "pleaseContactYourPlatformAdministrator": "请联系您的平台管理员以获取有关可用选项的更多信息。",
+    "@pleaseContactYourPlatformAdministrator": {},
+    "pleaseDescribeTheIssue": "请描述该问题...",
+    "@pleaseDescribeTheIssue": {},
+    "pleaseEnterAUrl": "请输入 URL 或主机名",
+    "@pleaseEnterAUrl": {},
+    "pleaseEnterYourPassword": "请输入您的密码。",
+    "@pleaseEnterYourPassword": {},
+    "pleaseEnterYourUsername": "请输入您的用户名。",
+    "@pleaseEnterYourUsername": {},
+    "polish": "波兰语",
+    "@polish": {},
+    "portugueseBrazilian": "葡萄牙语（巴西）",
+    "@portugueseBrazilian": {},
+    "portuguesePortugal": "葡萄牙语（葡萄牙）",
+    "@portuguesePortugal": {},
+    "presentation": "介绍",
+    "@presentation": {},
+    "preview": "预览",
+    "@preview": {},
+    "privacy": "隐私",
+    "@privacy": {},
+    "privacyBreachOrDoxxing": "侵犯隐私或人肉搜索",
+    "@privacyBreachOrDoxxing": {},
+    "privacyBreachOrDoxxingDescription": "包含可用于追踪、识别、联系或冒充某人的个人信息（例如姓名、地址、电话号码、电子邮件或信用卡详情）。",
+    "@privacyBreachOrDoxxingDescription": {},
+    "private": "私有",
+    "@private": {},
+    "profileSettings": "个人资料设置",
+    "@profileSettings": {},
+    "public": "公开",
+    "@public": {},
+    "publish": "发布",
+    "@publish": {},
+    "publishVideosInThisChannel": "• 在此频道发布视频",
+    "@publishVideosInThisChannel": {},
+    "pushto": "普什图语",
+    "@pushto": {},
+    "quechua": "克丘亚语",
+    "@quechua": {},
+    "quotaExceeded": "配额已满",
+    "@quotaExceeded": {},
+    "recentlyAdded": "最近添加",
+    "@recentlyAdded": {},
+    "recordAVideo": "录制视频",
+    "@recordAVideo": {},
+    "redirection": "正在访问 {platformName} 平台",
+    "@redirection": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "redirectionPlatform": "您将访问 {platformName} 平台页面并退出探索。",
+    "@redirectionPlatform": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "reEnterYourNewPassword": "重新输入您的新密码",
+    "@reEnterYourNewPassword": {},
+    "refreshList": "刷新列表",
+    "@refreshList": {},
+    "relevance": "相关性",
+    "@relevance": {},
+    "removeAvatar": "移除头像",
+    "@removeAvatar": {},
+    "removeBanner": "移除横幅",
+    "@removeBanner": {},
+    "removeInstanceDialog": "您确定要从平台列表中移除 {instanceName} 吗？它仍将出现在您的历史记录中。",
+    "@removeInstanceDialog": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "removeInstanceDialogCancel": "取消并返回列表",
+    "@removeInstanceDialogCancel": {},
+    "removeInstanceDialogConfirm": "是，移除该平台",
+    "@removeInstanceDialogConfirm": {},
+    "removeInstanceDialogHeader": "确认",
+    "@removeInstanceDialogHeader": {},
+    "replace": "替换",
+    "@replace": {},
+    "report": "举报",
+    "@report": {},
+    "reportAComment": "举报评论",
+    "@reportAComment": {},
+    "reportAnAccount": "举报账户",
+    "@reportAnAccount": {},
+    "reportAVideo": "举报视频",
+    "@reportAVideo": {},
+    "reportBug": "报告错误",
+    "@reportBug": {},
+    "reportVideo": "举报视频 \"{videoName}\"",
+    "@reportVideo": {
+        "placeholders": {
+            "videoName": {
+                "type": "String"
+            }
+        }
+    },
+    "reset": "重置",
+    "@reset": {},
+    "resetFilters": "重置过滤",
+    "@resetFilters": {},
+    "resumeUpload": "恢复上传",
+    "@resumeUpload": {},
+    "retry": "重试",
+    "@retry": {},
+    "returnToHome": "返回首页",
+    "@returnToHome": {},
+    "romanian": "罗马尼亚语",
+    "@romanian": {},
+    "romansh": "罗曼什语",
+    "@romansh": {},
+    "rundi": "基隆迪语",
+    "@rundi": {},
+    "runningPlatform": "运行平台",
+    "@runningPlatform": {},
+    "russian": "俄语",
+    "@russian": {},
+    "russianSignLanguage": "俄罗斯手语",
+    "@russianSignLanguage": {},
+    "samoan": "萨摩亚语",
+    "@samoan": {},
+    "sango": "桑戈语",
+    "@sango": {},
+    "sardinian": "撒丁语",
+    "@sardinian": {},
+    "saudiArabianSignLanguage": "沙特阿拉伯手语",
+    "@saudiArabianSignLanguage": {},
+    "save": "保存",
+    "@save": {},
+    "saveProfile": "保存个人资料",
+    "@saveProfile": {},
+    "saveToPlaylist": "保存到播放列表",
+    "@saveToPlaylist": {},
+    "saveVideoTo": "保存视频到...",
+    "@saveVideoTo": {},
+    "saveVideoToPlaylistDisplayname": "将视频保存到 {playlistDisplayname}",
+    "@saveVideoToPlaylistDisplayname": {
+        "placeholders": {
+            "playlistDisplayname": {
+                "type": "String"
+            }
+        }
+    },
+    "scienceTechnology": "科学与技术",
+    "@scienceTechnology": {},
+    "scottishGaelic": "苏格兰盖尔语",
+    "@scottishGaelic": {},
+    "search": "搜索",
+    "@search": {},
+    "searchForAnotherPlatform": "搜索其他平台",
+    "@searchForAnotherPlatform": {},
+    "searchIndex": "搜索索引",
+    "@searchIndex": {},
+    "searchIndexHost": "搜索索引主机",
+    "@searchIndexHost": {},
+    "searchIndexUsedToDisplayVideosInTheExploreSectionOfTheLocalAccount": "用于在本地账户的“探索”部分显示视频的搜索索引。",
+    "@searchIndexUsedToDisplayVideosInTheExploreSectionOfTheLocalAccount": {},
+    "searchLanguage": "搜索语言",
+    "@searchLanguage": {},
+    "searchPeertubeContent": "搜索 PeerTube 内容",
+    "@searchPeertubeContent": {},
+    "searchPeertubePlatforms": "搜索 PeerTube 平台",
+    "@searchPeertubePlatforms": {},
+    "seeAll": "查看\n全部",
+    "@seeAll": {},
+    "selectAll": "全选",
+    "@selectAll": {},
+    "selectContentLanguages": "选择内容语言",
+    "@selectContentLanguages": {},
+    "selectDownloadDirectory": "选择下载目录",
+    "@selectDownloadDirectory": {},
+    "selectionOfPopularContent": "这里精选了一些热门内容。",
+    "@selectionOfPopularContent": {},
+    "selectLanguage": "选择语言",
+    "@selectLanguage": {},
+    "selectPlaybackSpeed": "选择播放速度",
+    "@selectPlaybackSpeed": {},
+    "selectTheme": "选择主题",
+    "@selectTheme": {},
+    "sentryIsNotActivatedPleaseTryAgainLater": "Sentry 未激活，请稍后重试。",
+    "@sentryIsNotActivatedPleaseTryAgainLater": {},
+    "sepiaDefeated": "Sepia 被击败了",
+    "@sepiaDefeated": {},
+    "sepiaPeertubeMascot": "Sepia，PeerTube 的吉祥物",
+    "@sepiaPeertubeMascot": {},
+    "sepiaPointing": "PeerTube 的吉祥物 Sepia 正在指引",
+    "@sepiaPointing": {},
+    "sepiaTheCuttlefish": "墨鱼 Sepia",
+    "@sepiaTheCuttlefish": {},
+    "serbian": "塞尔维亚语",
+    "@serbian": {},
+    "serboCroatian": "塞尔维亚-克罗地亚语",
+    "@serboCroatian": {},
+    "setAsFavoriteAccount": "设为收藏账户",
+    "@setAsFavoriteAccount": {},
+    "settings": "设置",
+    "@settings": {},
+    "setYourPreferences": "设置您的偏好以显示符合您口味的内容！",
+    "@setYourPreferences": {},
+    "share": "分享",
+    "@share": {},
+    "shona": "绍纳语",
+    "@shona": {},
+    "shortestDuration": "最短时长",
+    "@shortestDuration": {},
+    "show": "显示",
+    "@show": {},
+    "showFullHistory": "显示完整历史记录",
+    "@showFullHistory": {},
+    "showInformation": "显示信息",
+    "@showInformation": {},
+    "showLess": "显示更少",
+    "@showLess": {},
+    "showMeThisAgain": "再次显示此内容",
+    "@showMeThisAgain": {},
+    "showMore": "显示更多",
+    "@showMore": {},
+    "showMorePlatforms": "显示更多平台",
+    "@showMorePlatforms": {},
+    "showMoreVideos": "显示更多视频",
+    "@showMoreVideos": {},
+    "showPassword": "显示密码",
+    "@showPassword": {},
+    "showPlatformFeatures": "显示平台功能",
+    "@showPlatformFeatures": {},
+    "sichuanYi": "四川彝语",
+    "@sichuanYi": {},
+    "similarVideos": "相似视频",
+    "@similarVideos": {},
+    "simplifiedChinese": "简体中文",
+    "@simplifiedChinese": {},
+    "sindhi": "信德语",
+    "@sindhi": {},
+    "sinhala": "僧伽罗语",
+    "@sinhala": {},
+    "slovak": "斯洛伐克语",
+    "@slovak": {},
+    "slovenian": "斯洛文尼亚语",
+    "@slovenian": {},
+    "somali": "索马里语",
+    "@somali": {},
+    "southAfricanSignLanguage": "南非手语",
+    "@southAfricanSignLanguage": {},
+    "southernSotho": "南索托语",
+    "@southernSotho": {},
+    "southNdebele": "南恩德贝莱语",
+    "@southNdebele": {},
+    "spamAdOrFalseNews": "垃圾信息、广告或假新闻",
+    "@spamAdOrFalseNews": {},
+    "spamAdOrFalseNewsDescription": "包含营销、垃圾信息、蓄意欺诈的新闻，或误导性的缩略图/文本/标签。举报恶作剧请提供可靠来源。",
+    "@spamAdOrFalseNewsDescription": {},
+    "spanishLatinAmerica": "西班牙语（拉丁美洲）",
+    "@spanishLatinAmerica": {},
+    "spanishSpain": "西班牙语（西班牙）",
+    "@spanishSpain": {},
+    "speed": "速度",
+    "@speed": {},
+    "sports": "体育",
+    "@sports": {},
+    "startAt": "开始于",
+    "@startAt": {},
+    "startDownload": "开始下载",
+    "@startDownload": {},
+    "startsAt": "开始于 {duration}",
+    "@startsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "startsAtAndStopsAt": "开始于 {startDuration} 并结束于 {stopTime}",
+    "@startsAtAndStopsAt": {
+        "placeholders": {
+            "startDuration": {
+                "type": "String"
+            },
+            "stopTime": {
+                "type": "String"
+            }
+        }
+    },
+    "stopAt": "停止于",
+    "@stopAt": {},
+    "stopsAt": "停止于 {duration}",
+    "@stopsAt": {
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "submit": "提交",
+    "@submit": {},
+    "subscribe": "订阅",
+    "@subscribe": {},
+    "subtitlesCc": "字幕/CC",
+    "@subtitlesCc": {},
+    "success": "成功",
+    "@success": {},
+    "sundanese": "巽他语",
+    "@sundanese": {},
+    "support": "支持",
+    "@support": {},
+    "swahilimacrolanguage": "斯瓦希里语（宏语言）",
+    "@swahilimacrolanguage": {},
+    "swati": "斯瓦蒂语",
+    "@swati": {},
+    "swedish": "瑞典语",
+    "@swedish": {},
+    "swedishSignLanguage": "瑞典手语",
+    "@swedishSignLanguage": {},
+    "switchToPlatformInstanceName": "切换到平台 {platformName}",
+    "@switchToPlatformInstanceName": {
+        "placeholders": {
+            "platformName": {
+                "type": "String"
+            }
+        }
+    },
+    "switchToThisAccount": "切换到此账户",
+    "@switchToThisAccount": {},
+    "systemTheme": "跟随系统",
+    "@systemTheme": {},
+    "tagalog": "他加禄语",
+    "@tagalog": {},
+    "tags": "标签",
+    "@tags": {},
+    "tahitian": "塔希提语",
+    "@tahitian": {},
+    "tajik": "塔吉克语",
+    "@tajik": {},
+    "takeAPhoto": "拍照",
+    "@takeAPhoto": {},
+    "tamil": "泰米尔语",
+    "@tamil": {},
+    "tatar": "鞑靼语",
+    "@tatar": {},
+    "telugu": "泰卢固语",
+    "@telugu": {},
+    "thai": "泰语",
+    "@thai": {},
+    "thankYouForYourReport": "感谢您的举报！",
+    "@thankYouForYourReport": {},
+    "theme": "主题",
+    "@theme": {},
+    "themeMode": "选择主题",
+    "@themeMode": {},
+    "theVerificationCodeIsNotValid": "验证码无效。",
+    "@theVerificationCodeIsNotValid": {},
+    "thisChannelDoesNotHavePlaylists": "此频道没有播放列表。",
+    "@thisChannelDoesNotHavePlaylists": {},
+    "thisCommentHasBeenDeleted": "此评论已被删除",
+    "@thisCommentHasBeenDeleted": {},
+    "thisDataIsOnlyStoredOnYourPhone": "此数据仅存储在您的手机上。",
+    "@thisDataIsOnlyStoredOnYourPhone": {},
+    "thisFeatureIsNotAvailableYet": "此功能尚未可用。",
+    "@thisFeatureIsNotAvailableYet": {},
+    "thisFileTypeIsNotAllowed": "不允许此文件类型。",
+    "@thisFileTypeIsNotAllowed": {},
+    "thisTimecodeAlreadyExists": "此时间码已存在",
+    "@thisTimecodeAlreadyExists": {},
+    "thisUrlDoesNotWork": "此 URL 无效：{error}",
+    "@thisUrlDoesNotWork": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "thumbnails": "缩略图",
+    "@thumbnails": {},
+    "thumbnailsReportDescription": "以上内容仅在缩略图中可见。",
+    "@thumbnailsReportDescription": {},
+    "tibetan": "藏语",
+    "@tibetan": {},
+    "tigrinya": "提格利尼亚语",
+    "@tigrinya": {},
+    "timecodeExceedsVideoDuration": "时间码超出视频时长",
+    "@timecodeExceedsVideoDuration": {},
+    "title": "标题",
+    "@title": {},
+    "toInstanceName": "至 {instanceName}",
+    "@toInstanceName": {
+        "placeholders": {
+            "instanceName": {
+                "type": "String"
+            }
+        }
+    },
+    "tokiPona": "道本语",
+    "@tokiPona": {},
+    "tongaTongaIslands": "汤加语",
+    "@tongaTongaIslands": {},
+    "totalChannels": "{channelscount} 个频道",
+    "@totalChannels": {
+        "placeholders": {
+            "channelscount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalComments": "{commentsCount} 条评论",
+    "@totalComments": {
+        "placeholders": {
+            "commentsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalFollowers": "{followerscount} 位关注者",
+    "@totalFollowers": {
+        "placeholders": {
+            "followerscount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalPlaylists": "{count} 个播放列表",
+    "@totalPlaylists": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "totalReplies": "{count} 条回复",
+    "@totalReplies": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "totalUsers": "{usersCount} 位用户",
+    "@totalUsers": {
+        "placeholders": {
+            "usersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "totalVideos": "{total} 个视频",
+    "@totalVideos": {
+        "placeholders": {
+            "total": {
+                "type": "String"
+            }
+        }
+    },
+    "totalVideosDisplayed": "显示了 {totalVideos} 个视频",
+    "@totalVideosDisplayed": {
+        "placeholders": {
+            "totalVideos": {
+                "type": "String"
+            }
+        }
+    },
+    "totalViewers": "{viewers} 位观众",
+    "@totalViewers": {
+        "placeholders": {
+            "viewers": {
+                "type": "String"
+            }
+        }
+    },
+    "totalViews": "{viewsCount} 次观看",
+    "@totalViews": {
+        "placeholders": {
+            "viewsCount": {
+                "type": "String"
+            }
+        }
+    },
+    "toUseThisFeatureGoToThePeertubeWebApplication": "要使用此功能，请前往 PeerTube 网页应用。",
+    "@toUseThisFeatureGoToThePeertubeWebApplication": {},
+    "traditionalChinese": "繁体中文",
+    "@traditionalChinese": {},
+    "travels": "旅行",
+    "@travels": {},
+    "trending": "趋势",
+    "@trending": {},
+    "tsonga": "聪加语",
+    "@tsonga": {},
+    "tswana": "茨瓦纳语",
+    "@tswana": {},
+    "turkish": "土耳其语",
+    "@turkish": {},
+    "turkmen": "土库曼语",
+    "@turkmen": {},
+    "twi": "特威语",
+    "@twi": {},
+    "twoFactorAuthentication": "双重认证",
+    "@twoFactorAuthentication": {},
+    "twoFactorAuthenticationDescription": "双重认证通过在登录时要求输入另一台设备（通常是手机）生成的数字代码，为您的账户增加了一层额外的安全保障。",
+    "@twoFactorAuthenticationDescription": {},
+    "uighur": "维吾尔语",
+    "@uighur": {},
+    "ukrainian": "乌克兰语",
+    "@ukrainian": {},
+    "unableToConnect": "无法连接",
+    "@unableToConnect": {},
+    "unauthorizedAction": "未授权的操作",
+    "@unauthorizedAction": {},
+    "unbookmarkedPlatforms": "取消收藏的平台",
+    "@unbookmarkedPlatforms": {},
+    "unknownLanguage": "未知语言",
+    "@unknownLanguage": {},
+    "unknownVersion": "未知版本",
+    "@unknownVersion": {},
+    "unlisted": "不列出",
+    "@unlisted": {},
+    "unpin": "取消置顶",
+    "@unpin": {},
+    "unsubscribe": "退订",
+    "@unsubscribe": {},
+    "unsupportedVersion": "不支持的版本",
+    "@unsupportedVersion": {},
+    "update": "更新",
+    "@update": {},
+    "updateAvatar": "更新头像",
+    "@updateAvatar": {},
+    "updateBanner": "更新横幅",
+    "@updateBanner": {},
+    "updateMyInterests": "更新我的兴趣",
+    "@updateMyInterests": {},
+    "updatePlaylist": "更新播放列表",
+    "@updatePlaylist": {},
+    "uplaodANewBanner": "上传新横幅",
+    "@uplaodANewBanner": {},
+    "uploadANewAvatar": "上传新头像",
+    "@uploadANewAvatar": {},
+    "uploadCanceled": "上传已取消",
+    "@uploadCanceled": {},
+    "uploadFailed": "上传失败",
+    "@uploadFailed": {},
+    "uploadFile": "上传文件",
+    "@uploadFile": {},
+    "uploadInProgress": "上传中 ⋅ {progress}%",
+    "@uploadInProgress": {
+        "placeholders": {
+            "progress": {
+                "type": "String"
+            }
+        }
+    },
+    "uploadInProgressError": "当前账户至少有一个正在进行的上传。在所有上传完成、暂停或取消之前，您无法切换账户。",
+    "@uploadInProgressError": {},
+    "uploadPaused": "上传已暂停",
+    "@uploadPaused": {},
+    "urdu": "乌尔都语",
+    "@urdu": {},
+    "username": "用户名",
+    "@username": {},
+    "uzbek": "乌兹别克语",
+    "@uzbek": {},
+    "valencian": "瓦伦西亚语",
+    "@valencian": {},
+    "vehicles": "车辆",
+    "@vehicles": {},
+    "venda": "文达语",
+    "@venda": {},
+    "version": "版本",
+    "@version": {},
+    "versionTooOld": "此平台的版本过旧。",
+    "@versionTooOld": {},
+    "videoAddedInPlaylist": "视频已添加到 {displayname}",
+    "@videoAddedInPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "videoChannel": "视频频道",
+    "@videoChannel": {},
+    "videoChannelBanner": "视频频道横幅",
+    "@videoChannelBanner": {},
+    "videoChannelFederatedFromThisPlatform": "联合自此平台的视频频道：",
+    "@videoChannelFederatedFromThisPlatform": {},
+    "videochannelFollowersCount": "{followersCount} 位关注者",
+    "@videochannelFollowersCount": {
+        "placeholders": {
+            "followersCount": {
+                "type": "String"
+            }
+        }
+    },
+    "videoChannelManagedBy": "视频频道管理者：",
+    "@videoChannelManagedBy": {},
+    "videoDeletedFromDownloads": "视频已从下载中删除",
+    "@videoDeletedFromDownloads": {},
+    "videoDeletedSuccessfully": "视频删除成功",
+    "@videoDeletedSuccessfully": {},
+    "videoFilters": "视频过滤器",
+    "@videoFilters": {},
+    "videoItem": "视频项目",
+    "@videoItem": {},
+    "videoList": "视频列表",
+    "@videoList": {},
+    "videoProgressIndicator": "视频进度指示器",
+    "@videoProgressIndicator": {},
+    "videoRemovedFromPlaylist": "视频已从 {displayname} 中移除",
+    "@videoRemovedFromPlaylist": {
+        "placeholders": {
+            "displayname": {
+                "type": "String"
+            }
+        }
+    },
+    "videos": "视频",
+    "@videos": {},
+    "videoSettings": "视频设置",
+    "@videoSettings": {},
+    "vietnamese": "越南语",
+    "@vietnamese": {},
+    "viewAllMyChannels": "查看我的所有频道",
+    "@viewAllMyChannels": {},
+    "viewChannelActivity": "查看频道动态",
+    "@viewChannelActivity": {},
+    "views": "次观看",
+    "@views": {},
+    "viewVideoActivity": "查看视频动态",
+    "@viewVideoActivity": {},
+    "violentOrRepulsive": "暴力或令人反感",
+    "@violentOrRepulsive": {},
+    "violentOrRepulsiveDescription": "包含攻击性、暴力或粗俗的语言或图像。",
+    "@violentOrRepulsiveDescription": {},
+    "vodVideos": "点播视频",
+    "@vodVideos": {},
+    "volume": "音量",
+    "@volume": {},
+    "walloon": "瓦隆语",
+    "@walloon": {},
+    "watchLater": "稍后观看",
+    "@watchLater": {},
+    "watchThisVideo": "观看此视频",
+    "@watchThisVideo": {},
+    "weeksAgo": "{number} 周前",
+    "@weeksAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "welcomeOnPeertube": "欢迎来到 PeerTube！",
+    "@welcomeOnPeertube": {},
+    "welsh": "威尔士语",
+    "@welsh": {},
+    "weRecommendUsingAndroidMinVersion": "您的设备运行的是旧版 Android。为了获得最佳体验，我们建议使用 Android {androidMinVersion} 或更高版本。",
+    "@weRecommendUsingAndroidMinVersion": {
+        "placeholders": {
+            "androidMinVersion": {
+                "type": "String"
+            }
+        }
+    },
+    "weRecommendUsingiOSMinVersion": "您的设备运行的是旧版 iOS。为了获得最佳体验，我们建议使用 iOS {iosMinVersion} 或更高版本。",
+    "@weRecommendUsingiOSMinVersion": {
+        "placeholders": {
+            "iosMinVersion": {
+                "type": "String"
+            }
+        }
+    },
+    "westernFrisian": "西弗里斯兰语",
+    "@westernFrisian": {},
+    "whatIsALocalAccount": "什么是本地账户？",
+    "@whatIsALocalAccount": {},
+    "wolof": "沃洛夫语",
+    "@wolof": {},
+    "wordSeparator": " ",
+    "@wordSeparator": {},
+    "worstMatch": "最差匹配",
+    "@worstMatch": {},
+    "xhosa": "科萨语",
+    "@xhosa": {},
+    "yearsAgo": "{number} 年前",
+    "@yearsAgo": {
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "yiddish": "意第绪语",
+    "@yiddish": {},
+    "yoruba": "约鲁巴语",
+    "@yoruba": {},
+    "youAreAboutToDeleteThisAccount": "您即将删除此账户。这将结束此账户的会话。",
+    "@youAreAboutToDeleteThisAccount": {},
+    "youAreAboutToLogOut": "您即将登出。这将结束此账户的会话。",
+    "@youAreAboutToLogOut": {},
+    "youAreCurrentlyOnThePlatform": "您当前所在的平台：",
+    "@youAreCurrentlyOnThePlatform": {},
+    "youCanTSelectMoreThan20Items": "除非全选，否则不能选择超过 20 个项目。",
+    "@youCanTSelectMoreThan20Items": {},
+    "youHaveBeenDisconnectedFromYourAccountPleaseLogInAgain": "您已断开账户连接。请重新登录。",
+    "@youHaveBeenDisconnectedFromYourAccountPleaseLogInAgain": {},
+    "youHaveRemainingToday": "您今日剩余 {storageInBytes}。",
+    "@youHaveRemainingToday": {
+        "placeholders": {
+            "storageInBytes": {
+                "type": "String"
+            }
+        }
+    },
+    "youHaveStorageRemaining": "您剩余 {storageInBytes}。",
+    "@youHaveStorageRemaining": {
+        "placeholders": {
+            "storageInBytes": {
+                "type": "String"
+            }
+        }
+    },
+    "youHaveTotalRemainingIncludingDailyToday": "您共剩余 {totalStorageInBytes}，其中今日剩余 {dailyStorageInBytes}。",
+    "@youHaveTotalRemainingIncludingDailyToday": {
+        "placeholders": {
+            "totalStorageInBytes": {
+                "type": "String"
+            },
+            "dailyStorageInBytes": {
+                "type": "String"
+            }
+        }
+    },
+    "yourCurrentEmailIs": "您当前的邮箱是 {userEmail}。它永远不会向公众显示。",
+    "@yourCurrentEmailIs": {
+        "placeholders": {
+            "userEmail": {
+                "type": "String"
+            }
+        }
+    },
+    "yourDeviceIsNotOfficiallySupported": "您的设备未受官方支持。",
+    "@yourDeviceIsNotOfficiallySupported": {},
+    "yourLocalAccountAllowsYouTo": "您的本地账户允许您：",
+    "@yourLocalAccountAllowsYouTo": {},
+    "yourLocalAccountAllowsYouTo1": "发现新视频",
+    "@yourLocalAccountAllowsYouTo1": {},
+    "yourLocalAccountAllowsYouTo2": "查看您的历史记录",
+    "@yourLocalAccountAllowsYouTo2": {},
+    "yourLocalAccountAllowsYouTo3": "添加视频到“稍后观看”",
+    "@yourLocalAccountAllowsYouTo3": {},
+    "yourOtherAccounts": "您的其他账户",
+    "@yourOtherAccounts": {},
+    "yourQuotaIsExhausted": "您的配额已耗尽。",
+    "@yourQuotaIsExhausted": {},
+    "yourReportWillBeSentToModeratorsOfCurrenthost": "您的举报将发送给 {currenthost} 的管理员。",
+    "@yourReportWillBeSentToModeratorsOfCurrenthost": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            }
+        }
+    },
+    "yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": "您的举报将发送给 {currenthost} 的管理员，并同时转发给视频来源 ({otherHost})。",
+    "@yourReportWillBeSentToModeratorsOfCurrenthostAndWillBeForwardedToTheVideoOriginVideodetailsAccountHostToo": {
+        "placeholders": {
+            "currenthost": {
+                "type": "String"
+            },
+            "otherHost": {
+                "type": "String"
+            }
+        }
+    },
+    "youWillNoLongerBeAbleToWatchThisVideoOffline": "您将无法再离线观看此视频。",
+    "@youWillNoLongerBeAbleToWatchThisVideoOffline": {},
+    "zhuang": "壮语",
+    "@zhuang": {},
+    "zulu": "祖鲁语",
+    "@zulu": {},
+    "manageUpdateOrDeleteVideosCommentsPlaylistsOfThisChannel": "• 管理、更新或删除此频道的视频、评论、播放列表",
+    "@manageUpdateOrDeleteVideosCommentsPlaylistsOfThisChannel": {},
+    "addOrDeleteChannelSynchronization": "• 添加或删除频道同步",
+    "@addOrDeleteChannelSynchronization": {},
+    "updateInformationOfThisChannelTitleDescriptionBanner": "• 更新此频道的信息（标题、描述、横幅...）",
+    "@updateInformationOfThisChannelTitleDescriptionBanner": {},
+    "butEditorsCannot": "但编辑者不能：",
+    "@butEditorsCannot": {},
+    "deleteTheChannelEditor": "• 删除频道",
+    "@deleteTheChannelEditor": {},
+    "addOrRemoveOtherEditors": "• 添加或移除其他编辑者",
+    "@addOrRemoveOtherEditors": {},
+    "selectAVideoChannel": "选择一个视频频道",
+    "@selectAVideoChannel": {},
+    "startUpload": "开始上传",
+    "@startUpload": {},
+    "channelSelection": "频道选择",
+    "@channelSelection": {},
+    "publishMyVideo": "发布我的视频",
+    "@publishMyVideo": {},
+    "noThumbnailSet": "未设置缩略图",
+    "@noThumbnailSet": {},
+    "deleteImage": "删除图片",
+    "@deleteImage": {},
+    "uploadImage": "上传图片",
+    "@uploadImage": {},
+    "changeImage": "更换图片",
+    "@changeImage": {},
+    "willBeCreatedOnSave": "将在保存时创建",
+    "@willBeCreatedOnSave": {},
+    "willBeDeletedOnSave": "将在保存时删除",
+    "@willBeDeletedOnSave": {},
+    "willBeUpdatedOnSave": "将在保存时更新",
+    "@willBeUpdatedOnSave": {},
+    "timecodeMmSsOrHhMmSs": "时间码 (MM:SS 或 HH:MM:SS)",
+    "@timecodeMmSsOrHhMmSs": {},
+    "updateVideo": "更新视频",
+    "@updateVideo": {},
+    "noTags": "无标签",
+    "@noTags": {},
+    "manageTags": "管理标签",
+    "@manageTags": {},
+    "twoTo30Characters": "2-30 个字符",
+    "@twoTo30Characters": {},
+    "maximumOf5TagsReached": "已达到 5 个标签的上限",
+    "@maximumOf5TagsReached": {},
+    "tagMustBeBetween2And30CharactersLong": "标签长度必须在 2 到 30 个字符之间",
+    "@tagMustBeBetween2And30CharactersLong": {},
+    "thisTagHasAlreadyBeenAdded": "此标签已添加",
+    "@thisTagHasAlreadyBeenAdded": {},
+    "addedTags": "已添加标签 ({totalTags}/5)：",
+    "@addedTags": {
+        "placeholders": {
+            "totalTags": {
+                "type": "int"
+            }
+        }
+    },
+    "videoPassword": "视频密码",
+    "@videoPassword": {},
+    "enterAPasswordToProtectYourVideo": "输入密码以保护您的视频",
+    "@enterAPasswordToProtectYourVideo": {},
+    "thePasswordMustContainAtLeast2Characters": "密码必须包含至少 2 个字符。",
+    "@thePasswordMustContainAtLeast2Characters": {},
+    "enterTheVideoTitle": "输入视频标题",
+    "@enterTheVideoTitle": {},
+    "theTitleMustBeBetween3And120CharactersLong": "标题长度必须在 3 到 120 个字符之间。",
+    "@theTitleMustBeBetween3And120CharactersLong": {},
+    "enterADescription": "输入描述",
+    "@enterADescription": {},
+    "licence": "许可证",
+    "@licence": {},
+    "noLicence": "无许可证",
+    "@noLicence": {},
+    "noPrivacy": "无隐私设置",
+    "@noPrivacy": {},
+    "category": "分类",
+    "@category": {},
+    "noCategory": "无分类",
+    "@noCategory": {},
+    "noLanguage": "无语言",
+    "@noLanguage": {},
+    "theVideoFileNoLongerExists": "视频文件不再存在",
+    "@theVideoFileNoLongerExists": {},
+    "loadingVideo": "正在加载视频...",
+    "@loadingVideo": {},
+    "unvailableStudioDescription": "想剪辑此视频？添加片头？在这些功能于应用中发布之前，请暂且在浏览器中使用 PeerTube。",
+    "@unvailableStudioDescription": {},
+    "newEditor": "新编辑者",
+    "@newEditor": {},
+    "removeCollaborator": "移除协作者",
+    "@removeCollaborator": {},
+    "confirmColabDeletionPending": "您确定要移除协作者 {collaboratorName} 吗？",
+    "@confirmColabDeletionPending": {
+        "placeholders": {
+            "collaboratorName": {
+                "type": "String"
+            }
+        }
+    },
+    "invitationSent": "邀请已发送",
+    "@invitationSent": {},
+    "editor": "编辑者",
+    "@editor": {},
+    "languageWord": "语言",
+    "@languageWord": {}
+}
