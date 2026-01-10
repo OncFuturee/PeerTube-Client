@@ -191,7 +191,7 @@ class _ChannelItem extends ConsumerWidget {
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            AvatarBuilder(size: 58, host: channel.host, name: channel.name),
+            AvatarBuilder(size: 58, host: channel.host, name: channel.name, actorImageList: channel.avatars,),
             const SizedBox(width: 8),
             _ChannelInfo(channel: channel),
           ],
